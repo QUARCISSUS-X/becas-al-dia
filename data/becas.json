@@ -1,84 +1,10 @@
 {
  "version": 1,
- "generado": "2026-11-27T19:57:52.895Z",
- "hoy": "2026-11-27",
- "total": 274,
- "abiertas": 135,
+ "generado": "2026-11-28T18:58:05.449Z",
+ "hoy": "2026-11-28",
+ "total": 278,
+ "abiertas": 137,
  "items": [
-  {
-   "id": "011b71dae0a4",
-   "titulo": "African Union Development Agency Energize Africa Health Fellows Program 2027",
-   "url": "https://opportunitydesk.org/2026/11/25/energize-africa-health-fellows-program-2027/",
-   "resumen": "Deadline: November 27, 2026 Applications are open for the African Union Development Agency Energize Africa Health Fellows Program 2027. The African Union Development Agency invites applicants who are citizens of African Union Member States for the post of Energize Africa Health F",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-27",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-25",
-   "primeraVez": "2026-11-25",
-   "vistoUltimo": "2026-11-25"
-  },
-  {
-   "id": "88704b4f0485",
-   "titulo": "Dataphyte Foundation Infra-Watch Media Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/11/21/dataphyte-foundation-infra-watch-media-fellowship-2027/",
-   "resumen": "Deadline: November 27, 2026 Applications are open for the Dataphyte Foundation Infra-Watch Media Fellowship 2027. Dataphyte Foundation, in partnership with the Center for International Private Enterprise (CIPE), invites applications from Nigerian journalists to join a two-month i",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-27",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-22",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [
-    "civil"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-21",
-   "primeraVez": "2026-11-21",
-   "vistoUltimo": "2026-11-22"
-  },
-  {
-   "id": "be19615316fd",
-   "titulo": "BusinessDay Young Economists Writing Challenge 2026 (N450,000 in prizes)",
-   "url": "https://opportunitydesk.org/2026/11/14/businessday-young-economists-writing-challenge-2026/",
-   "resumen": "Deadline: November 27, 2026 Applications are invited for the BusinessDay Young Economists Writing Challenge 2026. Are you an Economics student with a bold perspective on the issues shaping Nigeria and Africa’s economic future? BusinessDay is inviting the next generation of econom",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-27",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-16",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-16"
-  },
   {
    "id": "08547f8656f4",
    "titulo": "Top 10+ Scholarships in Australia for International Students",
@@ -855,7 +781,7 @@
    "fechaLimite": "2026-12-11",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
@@ -863,7 +789,7 @@
    "paraPeru": false,
    "publicado": "2026-11-27",
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "94e24239cdae",
@@ -1008,6 +934,30 @@
    "vistoUltimo": "2026-11-09"
   },
   {
+   "id": "13310bf96e1b",
+   "titulo": "AI Diffusion Pathways for Agriculture (AIDPA) 2027",
+   "url": "https://opportunitydesk.org/2026/11/28/ai-diffusion-pathways-for-agriculture-2027/",
+   "resumen": "Deadline: December 15, 2026 Applications are open for the AI Diffusion Pathways for Agriculture (AIDPA) 2027. The AI Diffusion Pathways for Agriculture (AIDPA) is a six-month programme by the AI Hub for Sustainable Development (co-led by the Ministry of Enterprises and Made in It",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-28",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-28",
+   "primeraVez": "2026-11-28",
+   "vistoUltimo": "2026-11-28"
+  },
+  {
    "id": "9f079d98b14a",
    "titulo": "Cora Weiss Fellowship for Young Women Peacebuilders 2027 (Funded)",
    "url": "https://opportunitydesk.org/2026/11/25/cora-weiss-fellowship-for-young-women-peacebuilders-2027/",
@@ -1118,7 +1068,7 @@
    "fechaLimite": "2026-12-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1135,7 +1085,7 @@
    "paraPeru": false,
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-16",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "4c54c796e01b",
@@ -1149,7 +1099,7 @@
    "fechaLimite": "2026-12-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1164,7 +1114,7 @@
    "paraPeru": false,
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-16",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "a9bbc13b0cc4",
@@ -1413,7 +1363,7 @@
    "fechaLimite": "2026-12-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1426,7 +1376,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "ac2785eaf8e0",
@@ -1617,6 +1567,34 @@
    "vistoUltimo": "2026-11-15"
   },
   {
+   "id": "f42167fea787",
+   "titulo": "Universidad de Macao ofrece a peruanos becas de maestría en China",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1482233-universidad-de-macao-ofrece-a-peruanos-becas-de-maestria-en-china",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": "2027-01-02",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-28",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado",
+    "maestria"
+   ],
+   "areas": [
+    "ingenieria",
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-11-28",
+   "vistoUltimo": "2026-11-28"
+  },
+  {
    "id": "e03dee5b40e0",
    "titulo": "Ertegun Graduate Scholarships in the Humanities at University of Oxford",
    "url": "https://www.scholars4dev.com/ertegun-graduate-scholarships-oxford/",
@@ -1628,7 +1606,7 @@
    "fechaLimite": "2027-01-05",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1641,7 +1619,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "be7c684b5156",
@@ -1683,7 +1661,7 @@
    "fechaLimite": "2027-01-06",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1696,7 +1674,7 @@
    "paraPeru": false,
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "15dd6f5cf927",
@@ -1818,7 +1796,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -1828,7 +1806,7 @@
    "paraPeru": false,
    "publicado": "2026-11-27",
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "2dd4c92f5de3",
@@ -1859,6 +1837,30 @@
    "vistoUltimo": "2026-11-13"
   },
   {
+   "id": "9aca6d08b002",
+   "titulo": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+   "url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+   "resumen": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-28",
+   "estado": "abierta",
+   "niveles": [
+    "doctorado"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-28",
+   "primeraVez": "2026-11-28",
+   "vistoUltimo": "2026-11-28"
+  },
+  {
    "id": "dec390da6159",
    "titulo": "Google for Startups Accelerator: Sovereign AI 2027",
    "url": "https://opportunitydesk.org/2026/11/26/google-for-startups-accelerator-sovereign-ai-2027/",
@@ -1870,7 +1872,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [],
    "areas": [
@@ -1880,7 +1882,7 @@
    "paraPeru": false,
    "publicado": "2026-11-26",
    "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "794726eada9a",
@@ -1894,7 +1896,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1911,7 +1913,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "82b393e0ffe1",
@@ -2153,6 +2155,30 @@
    "vistoUltimo": "2026-11-08"
   },
   {
+   "id": "60565a160d7e",
+   "titulo": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
+   "url": "https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
+   "resumen": "Deadline: January 16, 2027 Applications for the Youth Entrepreneurship Incubation Programme (YEIP) 2027 are now open. The Youth Entrepreneurship Incubation Programme (YEIP) is a free programme supported by Citi Foundation, designed to equip young Nigerians aged 18–35 with the fin",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-16",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-28",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-28",
+   "primeraVez": "2026-11-28",
+   "vistoUltimo": "2026-11-28"
+  },
+  {
    "id": "233854ead10b",
    "titulo": "Tres artistas exbecarios de Fundación Carolina participan en la exposición colectiva «Ámame como soy», en Casa de América",
    "url": "https://www.fundacioncarolina.es/tres-artistas-exbecarios-de-fundacion-carolina-participan-en-la-exposicion-colectiva-amame-como-soy-en-casa-de-america/",
@@ -2172,7 +2198,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "d3ae1f79cbc3",
@@ -2186,7 +2212,7 @@
    "fechaLimite": "2027-01-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2200,7 +2226,7 @@
    "paraPeru": true,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "6d751291d095",
@@ -2344,7 +2370,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-16",
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2360,7 +2386,7 @@
    "paraPeru": false,
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-16",
-   "vistoUltimo": "2026-11-27",
+   "vistoUltimo": "2026-11-28",
    "cambioFecha": {
     "antes": "2026-11-16",
     "ahora": "2027-01-22",
@@ -2411,7 +2437,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "39fd361e6e76",
@@ -2453,9 +2479,7 @@
    "verificado": "2026-11-27",
    "estado": "abierta",
    "niveles": [
-    "maestria",
-    "curso",
-    "investigacion"
+    "maestria"
    ],
    "areas": [
     "gestion"
@@ -2464,7 +2488,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "95f9561ff3fe",
@@ -2599,7 +2623,7 @@
    "fechaLimite": "2027-02-01",
    "ultimaPasada": "2026-03-30",
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2610,7 +2634,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "979af1d3ec99",
@@ -2729,6 +2753,28 @@
    "vistoUltimo": "2026-11-17"
   },
   {
+   "id": "ea9391c48261",
+   "titulo": "African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027",
+   "url": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
+   "resumen": "Deadline: February 15, 2027 Applications are open for the African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027. The Young Insurance Professionals Programme (YIPP) is a free online training programme designed for young professionals und",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-28",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-28",
+   "primeraVez": "2026-11-28",
+   "vistoUltimo": "2026-11-28"
+  },
+  {
    "id": "23a36156758c",
    "titulo": "Iso Lomso Fellowships 2028 (Funded)",
    "url": "https://opportunitydesk.org/2026/11/25/iso-lomso-fellowships-2028/",
@@ -2801,7 +2847,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "0d264facd123",
@@ -2981,7 +3027,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2996,7 +3042,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "3fde5d87502e",
@@ -3159,7 +3205,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "353a645650ce",
@@ -3230,7 +3276,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": "2026-09-30",
    "fechaAprox": true,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -3240,7 +3286,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "2d0ee86174ff",
@@ -3450,7 +3496,31 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
+  },
+  {
+   "id": "1bb9f807152c",
+   "titulo": "Hoffmann Leaders for Planetary Futures 2027",
+   "url": "https://opportunitydesk.org/2026/11/28/hoffmann-leaders-for-planetary-futures-2027/",
+   "resumen": "Deadline: Unspecified Applications are open for the Hoffmann Leaders for Planetary Futures 2027. Science and evidence are opening new ways to restore nature and tackle climate change, but are not yet shaping decisions at the pace and scale needed. Hoffmann Leaders for Planetary F",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-28",
+   "primeraVez": "2026-11-28",
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "d957c8d58c55",
@@ -3466,16 +3536,13 @@
    "fechaAprox": false,
    "verificado": "2026-11-27",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "curso"
-   ],
+   "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "d9d3cf6c0f7a",
@@ -3501,7 +3568,7 @@
    "paraPeru": false,
    "publicado": "2026-11-27",
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "4560ced8374c",
@@ -3526,7 +3593,7 @@
    "paraPeru": false,
    "publicado": "2026-11-27",
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "4fab93cb8d8b",
@@ -3552,7 +3619,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "9f3e32ee9163",
@@ -3670,7 +3737,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "3260c1ebd66f",
@@ -3716,7 +3783,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "a2d99419b5f1",
@@ -3762,7 +3829,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-21",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "81ede3329dad",
@@ -3776,17 +3843,20 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-20",
+   "verificado": "2026-11-28",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado"
+    "pregrado",
+    "curso"
    ],
-   "areas": [],
+   "areas": [
+    "ingenieria"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-20",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "f59d635c283d",
@@ -3829,15 +3899,14 @@
    "verificado": "2026-11-27",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
-   "cobertura": "parcial",
+   "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "17cfd86fec09",
@@ -3951,7 +4020,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "841c69885e5d",
@@ -4078,7 +4147,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "6bb1a19baf36",
@@ -4222,7 +4291,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "72c5009af8b1",
@@ -4430,17 +4499,14 @@
    "estado": "por-confirmar",
    "niveles": [
     "pregrado",
-    "maestria",
     "curso"
    ],
-   "areas": [
-    "gestion"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "cc7801405798",
@@ -4462,7 +4528,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "d5c5d0326486",
@@ -4486,7 +4552,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "90826bdb2acb",
@@ -4578,7 +4644,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4602,7 +4668,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4624,7 +4690,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "cee663f2951b",
@@ -4646,7 +4712,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "bbf097c9af59",
@@ -4668,7 +4734,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "1a37543a047c",
@@ -4692,7 +4758,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "b2ae51ea98ad",
@@ -4716,7 +4782,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "55c6c9e219f5",
@@ -4741,7 +4807,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "e51304633dcb",
@@ -4765,7 +4831,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "b857117cfd8f",
@@ -4789,31 +4855,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
-  },
-  {
-   "id": "bfdfb6bae497",
-   "titulo": "Examen de Beca 18 del Pronabec se realizará el 22 de noviembre",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1460671-examen-de-beca-18-del-pronabec-se-realizara-el-22-de-noviembre",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "d72f4b000fee",
@@ -4837,7 +4879,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "4db96c9594ed",
@@ -4863,7 +4905,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "3b5016ced3d7",
@@ -4891,7 +4933,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "77418871aea5",
@@ -4919,7 +4961,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "d51f18b203cc",
@@ -4945,7 +4987,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "0b6e33a74b2a",
@@ -4971,7 +5013,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "64c1caf011b9",
@@ -4999,7 +5041,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "6f999ce2b5cb",
@@ -5025,7 +5067,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "64139aeaec1c",
@@ -5051,7 +5093,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "5faf7896bfa2",
@@ -5078,7 +5120,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "bca599a069fc",
@@ -5103,7 +5145,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "1ce860e401f1",
@@ -5130,7 +5172,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "a2b8b9460213",
@@ -5158,7 +5200,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "ec301f8798ff",
@@ -5184,7 +5226,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "7a779131cfd9",
@@ -5198,7 +5240,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -5209,6 +5251,30 @@
     "gestion"
    ],
    "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-11-28"
+  },
+  {
+   "id": "bfdfb6bae497",
+   "titulo": "Examen de Beca 18 del Pronabec se realizará el 22 de noviembre",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1460671-examen-de-beca-18-del-pronabec-se-realizara-el-22-de-noviembre",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-25",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado"
+   ],
+   "areas": [],
+   "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
@@ -6316,7 +6382,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "3e2700bbb6ab",
@@ -6340,7 +6406,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "c7a979b3e3ba",
@@ -6364,7 +6430,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "ef80cdc067da",
@@ -6378,7 +6444,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-11-27",
+   "verificado": "2026-11-28",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -6391,57 +6457,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-27"
-  },
-  {
-   "id": "a4a029a90c59",
-   "titulo": "Wave Winter Research Fellowship 2026-2027",
-   "url": "https://opportunitydesk.org/2026/11/10/wave-winter-research-fellowship-2026-2027/",
-   "resumen": "Deadline: November 13, 2026 Applications are open for the Wave Winter Research Fellowship 2026-2027. The Wave Winter Research Fellowship (November 15, 2026 – January 15, 2027) is an 8-week scientific research and engineering incubator guided directly by Regeneron ISEF winners and",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-13",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "vencida",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-10",
-   "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
-   "id": "909e48a4bfd6",
-   "titulo": "Debt Accountability Journalism Fellowship 2027 for Nigerian Journalists",
-   "url": "https://opportunitydesk.org/2026/11/10/debt-accountability-journalism-fellowship-2027/",
-   "resumen": "Deadline: November 13, 2026 Applications are open for the Debt Accountability Journalism Fellowship 2027. The International Budget Partnership (IBP) Nigeria, in partnership with the Westminster Foundation for Democracy (WFD) Nigeria, is organising a Debt Accountability Journalism",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-13",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "vencida",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-10",
-   "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-11-11"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "019d069e9e37",
@@ -6891,7 +6907,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-11-27"
+   "vistoUltimo": "2026-11-28"
   },
   {
    "id": "225d6fa708e3",
@@ -6962,6 +6978,80 @@
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
    "vistoUltimo": "2026-11-24"
+  },
+  {
+   "id": "011b71dae0a4",
+   "titulo": "African Union Development Agency Energize Africa Health Fellows Program 2027",
+   "url": "https://opportunitydesk.org/2026/11/25/energize-africa-health-fellows-program-2027/",
+   "resumen": "Deadline: November 27, 2026 Applications are open for the African Union Development Agency Energize Africa Health Fellows Program 2027. The African Union Development Agency invites applicants who are citizens of African Union Member States for the post of Energize Africa Health F",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-11-27",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-25",
+   "estado": "vencida",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-25",
+   "primeraVez": "2026-11-25",
+   "vistoUltimo": "2026-11-25"
+  },
+  {
+   "id": "88704b4f0485",
+   "titulo": "Dataphyte Foundation Infra-Watch Media Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/11/21/dataphyte-foundation-infra-watch-media-fellowship-2027/",
+   "resumen": "Deadline: November 27, 2026 Applications are open for the Dataphyte Foundation Infra-Watch Media Fellowship 2027. Dataphyte Foundation, in partnership with the Center for International Private Enterprise (CIPE), invites applications from Nigerian journalists to join a two-month i",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-11-27",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-22",
+   "estado": "vencida",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [
+    "civil"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-21",
+   "primeraVez": "2026-11-21",
+   "vistoUltimo": "2026-11-22"
+  },
+  {
+   "id": "be19615316fd",
+   "titulo": "BusinessDay Young Economists Writing Challenge 2026 (N450,000 in prizes)",
+   "url": "https://opportunitydesk.org/2026/11/14/businessday-young-economists-writing-challenge-2026/",
+   "resumen": "Deadline: November 27, 2026 Applications are invited for the BusinessDay Young Economists Writing Challenge 2026. Are you an Economics student with a bold perspective on the issues shaping Nigeria and Africa’s economic future? BusinessDay is inviting the next generation of econom",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-11-27",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-16",
+   "estado": "vencida",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-14",
+   "primeraVez": "2026-11-14",
+   "vistoUltimo": "2026-11-16"
   }
  ],
  "salud": [
@@ -6973,7 +7063,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "prociencia",
@@ -6983,7 +7073,7 @@
    "ok": true,
    "items": 6,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "daad-maestria",
@@ -6993,7 +7083,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "daad-doctorado",
@@ -7003,7 +7093,7 @@
    "ok": true,
    "items": 11,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "oea",
@@ -7023,7 +7113,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "fulbright-peru",
@@ -7033,7 +7123,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "erasmus-mundus",
@@ -7043,7 +7133,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "fundacion-carolina",
@@ -7053,7 +7143,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "scholars4dev",
@@ -7063,7 +7153,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   },
   {
    "id": "opportunitydesk",
@@ -7073,7 +7163,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-11-27"
+   "ultimaOk": "2026-11-28"
   }
  ]
 }
