@@ -1,67 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-02T09:01:32.086Z",
- "hoy": "2026-12-02",
- "total": 270,
- "abiertas": 136,
+ "generado": "2026-12-03T13:26:51.892Z",
+ "hoy": "2026-12-03",
+ "total": 262,
+ "abiertas": 133,
  "items": [
-  {
-   "id": "39072891d081",
-   "titulo": "Council of Europe Grants for Civil Society Organisations 2026 (up to €20,000)",
-   "url": "https://opportunitydesk.org/2026/11/14/council-of-europe-grants-for-civil-society-organisations-2026/",
-   "resumen": "Deadline: December 2, 2026 Applications are open for the Council of Europe Grants for Civil Society Organisations 2026. The Council of Europe’s democratic institutions and civil society division is giving out grants to strengthen democracy and support civil society to engage with",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-02",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-15",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [
-    "civil"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-15"
-  },
-  {
-   "id": "b4c6a1d16e26",
-   "titulo": "Top 25 University Scholarships Open to ALL* International Students",
-   "url": "https://www.scholars4dev.com/university-scholarships-for-all-international-students/",
-   "resumen": "©iStock.com/Rawpixel Not everyone can apply to just any scholarship. You have to meet certain criteria to be eligible, and one of those criteria is often your nationality: many scholarships are only for students from a specific region or country. The university scholarships below",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-02",
-   "ultimaPasada": "2026-11-01",
-   "fechaAprox": false,
-   "verificado": "2026-11-13",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": false,
-   "publicado": "2026-11-13",
-   "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-11-13"
-  },
   {
    "id": "91f7d0e9d9e4",
    "titulo": "Open Call: Travel Stipends for Digital Democracy Edinburgh 2027",
@@ -83,52 +26,6 @@
    "publicado": "2026-11-18",
    "primeraVez": "2026-11-18",
    "vistoUltimo": "2026-11-18"
-  },
-  {
-   "id": "d1742a7c8bec",
-   "titulo": "Obama Foundation Leaders Program 2027-2028",
-   "url": "https://opportunitydesk.org/2026/11/10/obama-foundation-leaders-program-2027-2028/",
-   "resumen": "Deadline: December 4, 2026 Applications are open for the Obama Foundation Leaders Program 2027-2028. The Obama Foundation Leaders Program is an eight-month, global virtual leadership development journey. Designed for changemakers aged 24 to 45 across various sectors, the program ",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-04",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-10",
-   "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
-   "id": "48108df1d00c",
-   "titulo": "ICANN Fellowship Program 2027 to Attend ICANN89 Policy Forum in Vancouver, Canada (Funded)",
-   "url": "https://opportunitydesk.org/2026/11/09/icann-fellowship-program-2027/",
-   "resumen": "Deadline: December 5, 2026 Applications are open for the ICANN Fellowship Program 2027. The goal of the ICANN Fellowship Program is to strengthen the representation of the multistakeholder model by fostering opportunities for individuals from underserved and underrepresented comm",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-05",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
   },
   {
    "id": "7d460d7c1a89",
@@ -301,30 +198,6 @@
    "vistoUltimo": "2026-11-16"
   },
   {
-   "id": "f38d55bc92f4",
-   "titulo": "Commonwealth Shared Scholarship Programme 2027/2028 to Study in the U.K. (Fully-funded)",
-   "url": "https://opportunitydesk.org/2026/11/11/commonwealth-shared-scholarship-programme-2027-2028/",
-   "resumen": "Deadline: December 8, 2026 Applications are open for the Commonwealth Shared Scholarship Programme 2027/2028. The Commonwealth Shared Scholarship programme is one of three Master’s programmes offered by the Commonwealth Scholarship Commission. The Commonwealth Scholarship Commiss",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-08",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
    "id": "d7fcd949f9ea",
    "titulo": "United Nations ECA Senior Fellowship Programme 2027",
    "url": "https://opportunitydesk.org/2026/12/01/united-nations-eca-senior-fellowship-programme-2027/",
@@ -417,6 +290,30 @@
    "publicado": "2026-11-13",
    "primeraVez": "2026-11-14",
    "vistoUltimo": "2026-11-15"
+  },
+  {
+   "id": "b1d2071dd79d",
+   "titulo": "Duolingo University Access Programme for Bachelor Degrees 2027",
+   "url": "https://opportunitydesk.org/2026/12/03/duolingo-university-access-programme-for-bachelor-degrees-2027/",
+   "resumen": "Deadline: December 11, 2026 Applications are open for the Duolingo University Access Programme for Bachelor Degrees 2027. The UNHCR is pleased to share an opportunity for prospective refugee students and other eligible learners seeking access to higher education opportunities abr",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-11",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-03",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "5514d612fbbe",
@@ -535,30 +432,6 @@
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-16",
    "vistoUltimo": "2026-11-16"
-  },
-  {
-   "id": "087113edbef8",
-   "titulo": "African Wildlife Foundation (AWF) Geospatial Leaders Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/11/11/awf-geospatial-leaders-fellowship-2027/",
-   "resumen": "Deadline: December 14, 2026 Applications are open for the African Wildlife Foundation (AWF) Geospatial Leaders Fellowship 2027. The AWF Geospatial Leaders Fellowship is a ten-month Pan-African programme that brings together mid-level conservation GIS professionals from NGOs, gove",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-14",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-11"
   },
   {
    "id": "ef8cae7b6dc9",
@@ -766,30 +639,6 @@
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-16",
    "vistoUltimo": "2026-11-29"
-  },
-  {
-   "id": "a9bbc13b0cc4",
-   "titulo": "QNX Global Hackathon 2026 ($50,000 in prizes)",
-   "url": "https://opportunitydesk.org/2026/11/09/qnx-global-hackathon-2026/",
-   "resumen": "Deadline: December 15, 2026 Applications are open for the QNX Global Hackathon 2026. For decades, QNX has been running the systems people bet their lives on, from medical devices and factory floors to trains, robots, and more than 275 million vehicles. It guarantees not just that",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-15",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
   },
   {
    "id": "48d27cb8a10e",
@@ -1001,6 +850,28 @@
    "publicado": "2026-11-25",
    "primeraVez": "2026-11-25",
    "vistoUltimo": "2026-11-25"
+  },
+  {
+   "id": "6f728785e8ff",
+   "titulo": "AWS re/Start Cloud Programme 2027 (Fully-funded)",
+   "url": "https://opportunitydesk.org/2026/12/03/aws-re-start-cloud-programme-2027/",
+   "resumen": "Deadline: December 31, 2026 Applications are open for the AWS re/Start Cloud Programme 2027. The AWS re/Start is a free, 12-week, full time skills development program that prepares unemployed or underemployed individuals for entry-level careers in the cloud. AWS re/Start is colla",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-03",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "104d8306d346",
@@ -1261,7 +1132,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-28",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "e03dee5b40e0",
@@ -1289,34 +1160,6 @@
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
    "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "be7c684b5156",
-   "titulo": "Benjamin A. Gilman International Scholarship for US Citizens to Study Abroad",
-   "url": "https://www.scholars4dev.com/benjamin-a-gilman-international-scholarship/",
-   "resumen": "U.S. Department of State Courses/internships Deadline: 25 Feb 2027 (twice a year) Study in: Countries outside the U.S. Course starts May 2027-April 2028 Brief description: The Benjamin A. Gilman International Scholarship Program gives merit-based scholarships to American undergra",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-01-05",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
   },
   {
    "id": "58f82f18e6a6",
@@ -1616,7 +1459,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1634,7 +1477,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "bf03feb53ed9",
@@ -1648,7 +1491,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "doctorado",
@@ -1660,7 +1503,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "d239d594c03a",
@@ -1713,6 +1556,30 @@
    "publicado": "2026-11-13",
    "primeraVez": "2026-11-13",
    "vistoUltimo": "2026-11-13"
+  },
+  {
+   "id": "e166191e4b3d",
+   "titulo": "SVRI Early Career Research Fellowships 2027 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/03/svri-early-career-research-fellowships-2027-funded/",
+   "resumen": "Deadline: January 15, 2027 Applications are open for the SVRI Early Career Research Fellowships 2027. Too often, research on violence against women and violence against children in low- and middle-income countries is led and funded by institutions in high-income countries. This s",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-03",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "6098d7cda4c5",
@@ -1799,7 +1666,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1816,7 +1683,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "82b393e0ffe1",
@@ -2069,14 +1936,12 @@
    "verificado": "2026-12-02",
    "estado": "abierta",
    "niveles": [],
-   "areas": [
-    "ambiental"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "d3ae1f79cbc3",
@@ -2090,7 +1955,7 @@
    "fechaLimite": "2027-01-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2104,7 +1969,7 @@
    "paraPeru": true,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "b035b6a3773b",
@@ -2118,7 +1983,7 @@
    "fechaLimite": "2027-01-18",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2133,7 +1998,7 @@
    "paraPeru": false,
    "publicado": "2026-12-02",
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "8e4face79734",
@@ -2190,34 +2055,6 @@
    "vistoUltimo": "2026-11-12"
   },
   {
-   "id": "291c186928cc",
-   "titulo": "Boren Awards for USA students to Study Abroad",
-   "url": "https://www.scholars4dev.com/boren-awards-for-usa-students-to-study-abroad/",
-   "resumen": "National Security Education Program Study abroad programs Deadline: 20/27 Jan 2027 (annual) Study in: Countries outside the U.S. Course starts June 2027-1 March 2028 Brief description: Boren Awards are an initiative of the Defense Language and National Security Education Office. ",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-01-20",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
    "id": "358497ebbb65",
    "titulo": "New Scholarships in the UK, Flanders, France and the Netherlands",
    "url": "https://www.scholars4dev.com/new-scholarships-30-november-2026/",
@@ -2229,7 +2066,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-30",
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2244,7 +2081,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "82ccd6b59013",
@@ -2342,44 +2179,64 @@
    "verificado": "2026-12-02",
    "estado": "abierta",
    "niveles": [
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
+    "curso"
    ],
-   "areas": [
-    "ingenieria"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
-   "id": "39fd361e6e76",
-   "titulo": "Career Pathways Initiative Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/11/10/career-pathways-initiative-fellowship-2027/",
-   "resumen": "Deadline: January 29, 2027 Applications are open for the Career Pathways Initiative Fellowship 2027. Are you a first-generation, low-income (FGLI) undergraduate college student looking for an internship or your first job? Tired of spending hours on job applications and hearing no",
+   "id": "496312b89fdf",
+   "titulo": "JSPS–UNU Postdoctoral Fellowship Programme 2027 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/03/jsps-unu-postdoctoral-fellowship-programme-2027/",
+   "resumen": "Deadline: January 31, 2027 Applications are open for the JSPS–UNU Postdoctoral Fellowship Programme 2027. UNU offers postdoctoral fellowships to provide young scholars and policymakers, especially from the developing world, with a multidisciplinary context within which to pursue ",
    "fuente": "opportunitydesk",
    "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
    "pais": "Internacional",
    "idioma": "en",
-   "fechaLimite": "2027-01-29",
+   "fechaLimite": "2027-01-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-11",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
-    "pregrado",
+    "doctorado",
+    "posdoc",
     "investigacion"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
-   "publicado": "2026-11-10",
-   "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-11-11"
+   "publicado": "2026-12-03",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "9759628bf35b",
+   "titulo": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+   "resumen": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders from national, ethnic, religious, and ling",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-02",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "e325c9414c96",
@@ -2540,7 +2397,7 @@
    "fechaLimite": "2027-02-01",
    "ultimaPasada": "2026-03-30",
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2551,7 +2408,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "979af1d3ec99",
@@ -2670,6 +2527,80 @@
    "vistoUltimo": "2026-11-17"
   },
   {
+   "id": "413adfe4f3a8",
+   "titulo": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
+   "url": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+   "resumen": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027. With support from its “Special Research Fund” (BOF) Ghent University grants annually 15 PhD “sandwich” scholarships t",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-09",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "doctorado",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-02",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "f549729275a1",
+   "titulo": "Beit Trust Postgraduate Scholarships 2027/2028 (Fully-funded)",
+   "url": "https://opportunitydesk.org/2026/12/03/beit-trust-postgraduate-scholarships-2027-2028/",
+   "resumen": "Deadline: February 12, 2027 Applications are open for the Beit Trust Postgraduate Scholarships 2027/2028. In 2026, the Trust awarded 19 scholarships at British and South African universities, with the help of generous academic partnerships with leading institutions. Beit Trust Sc",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-12",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado",
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-03",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "51fc0988869b",
+   "titulo": "World Press Institute (WPI) Fellowships 2027 (Funded)",
+   "url": "https://opportunitydesk.org/2026/12/03/world-press-institute-fellowships-2027/",
+   "resumen": "Deadline: February 15, 2027 Applications are open for the World Press Institute (WPI) Fellowships 2027. Each year, hundreds of professional journalists from around the world apply for up to 10 WPI fellowship slots. The chosen finalists represent some of the best journalists in th",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-03",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
    "id": "ea9391c48261",
    "titulo": "African Reinsurance Corporation (Africa Re) Young Insurance Professionals Programme (YIPP) – 2027",
    "url": "https://opportunitydesk.org/2026/11/28/africa-re-young-insurance-professionals-programme-2027/",
@@ -2716,6 +2647,28 @@
    "vistoUltimo": "2026-11-27"
   },
   {
+   "id": "62f86a886618",
+   "titulo": "Royal Society Africa Prize 2027 (£15,000 grant)",
+   "url": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
+   "resumen": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027. The Africa Prize is awarded to scientists based in Africa who are making an innovative contribution to the biological or physical sciences which contributes significantly to capacity buildin",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-19",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-02",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
    "id": "6c3665469376",
    "titulo": "Concytec impulsa la colaboración entre investigadores de Perú y Paraguay con nuevo concurso de biotecnología",
    "url": "https://www.gob.pe/institucion/prociencia/noticias/1467340-concytec-impulsa-la-colaboracion-entre-investigadores-de-peru-y-paraguay-con-nuevo-concurso-de-biotecnologia",
@@ -2730,8 +2683,7 @@
    "verificado": "2026-12-02",
    "estado": "abierta",
    "niveles": [
-    "curso",
-    "investigacion"
+    "curso"
    ],
    "areas": [
     "ingenieria",
@@ -2741,7 +2693,36 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "a19b712b3db6",
+   "titulo": "Peruanos podrán estudiar en Suecia con becas de la Universidad Tecnológica de Luleå",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1483770-peruanos-podran-estudiar-en-suecia-con-becas-de-la-universidad-tecnologica-de-lulea",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": "2027-02-28",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "abierta",
+   "niveles": [
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "ingenieria",
+    "ambiental",
+    "civil"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "0d264facd123",
@@ -2921,7 +2902,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2936,7 +2917,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "3fde5d87502e",
@@ -3030,7 +3011,7 @@
    "fechaLimite": "2027-03-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -3044,7 +3025,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "e5e57397ba11",
@@ -3191,7 +3172,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -3206,7 +3187,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "e0458e7f6782",
@@ -3290,36 +3271,6 @@
    "vistoUltimo": "2026-11-22"
   },
   {
-   "id": "c2f7bc934bb0",
-   "titulo": "Australia Awards Masters Scholarships for Africa",
-   "url": "https://www.scholars4dev.com/australia-awards-masters-scholarships-for-africa/",
-   "resumen": "Australian Government Masters Degree Deadline: around Apr 2027 (annual) Study in: Australia Course starts 2028 Brief description: Australia Awards Scholarships are offered by the Australian Government to eligible African candidates for Master’s study in Australia. The program loo",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-04-30",
-   "ultimaPasada": null,
-   "fechaAprox": true,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "ambiental",
-    "mineria",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
    "id": "f4208905cfee",
    "titulo": "Loughborough-Ferguson Trust African Scholarship at Loughborough University",
    "url": "https://www.scholars4dev.com/loughborough-university-graduate-school-development-trust-africa-scholarships/",
@@ -3365,67 +3316,6 @@
    "publicado": "2026-11-21",
    "primeraVez": "2026-11-21",
    "vistoUltimo": "2026-11-23"
-  },
-  {
-   "id": "4750d8386680",
-   "titulo": "The Marshall Scholarship for US citizens to study in the UK",
-   "url": "https://www.scholars4dev.com/the-marshall-scholarship-for-americans-to-study-in-the-uk/",
-   "resumen": "Marshall Aid Commemoration Commission Masters/PhD Degree Deadline: around Sept 2027 (Annual) Study in: UK Course starts Autumn 2028 Brief description: Marshall Scholarships finance young Americans of high ability to study for a graduate degree in the United Kingdom. Up to 50 youn",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-09-30",
-   "ultimaPasada": null,
-   "fechaAprox": true,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
-   "id": "7de0dc4b4043",
-   "titulo": "Rhodes Scholarships at Oxford University for International Students",
-   "url": "https://www.scholars4dev.com/rhodes-international-scholarships-at-oxford-university/",
-   "resumen": "Rhodes Scholarship Fund Masters/PhD Degree Deadline: varies, around July-Oct 2027 (annual) Study in: UK Course starts October 2028 Brief description: The Rhodes Scholarships are postgraduate awards supporting exceptional all-round students at the University of Oxford. Established",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-10-31",
-   "ultimaPasada": null,
-   "fechaAprox": true,
-   "verificado": "2026-11-11",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
   },
   {
    "id": "08e5e65a0c1a",
@@ -3474,6 +3364,53 @@
    "vistoUltimo": "2026-11-29"
   },
   {
+   "id": "1ee183fa9142",
+   "titulo": "Pronabec recibe reconocimiento por programa de voluntariado que promueve permanencia de becarios",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1483592-pronabec-recibe-reconocimiento-por-programa-de-voluntariado-que-promueve-permanencia-de-becarios",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "f09770d04d02",
+   "titulo": "Ilu Jane from Nigeria is OD Young Person of the Month – December 2026",
+   "url": "https://opportunitydesk.org/2026/12/02/ilu-jane-from-nigeria-is-od-young-person-of-the-month-december-2026/",
+   "resumen": "Popularly known as Ilu Jane, Janet is a Nigerian writer, girl-child advocate, social media manager, virtual assistant and personal development enthusiast. She is the founder of The Refined Woman, a movement inspired by her personal journey of healing from sexual abuse and her com",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-02",
+   "primeraVez": "2026-12-03",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
    "id": "4d32803b02d6",
    "titulo": "Puno es la segunda región con más asistentes al examen nacional de Beca 18",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1483353-puno-es-la-segunda-region-con-mas-asistentes-al-examen-nacional-de-beca-18",
@@ -3488,15 +3425,14 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "3ab9d27e1193",
@@ -3513,18 +3449,14 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
+    "maestria"
    ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": true,
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "f03ae75b16db",
@@ -3541,15 +3473,14 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "f6e4970811bc",
@@ -3643,7 +3574,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "d9d3cf6c0f7a",
@@ -3720,7 +3651,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "9f3e32ee9163",
@@ -3831,18 +3762,14 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "curso",
-    "investigacion"
+    "curso"
    ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "3260c1ebd66f",
@@ -3881,15 +3808,14 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "a2d99419b5f1",
@@ -3935,7 +3861,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-21",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "81ede3329dad",
@@ -3959,7 +3885,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-20",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "f59d635c283d",
@@ -4009,7 +3935,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "17cfd86fec09",
@@ -4123,7 +4049,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "841c69885e5d",
@@ -4244,15 +4170,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado"
-   ],
+   "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "6bb1a19baf36",
@@ -4396,7 +4320,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "72c5009af8b1",
@@ -4611,7 +4535,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "cc7801405798",
@@ -4633,7 +4557,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "d5c5d0326486",
@@ -4647,41 +4571,18 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-25",
+   "verificado": "2026-12-03",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado"
+    "pregrado",
+    "curso"
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-12-02"
-  },
-  {
-   "id": "90826bdb2acb",
-   "titulo": "Chatham House Research Fellow Africa Programme 2026-2027",
-   "url": "https://opportunitydesk.org/2026/11/09/chatham-house-research-fellow-africa-programme-2026-2027/",
-   "resumen": "Deadline: Ongoing Applications are open for the Chatham House Research Fellow Africa Programme 2026-2027. Housed within Chatham House, the Africa Programme supports improved understanding of politics, security, economies and socio-economic change across Africa, as well as the shi",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "819c1ff2f05f",
@@ -4697,17 +4598,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
-   "niveles": [
-    "curso"
-   ],
-   "areas": [
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4724,15 +4621,14 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "bbf097c9af59",
@@ -4748,19 +4644,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": true,
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4776,17 +4666,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
-   "niveles": [
-    "curso"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "cee663f2951b",
@@ -4802,16 +4688,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
+   "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "1a37543a047c",
@@ -4828,18 +4711,354 @@
    "verificado": "2026-12-02",
    "estado": "por-confirmar",
    "niveles": [
-    "maestria",
-    "doctorado",
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "d72f4b000fee",
+   "titulo": "Financiamiento para atender desafíos prioritarios del país: Concytec - Prociencia, presenta el Calendario de Concursos 2027",
+   "url": "https://www.gob.pe/institucion/concytec/noticias/1433521-financiamiento-para-atender-desafios-prioritarios-del-pais-concytec-prociencia-presenta-el-calendario-de-concursos-2027",
+   "resumen": "",
+   "fuente": "prociencia",
+   "fuenteNombre": "ProCiencia – Concytec (noticias oficiales en gob.pe)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-02",
+   "estado": "por-confirmar",
+   "niveles": [
     "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "709e052cbcd4",
+   "titulo": "Programas / Proyectos",
+   "url": "https://www.oas.org/oocpp/default.aspx?lang=es",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "6224ea37b475",
+   "titulo": "Becas para estudios académicos",
+   "url": "https://www.oas.org/es/becas/default.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "5d9c66951d6c",
+   "titulo": "Programa de Becas Académicas de la OEA(Postgrado)",
+   "url": "https://www.oas.org/es/becas/Programa_Becas_Academicas_OEA_2026.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "cce000f3b4a2",
+   "titulo": "Programa de Becas Académicas de la OEA (Grado)",
+   "url": "http://www.oas.org/en/scholarships/specaf_2026.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "45d2a74fd85c",
+   "titulo": "Becas Brasil",
+   "url": "https://www.oas.org/en/scholarships/brazil_2024.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "56265b2ee48a",
+   "titulo": "Becas México",
+   "url": "https://www.oas.org/es/becas/Mexico/Convocatoria_Secihti_OEA2026.pdf",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "07b4b7c403ba",
+   "titulo": "El Programa de Becas Académicas (ASP)",
+   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/ASP%20ESP.pdf",
+   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "fb3b472d817b",
+   "titulo": "Manual de Procedimientos de Becas OEA",
+   "url": "http://www.oas.org/es/becas/ManualdeProcedimientos.pdf",
+   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "b53249a26e4f",
+   "titulo": "El Programa de Alianzas para la Educación y la Capacitación (PAEC)",
+   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/PAEC%20ESP.pdf",
+   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "3fe6afc92bbb",
+   "titulo": "Becas Brasil PAEC OEA y GCUB Mob",
+   "url": "https://www.oas.org/en/scholarships/PAEC/2026/[EN%7D%20Call%20for%20Applications%20GCUB-Mob%20N.%20001_2026%20.pdf",
+   "resumen": "Becas Brasil PAEC OEA y GCUB Mob Programas de Maestría y Doctorado presenciales en Brasil Portugués 6 de julio de 2026 Presencial (Brasil) Grupo de Cooperación Internacional de Universidades Brasileñas (GCUB) PAEC",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "doctorado"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "2504b353449f",
+   "titulo": "Programa de Becas Académicas de la OEA",
+   "url": "http://www.oas.org/en/scholarships/regularprogram/2026/2026%20Academic%20Program%20-%20Candidatos%20Seleccionados1.pdf",
+   "resumen": "Programa de Becas Académicas de la OEA (Convocatoria de Becas para Estudios e Investigación de Postgrado 2026) Españo/Inglés Consulte a la ONE en su pais Resultados Presencial, a distancia (en línea) o una combinación de ambas Consorcio de Universidades de la OEA. Programa de Bec",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "investigacion"
    ],
    "areas": [
     "gestion"
    ],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "f5dc38a26511",
+   "titulo": "Empleos y Pasantías",
+   "url": "http://www.oas.org/dhrs/dhr/employment_opportunities.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
+  },
+  {
+   "id": "7a779131cfd9",
+   "titulo": "Erasmus Mundus – Maestrías conjuntas en Europa",
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "resumen": "",
+   "fuente": "erasmus-mundus",
+   "fuenteNombre": "Erasmus Mundus (UE)",
+   "pais": "Unión Europea",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "ingenieria",
+    "ambiental",
+    "gestion"
+   ],
+   "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "b2ae51ea98ad",
@@ -4885,62 +5104,6 @@
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
-  },
-  {
-   "id": "d72f4b000fee",
-   "titulo": "Financiamiento para atender desafíos prioritarios del país: Concytec - Prociencia, presenta el Calendario de Concursos 2027",
-   "url": "https://www.gob.pe/institucion/concytec/noticias/1433521-financiamiento-para-atender-desafios-prioritarios-del-pais-concytec-prociencia-presenta-el-calendario-de-concursos-2027",
-   "resumen": "",
-   "fuente": "prociencia",
-   "fuenteNombre": "ProCiencia – Concytec (noticias oficiales en gob.pe)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-02",
-   "estado": "por-confirmar",
-   "niveles": [
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": true,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
-  },
-  {
-   "id": "7a779131cfd9",
-   "titulo": "Erasmus Mundus – Maestrías conjuntas en Europa",
-   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-   "resumen": "",
-   "fuente": "erasmus-mundus",
-   "fuenteNombre": "Erasmus Mundus (UE)",
-   "pais": "Unión Europea",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-02",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": "completa",
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
@@ -5414,294 +5577,6 @@
    "vistoUltimo": "2026-11-25"
   },
   {
-   "id": "709e052cbcd4",
-   "titulo": "Programas / Proyectos",
-   "url": "https://www.oas.org/oocpp/default.aspx?lang=es",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "6224ea37b475",
-   "titulo": "Becas para estudios académicos",
-   "url": "https://www.oas.org/es/becas/default.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "5d9c66951d6c",
-   "titulo": "Programa de Becas Académicas de la OEA(Postgrado)",
-   "url": "https://www.oas.org/es/becas/Programa_Becas_Academicas_OEA_2026.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "cce000f3b4a2",
-   "titulo": "Programa de Becas Académicas de la OEA (Grado)",
-   "url": "http://www.oas.org/en/scholarships/specaf_2026.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "45d2a74fd85c",
-   "titulo": "Becas Brasil",
-   "url": "https://www.oas.org/en/scholarships/brazil_2024.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "56265b2ee48a",
-   "titulo": "Becas México",
-   "url": "https://www.oas.org/es/becas/Mexico/Convocatoria_Secihti_OEA2026.pdf",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-24",
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "07b4b7c403ba",
-   "titulo": "El Programa de Becas Académicas (ASP)",
-   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/ASP%20ESP.pdf",
-   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-24",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "fb3b472d817b",
-   "titulo": "Manual de Procedimientos de Becas OEA",
-   "url": "http://www.oas.org/es/becas/ManualdeProcedimientos.pdf",
-   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-24",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "b53249a26e4f",
-   "titulo": "El Programa de Alianzas para la Educación y la Capacitación (PAEC)",
-   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/PAEC%20ESP.pdf",
-   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-24",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "3fe6afc92bbb",
-   "titulo": "Becas Brasil PAEC OEA y GCUB Mob",
-   "url": "https://www.oas.org/en/scholarships/PAEC/2026/[EN%7D%20Call%20for%20Applications%20GCUB-Mob%20N.%20001_2026%20.pdf",
-   "resumen": "Becas Brasil PAEC OEA y GCUB Mob Programas de Maestría y Doctorado presenciales en Brasil Portugués 6 de julio de 2026 Presencial (Brasil) Grupo de Cooperación Internacional de Universidades Brasileñas (GCUB) PAEC",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-24",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "doctorado"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "2504b353449f",
-   "titulo": "Programa de Becas Académicas de la OEA",
-   "url": "http://www.oas.org/en/scholarships/regularprogram/2026/2026%20Academic%20Program%20-%20Candidatos%20Seleccionados1.pdf",
-   "resumen": "Programa de Becas Académicas de la OEA (Convocatoria de Becas para Estudios e Investigación de Postgrado 2026) Españo/Inglés Consulte a la ONE en su pais Resultados Presencial, a distancia (en línea) o una combinación de ambas Consorcio de Universidades de la OEA. Programa de Bec",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-24",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
-   "id": "f5dc38a26511",
-   "titulo": "Empleos y Pasantías",
-   "url": "http://www.oas.org/dhrs/dhr/employment_opportunities.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-24"
-  },
-  {
    "id": "52e73f84d887",
    "titulo": "El exbecario de Fundación Carolina José Eduardo Méndez Delgado recibe el Premio Princesa de Girona Internacional de Investigación 2026",
    "url": "https://www.fundacioncarolina.es/el-exbecario-de-fundacion-carolina-jose-eduardo-mendez-delgado-recibe-el-premio-princesa-de-girona-internacional-de-investigacion-2026/",
@@ -5950,52 +5825,6 @@
    "vistoUltimo": "2026-11-12"
   },
   {
-   "id": "d68daa3b68c9",
-   "titulo": "A Coruña acoge un nuevo encuentro regional de becarios y becarias de la Fundación Carolina de la promoción 2026-2027",
-   "url": "https://www.fundacioncarolina.es/a-coruna-acoge-un-nuevo-encuentro-regional-de-becarios-y-becarias-de-la-fundacion-carolina-de-la-promocion-2026-2027/",
-   "resumen": "",
-   "fuente": "fundacion-carolina",
-   "fuenteNombre": "Fundación Carolina (España)",
-   "pais": "España",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-08",
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
-   "id": "2b9938536e1b",
-   "titulo": "Pronabec y Derrama Magisterial coordinan acciones para impulsar becas y créditos a hijos de maestros",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1454160-pronabec-y-derrama-magisterial-coordinan-acciones-para-impulsar-becas-y-creditos-a-hijos-de-maestros",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-08",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
    "id": "91f2672e45ea",
    "titulo": "New Scholarships at Oxford, NTU, Stockholm and Geneva",
    "url": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
@@ -6020,7 +5849,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "6834de311475",
@@ -6105,92 +5934,6 @@
    "vistoUltimo": "2026-11-15"
   },
   {
-   "id": "92815d6ec6ed",
-   "titulo": "Schwarzman Scholars Program at Tsinghua University",
-   "url": "https://www.scholars4dev.com/schwarzman-scholars-program-at-tsinghua-university/",
-   "resumen": "Tsinghua University Masters Degree Deadline: around May/Sept 2027 (annual) Study in: China Course starts August 2028 Brief description: Designed to prepare the next generation of global leaders, Schwarzman Scholars is the first scholarship created to respond to the geopolitical l",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": "2026-09-09",
-   "fechaAprox": false,
-   "verificado": "2026-11-09",
-   "estado": "cerrada",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
-   "id": "b2f889e0a953",
-   "titulo": "Belgian American Educational Foundation Fellowships",
-   "url": "https://www.scholars4dev.com/belgian-american-educational-foundation-fellowships/",
-   "resumen": "Belgian American Educational Foundation Masters/PhD Degrees/Postdoctoral Fellowships Deadline: around Oct 2027 (Annual) Study in: Belgium Course starts AY 2028-2029 Brief description: The Belgian American Educational Foundation (BAEF) offers fellowships to U.S. citizens and perma",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": "2026-10-31",
-   "fechaAprox": false,
-   "verificado": "2026-11-09",
-   "estado": "cerrada",
-   "niveles": [
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
-   "id": "6a0e49374b55",
-   "titulo": "Fulbright US Student Program for Study Abroad",
-   "url": "https://www.scholars4dev.com/fulbright-us-student-program-for-study-abroad/",
-   "resumen": "USA Government Study abroad programs Deadline: around Oct 2027 (annual) Study in: multiple countries Course starts AY 2028-2029 Brief description: In partnership with more than 140 countries worldwide, the Fulbright U.S. Student Program offers opportunities in all academic discip",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": "2026-10-06",
-   "fechaAprox": false,
-   "verificado": "2026-11-09",
-   "estado": "cerrada",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
    "id": "98e25c7eadf4",
    "titulo": "Conoce los requisitos para obtener una beca de posgrado en el extranjero",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1468461-conoce-los-requisitos-para-obtener-una-beca-de-posgrado-en-el-extranjero",
@@ -6205,20 +5948,14 @@
    "verificado": "2026-12-02",
    "estado": "cerrada",
    "niveles": [
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
+    "maestria"
    ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "3e2700bbb6ab",
@@ -6235,17 +5972,14 @@
    "verificado": "2026-12-02",
    "estado": "cerrada",
    "niveles": [
-    "curso",
     "investigacion"
    ],
-   "areas": [
-    "ingenieria"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "c7a979b3e3ba",
@@ -6261,10 +5995,7 @@
    "fechaAprox": false,
    "verificado": "2026-12-02",
    "estado": "cerrada",
-   "niveles": [
-    "curso",
-    "investigacion"
-   ],
+   "niveles": [],
    "areas": [
     "ambiental"
    ],
@@ -6272,7 +6003,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "ef80cdc067da",
@@ -6286,7 +6017,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-02",
+   "verificado": "2026-12-03",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -6299,7 +6030,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-02"
+   "vistoUltimo": "2026-12-03"
   },
   {
    "id": "d704bd7e77f8",
@@ -6449,30 +6180,6 @@
    "publicado": "2026-11-16",
    "primeraVez": "2026-11-17",
    "vistoUltimo": "2026-11-17"
-  },
-  {
-   "id": "1d3dfec8ebb0",
-   "titulo": "Morgridge Acceleration Program (MAP) Fellowship 2027 (Funded)",
-   "url": "https://opportunitydesk.org/2026/11/09/morgridge-acceleration-program-fellowship-2027/",
-   "resumen": "Deadline: November 23, 2026 Applications are open for the Morgridge Acceleration Program (MAP) Fellowship 2027. The Morgridge Acceleration Program (MAP) Fellowship is a six-month consulting and leadership program for early- to mid-career professionals ready to step beyond their d",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-23",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "vencida",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-09",
-   "primeraVez": "2026-11-09",
-   "vistoUltimo": "2026-11-11"
   },
   {
    "id": "9ae4ecb8d27b",
@@ -6736,30 +6443,6 @@
    "vistoUltimo": "2026-11-14"
   },
   {
-   "id": "62071262d89a",
-   "titulo": "Global Youth Mental Health Research Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/11/11/global-youth-mental-health-research-fellowship-2027/",
-   "resumen": "Deadline: November 30, 2026 Applications are open for the Global Youth Mental Health Research Fellowship 2027. This fellowship is aimed at identifying emerging leaders in child and adolescent mental health in Pakistan. It provides world-class training, mentorship, networking, and",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-30",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-11",
-   "estado": "vencida",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-11"
-  },
-  {
    "id": "eb74fcfdee20",
    "titulo": "EJN Story Grants to Report on Mining, Environment and Human Rights in Africa 2027 (up to $2,000)",
    "url": "https://opportunitydesk.org/2026/11/17/ejn-story-grants-to-report-on-mining-environment-and-human-rights-in-africa-2027/",
@@ -6869,31 +6552,61 @@
    "vistoUltimo": "2026-11-12"
   },
   {
-   "id": "737983464bd6",
-   "titulo": "Nature Culture Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/11/10/nature-culture-fellowship-2027/",
-   "resumen": "Deadline: December 1, 2026 Applications for the Nature Culture Fellowship 2027 are now open. The Nature Culture Fellowship brings together a diverse, global community of changemakers to explore how storytelling, artivism, and culture can drive social environmental change and tran",
+   "id": "39072891d081",
+   "titulo": "Council of Europe Grants for Civil Society Organisations 2026 (up to €20,000)",
+   "url": "https://opportunitydesk.org/2026/11/14/council-of-europe-grants-for-civil-society-organisations-2026/",
+   "resumen": "Deadline: December 2, 2026 Applications are open for the Council of Europe Grants for Civil Society Organisations 2026. The Council of Europe’s democratic institutions and civil society division is giving out grants to strengthen democracy and support civil society to engage with",
    "fuente": "opportunitydesk",
    "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
    "pais": "Internacional",
    "idioma": "en",
-   "fechaLimite": "2026-12-01",
+   "fechaLimite": "2026-12-02",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-11",
+   "verificado": "2026-11-15",
+   "estado": "vencida",
+   "niveles": [],
+   "areas": [
+    "civil"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-14",
+   "primeraVez": "2026-11-14",
+   "vistoUltimo": "2026-11-15"
+  },
+  {
+   "id": "b4c6a1d16e26",
+   "titulo": "Top 25 University Scholarships Open to ALL* International Students",
+   "url": "https://www.scholars4dev.com/university-scholarships-for-all-international-students/",
+   "resumen": "©iStock.com/Rawpixel Not everyone can apply to just any scholarship. You have to meet certain criteria to be eligible, and one of those criteria is often your nationality: many scholarships are only for students from a specific region or country. The university scholarships below",
+   "fuente": "scholars4dev",
+   "fuenteNombre": "Scholars4Dev (agregador internacional)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-02",
+   "ultimaPasada": "2026-11-01",
+   "fechaAprox": false,
+   "verificado": "2026-11-13",
    "estado": "vencida",
    "niveles": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "curso",
     "investigacion"
    ],
    "areas": [
     "ingenieria",
-    "ambiental"
+    "ambiental",
+    "civil",
+    "gestion"
    ],
-   "cobertura": null,
+   "cobertura": "parcial",
    "paraPeru": false,
-   "publicado": "2026-11-10",
-   "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-11-11"
+   "publicado": "2026-11-13",
+   "primeraVez": "2026-11-13",
+   "vistoUltimo": "2026-11-13"
   }
  ],
  "salud": [
@@ -6905,7 +6618,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "prociencia",
@@ -6915,7 +6628,7 @@
    "ok": true,
    "items": 6,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "daad-maestria",
@@ -6942,10 +6655,10 @@
    "nombre": "OEA – Programa de Becas",
    "url": "https://www.oas.org/es/becas/",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.oas.org/es/becas/: HTTP 403",
-   "ultimaOk": "2026-11-24"
+   "ok": true,
+   "items": 12,
+   "error": null,
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "chevening",
@@ -6955,7 +6668,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "fulbright-peru",
@@ -6965,7 +6678,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "erasmus-mundus",
@@ -6975,7 +6688,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "fundacion-carolina",
@@ -6985,7 +6698,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "scholars4dev",
@@ -6995,7 +6708,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   },
   {
    "id": "opportunitydesk",
@@ -7005,7 +6718,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-02"
+   "ultimaOk": "2026-12-03"
   }
  ]
 }
