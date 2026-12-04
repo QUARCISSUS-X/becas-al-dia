@@ -1,32 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-03T13:26:51.892Z",
- "hoy": "2026-12-03",
- "total": 262,
- "abiertas": 133,
+ "generado": "2026-12-04T19:44:40.812Z",
+ "hoy": "2026-12-04",
+ "total": 248,
+ "abiertas": 125,
  "items": [
-  {
-   "id": "91f7d0e9d9e4",
-   "titulo": "Open Call: Travel Stipends for Digital Democracy Edinburgh 2027",
-   "url": "https://opportunitydesk.org/2026/11/18/digital-democracy-edinburgh-2027/",
-   "resumen": "Deadline: December 3, 2026 Applications for stipends to attend the Digital Democracy Edinburgh 2027 are open. The Evens Foundation is offering ten travel stipends of up to €300 each in direct expenses so that young people (age 29 or under by 11 March 2027) can attend Digital Demo",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-03",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-18",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-18",
-   "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-11-18"
-  },
   {
    "id": "7d460d7c1a89",
    "titulo": "Fusion Residency Programme 2027",
@@ -96,28 +74,6 @@
    "publicado": "2026-11-19",
    "primeraVez": "2026-11-20",
    "vistoUltimo": "2026-11-20"
-  },
-  {
-   "id": "8e0b8fb415f6",
-   "titulo": "IWMF Kim Wall Memorial Fund 2027 (up to $5,000)",
-   "url": "https://opportunitydesk.org/2026/11/12/iwmf-kim-wall-memorial-fund-2027/",
-   "resumen": "Deadline: December 6, 2026 Applications are open for the Kim Wall Memorial Fund 2027. The IWMF’s Kim Wall Memorial Fund will provide $5,000 grants to journalists whose work embodies the spirit of Kim’s reporting. The grant will fund women or nonbinary reporters covering subcultur",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-06",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
   },
   {
    "id": "587e3ff0bc7b",
@@ -1132,7 +1088,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-28",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "e03dee5b40e0",
@@ -1459,7 +1415,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1477,7 +1433,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "bf03feb53ed9",
@@ -1491,7 +1447,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "doctorado",
@@ -1503,7 +1459,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "d239d594c03a",
@@ -1666,7 +1622,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1683,7 +1639,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "82b393e0ffe1",
@@ -1873,31 +1829,6 @@
    "vistoUltimo": "2026-11-13"
   },
   {
-   "id": "cbd8af0f3e17",
-   "titulo": "Pladis Accelerator Programme 2026",
-   "url": "https://opportunitydesk.org/2026/11/11/pladis-accelerator-programme-2026/",
-   "resumen": "Deadline: January 15, 2027 Applications are open for the Pladis Accelerator Programme 2026. If you’re building a food, process, or ingredient technology that can make snacking more indulgent yet affordable, healthier, more sustainable, or nutritionally superior, the pladis Accele",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-01-15",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [
-    "ingenieria",
-    "ambiental"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "60565a160d7e",
    "titulo": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
    "url": "https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
@@ -1941,7 +1872,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "d3ae1f79cbc3",
@@ -1955,7 +1886,7 @@
    "fechaLimite": "2027-01-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1969,7 +1900,7 @@
    "paraPeru": true,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "b035b6a3773b",
@@ -1983,7 +1914,7 @@
    "fechaLimite": "2027-01-18",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1998,7 +1929,7 @@
    "paraPeru": false,
    "publicado": "2026-12-02",
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "8e4face79734",
@@ -2027,34 +1958,6 @@
    "vistoUltimo": "2026-11-15"
   },
   {
-   "id": "c2a137d9c831",
-   "titulo": "University of Helsinki Tuition Fee Waivers for International Master’s Students",
-   "url": "https://www.scholars4dev.com/university-of-helsinki-international-masters-programme-scholarships/",
-   "resumen": "University of Helsinki Masters Degree Deadline: 19 Jan 2027 (annual) Study in: Finland Course starts Autumn 2027 Brief description: The University of Helsinki, Finland’s largest and oldest university, runs a scholarship programme for students from outside the EU/EEA who have to p",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-01-19",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "ambiental"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "358497ebbb65",
    "titulo": "New Scholarships in the UK, Flanders, France and the Netherlands",
    "url": "https://www.scholars4dev.com/new-scholarships-30-november-2026/",
@@ -2066,7 +1969,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-30",
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2081,7 +1984,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "82ccd6b59013",
@@ -2186,7 +2089,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "496312b89fdf",
@@ -2262,7 +2165,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-01"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "95f9561ff3fe",
@@ -2397,7 +2300,7 @@
    "fechaLimite": "2027-02-01",
    "ultimaPasada": "2026-03-30",
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2408,7 +2311,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "979af1d3ec99",
@@ -2693,7 +2596,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "a19b712b3db6",
@@ -2709,20 +2612,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-03",
    "estado": "abierta",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "0d264facd123",
@@ -2798,99 +2694,6 @@
    "vistoUltimo": "2026-11-17"
   },
   {
-   "id": "b746edddb0f8",
-   "titulo": "Top 25+ Scholarships in Europe for International Students",
-   "url": "https://www.scholars4dev.com/europe-scholarships-international-students/",
-   "resumen": "©iStock.com/svetikd Europe has some of the world’s oldest universities and a wide choice of English-taught degrees, and in several countries tuition is free or low-cost even for international students (see the countries in Europe with free tuition). To attract talented students f",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-02-28",
-   "ultimaPasada": "2026-01-15",
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
-   "id": "f2504bd56dd4",
-   "titulo": "Top 10 Scholarships in Belgium for International Students",
-   "url": "https://www.scholars4dev.com/top-10-scholarships-in-belgium-for-international-students/",
-   "resumen": "©iStock.com/cofkocof Belgium is home to highly ranked universities such as KU Leuven and Ghent University, and many of their Master’s programmes are taught in English. Through its development cooperation, the Belgian Government funds full scholarships in Belgium for students and ",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-02-28",
-   "ultimaPasada": "2026-10-31",
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
-   "id": "298a69fda223",
-   "titulo": "ANH Academy Science-Policy Fellowships 2027 (Round 3)",
-   "url": "https://opportunitydesk.org/2026/11/11/anh-academy-science-policy-fellowships-2027-round-3/",
-   "resumen": "Deadline: February 28, 2027 Applications are open for the ANH Academy Science-Policy Fellowships 2027. The Agriculture, Nutrition & Health (ANH) Academy is pleased to announce the third round of one-year full-time Science-Policy Fellowships for use of recent research to guide pol",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-02-28",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [
-    "ambiental"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "5c91bb907312",
    "titulo": "Becas Fulbright – Posgrado en EE. UU.",
    "url": "https://www.fulbright.pe/",
@@ -2902,7 +2705,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2917,7 +2720,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "3fde5d87502e",
@@ -3011,7 +2814,7 @@
    "fechaLimite": "2027-03-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -3025,7 +2828,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "e5e57397ba11",
@@ -3096,19 +2899,23 @@
    "fechaLimite": "2027-03-11",
    "ultimaPasada": "2026-09-03",
    "fechaAprox": false,
-   "verificado": "2026-11-25",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
-    "maestria"
+    "maestria",
+    "doctorado",
+    "posdoc",
+    "investigacion"
    ],
    "areas": [
+    "ingenieria",
     "gestion"
    ],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "391b7b91281f",
@@ -3172,7 +2979,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -3187,7 +2994,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "e0458e7f6782",
@@ -3232,7 +3039,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": "2026-09-30",
    "fechaAprox": true,
-   "verificado": "2026-12-01",
+   "verificado": "2026-12-04",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -3242,7 +3049,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "2d0ee86174ff",
@@ -3318,28 +3125,6 @@
    "vistoUltimo": "2026-11-23"
   },
   {
-   "id": "08e5e65a0c1a",
-   "titulo": "Jodi Harris Scholarship 2027 for Emerging Marketing Leaders",
-   "url": "https://opportunitydesk.org/2026/11/12/jodi-harris-scholarship-2027/",
-   "resumen": "Deadline: December 4, 2027 Applications are open for the Jodi Harris Scholarship 2027. They are accepting 10 emerging marketing leaders back into the Scholarship this year alongside the team at AB InBev. Offering a fully-funded, curated programme – including exclusive sessions wi",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-12-04",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "08aac2bc744f",
    "titulo": "El viernes 30 de octubre comienza la postulación para becas de posgrado en el extranjero",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1464430-el-viernes-30-de-octubre-comienza-la-postulacion-para-becas-de-posgrado-en-el-extranjero",
@@ -3364,6 +3149,88 @@
    "vistoUltimo": "2026-11-29"
   },
   {
+   "id": "f085f4ebf803",
+   "titulo": "Becario del Pronabec gana Premio Nacional de Literatura 2026 en lenguas originarias",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1484594-becario-del-pronabec-gana-premio-nacional-de-literatura-2026-en-lenguas-originarias",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-12-04",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "7025444f413f",
+   "titulo": "50 % de becarios con discapacidad accedió a la educación superior antes de los 21 años",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1484419-50-de-becarios-con-discapacidad-accedio-a-la-educacion-superior-antes-de-los-21-anos",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-04",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "f5f99850b1ab",
+   "titulo": "Más de 3000 peruanos de distritos de frontera rindieron examen nacional de Beca 18",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1484052-mas-de-3000-peruanos-de-distritos-de-frontera-rindieron-examen-nacional-de-beca-18",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-04",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
    "id": "1ee183fa9142",
    "titulo": "Pronabec recibe reconocimiento por programa de voluntariado que promueve permanencia de becarios",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1483592-pronabec-recibe-reconocimiento-por-programa-de-voluntariado-que-promueve-permanencia-de-becarios",
@@ -3377,16 +3244,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-03",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "curso"
-   ],
+   "niveles": [],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "f09770d04d02",
@@ -3432,7 +3296,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "3ab9d27e1193",
@@ -3456,7 +3320,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "f03ae75b16db",
@@ -3480,7 +3344,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "f6e4970811bc",
@@ -3574,7 +3438,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "d9d3cf6c0f7a",
@@ -3639,19 +3503,20 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-26",
+   "verificado": "2026-12-04",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado"
+    "pregrado",
+    "curso"
    ],
    "areas": [
     "ingenieria"
    ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "9f3e32ee9163",
@@ -3769,7 +3634,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "3260c1ebd66f",
@@ -3815,7 +3680,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "a2d99419b5f1",
@@ -3861,7 +3726,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-21",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "81ede3329dad",
@@ -3885,7 +3750,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-20",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "f59d635c283d",
@@ -3935,7 +3800,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "17cfd86fec09",
@@ -4041,15 +3906,19 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-26",
+   "verificado": "2026-12-04",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "pregrado"
+   ],
+   "areas": [
+    "gestion"
+   ],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "841c69885e5d",
@@ -4176,7 +4045,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "6bb1a19baf36",
@@ -4320,7 +4189,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "72c5009af8b1",
@@ -4423,96 +4292,6 @@
    "vistoUltimo": "2026-11-13"
   },
   {
-   "id": "e6c89e0db772",
-   "titulo": "Top 5+ Scholarships in Finland for International Students",
-   "url": "https://www.scholars4dev.com/tuition-free-universities-scholarships-in-finland-international-students/",
-   "resumen": "©iStock.com/cofkocof Finnish universities are known for high-quality, research-based teaching and offer many Bachelor’s and Master’s programmes in English. Students from the EU/EEA and Switzerland study for free, but students from outside the EU/EEA have paid tuition fees since 2",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
-   "id": "101eb1e8db2e",
-   "titulo": "Top 5+ Countries with Free or Low Tuition for International Students",
-   "url": "https://www.scholars4dev.com/list-of-european-countries-with-tuition-freelow-tuition-universities-colleges/",
-   "resumen": "©iStock.com/pavlen If you do not win a fully funded university scholarship, studying in a country with free or low tuition can still make a degree affordable. Public universities in Germany are mostly tuition-free, Austria charges students from outside the EU only a few hundred e",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
-   "id": "7c63e0671744",
-   "titulo": "Tuition Fees and Scholarships in Norway for International Students",
-   "url": "https://www.scholars4dev.com/norway-scholarships-for-international-students/",
-   "resumen": "©iStock.com/zentilia Norway’s public universities used to be free for everyone, but since autumn 2023 students from outside the EU/EEA and Switzerland have had to pay tuition fees, and the Norwegian Government offers no individual scholarships for international degree students. S",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "doctorado",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "969ecac2175d",
    "titulo": "Más de 59 000 peruanos están aptos para rendir el examen de Beca 18 y seguir en el concurso",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1472618-mas-de-59-000-peruanos-estan-aptos-para-rendir-el-examen-de-beca-18-y-seguir-en-el-concurso",
@@ -4535,7 +4314,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "cc7801405798",
@@ -4549,15 +4328,19 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-26",
+   "verificado": "2026-12-04",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "gestion"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-10",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "d5c5d0326486",
@@ -4604,7 +4387,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4628,7 +4411,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "bbf097c9af59",
@@ -4650,7 +4433,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4672,7 +4455,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "cee663f2951b",
@@ -4694,31 +4477,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
-  },
-  {
-   "id": "1a37543a047c",
-   "titulo": "Cómo obtener puntos adicionales para ganar una beca de posgrado en el extranjero",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1470448-como-obtener-puntos-adicionales-para-ganar-una-beca-de-posgrado-en-el-extranjero",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-02",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "d72f4b000fee",
@@ -4742,7 +4501,331 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "4db96c9594ed",
+   "titulo": "Convocatoria en el banco de becas",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=54&status=4&subjectGrps=&daad=&q=heilbronn&page=1&detail=57883183#voraussetzungen",
+   "resumen": "DAAD Heilbronn AI Estancias de investigación doctorales o posdoctorales en Alemania dirigidas a investigadores que trabajan en Inteligencia Artificial; ya sea como campo de investigación o como herramienta aplicada a otras disciplinas. En universidades e instituciones de investig",
+   "fuente": "daad-doctorado",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "doctorado",
+    "posdoc",
+    "investigacion"
+   ],
+   "areas": [
+    "ingenieria",
+    "ambiental",
+    "civil"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "3b5016ced3d7",
+   "titulo": "Guía para postularse a la convocatoria EPOS 2026/2027",
+   "url": "https://www.daad.co/files/2025/06/Guia_EPOS_2026_stand_13_junio2025.pdf",
+   "resumen": "EPOS: Development-Related Postgraduate Courses Becas para Estudios de Posgrado en Alemania en el ámbito del Desarrollo: Este programa financia una selección específica de 35 Maestrías y 4 programas de Doctorados. Dirigido a egresados ​​de Pregrado o Maestría con al menos 2 años d",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "77418871aea5",
+   "titulo": "Lista de Maestrías financiadas por el Programa EPOS 2026",
+   "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_programmbroschuere_epos_2026-27.pdf",
+   "resumen": "EPOS: Development-Related Postgraduate Courses Becas para Estudios de Posgrado en Alemania en el ámbito del Desarrollo: Este programa financia una selección específica de 35 Maestrías y 4 programas de Doctorados. Dirigido a egresados ​​de Pregrado o Maestría con al menos 2 años d",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "d51f18b203cc",
+   "titulo": "Guía para postularse a la convocatoria PPGG 2026",
+   "url": "https://www.daad.co/files/2025/06/Guia_Helmut_Schmidt_2025_stand_27_junio.pdf",
+   "resumen": "Helmut-Schmidt–Programme (Master’s Scholarships for Public Policy and Good Governance – PPGG) Becas para Maestrías en Política Pública y Buen Gobierno (PPGG) Se financia una selección específica de 7 maestrías completas. Duración de la Maestría: 1-2 años. – Apoyo para manutención",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "0b6e33a74b2a",
+   "titulo": "Maestrías financiadas por el Programa Helmut-Schmidt",
+   "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_helmut-schmidt-programme_information_about_the_master_s_courses.pdf",
+   "resumen": "Helmut-Schmidt–Programme (Master’s Scholarships for Public Policy and Good Governance – PPGG) Becas para Maestrías en Política Pública y Buen Gobierno (PPGG) Se financia una selección específica de 7 maestrías completas. Duración de la Maestría: 1-2 años. – Apoyo para manutención",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "64c1caf011b9",
+   "titulo": "Guía para postularse a las becas STEM 2026",
+   "url": "https://www.daad.co/files/2025/07/Guia_STEM_2025_stand_3_julio_2025.pdf",
+   "resumen": "Becas para Maestrías en áreas STEM (Science, Technology, Engineering, Mathematics) A través de este programa de becas, el DAAD ofrece financiación completa para realizar estudios presenciales de Maestría en Universiades de Alemania en áreas como Ciencias, Ingeniería, Informática ",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "6f999ce2b5cb",
+   "titulo": "Guía para postularse a la convocatoria 2026",
+   "url": "https://www.daad.co/files/2026/02/DAAD_COLFUTURO_Convocatoria-2026-1.pdf",
+   "resumen": "DAAD – COLFUTURO Programa Crédito-Beca (Maestría o Doctorado) en todas las áreas Apoya estudios de posgrado (maestría o doctorado) en Alemania en todas las áreas del conocimiento en alemán o en inglés para colombianos. Otorgamiento de becas por parte del DAAD a los beneficiarios ",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "doctorado",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": "parcial",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "64139aeaec1c",
+   "titulo": "Information about your preferred master programmes",
+   "url": "https://static.daad.de/media/daad_de/word-excel-nicht-barrierefrei/in-deutschland-studieren-forschen-lehren/a206_studiengangsinfo-information_about_the_study_programme.docx",
+   "resumen": "DAAD – COLFUTURO Programa Crédito-Beca (Maestría o Doctorado) en todas las áreas Apoya estudios de posgrado (maestría o doctorado) en Alemania en todas las áreas del conocimiento en alemán o en inglés para colombianos. Otorgamiento de becas por parte del DAAD a los beneficiarios ",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "doctorado",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": "parcial",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "bca599a069fc",
+   "titulo": "Convocatoria en el banco de becas",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/de/21148-stipendiendatenbank/?status=&origin=&subjectGrps=&daad=&intention=&q=sommer&page=1&detail=50035295",
+   "resumen": "University Summer Courses offered in Germany for Foreign Students and Graduates Becas para cursos de verano en universidades alemanas: Cursos intensivos para perfeccionar conocimientos de alemán en diferentes instituciones en Alemania. Dirigidos a estudiantes de pregrado de unive",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "1ce860e401f1",
+   "titulo": "Guía para postularse a la convocatoria 2026/27",
+   "url": "https://www.daad.co/files/2026/07/GUIA_RESEARCH-STAYS_2026.pdf",
+   "resumen": "Research Grants in Germany Becas para estancias de investigación doctoral o posdoctoral en todas las áreas del conocimiento: Este programa financia una estancia de investigación en una universidad o centro de investigación en Alemania en cualquier área del conocimiento Duración: ",
+   "fuente": "daad-doctorado",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "doctorado",
+    "posdoc",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "a2b8b9460213",
+   "titulo": "Guía a postularse en español_convocatoria 2026",
+   "url": "https://www.daad.co/files/2026/04/GUIA_GROW-2026_stand-9-de-abril-2.pdf",
+   "resumen": "GROW - Global Research Opportunities for the South Becas para estancias a nivel doctoral, posdoctoral o de docentes universitarios en Alemania en áreas relacionadas a los Objetivos de Desarrollo Sostenible (ODS): Este programa financia viajes para el establecimiento de contactos ",
+   "fuente": "daad-doctorado",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "doctorado",
+    "posdoc",
+    "investigacion"
+   ],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "ec301f8798ff",
+   "titulo": "Convocatoria en el banco de becas",
+   "url": "http://www.daad.de/prime/en",
+   "resumen": "Postdoctoral Researchers International Mobility Experience (P.R.I.M.E.) Programa dirigido a posdoctorandos que desean combinar un puesto laboral con una estancia de investigación. Duración: Posición laboral temporal de 18 meses. Prestaciones: Remuneración acorde a la posición pos",
+   "fuente": "daad-doctorado",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-04",
+   "estado": "por-confirmar",
+   "niveles": [
+    "doctorado",
+    "posdoc",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "709e052cbcd4",
@@ -4764,7 +4847,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "6224ea37b475",
@@ -4786,7 +4869,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "5d9c66951d6c",
@@ -4810,7 +4893,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "cce000f3b4a2",
@@ -4832,7 +4915,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "45d2a74fd85c",
@@ -4854,7 +4937,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "56265b2ee48a",
@@ -4876,7 +4959,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "07b4b7c403ba",
@@ -4902,7 +4985,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "fb3b472d817b",
@@ -4928,7 +5011,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "b53249a26e4f",
@@ -4954,7 +5037,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "3fe6afc92bbb",
@@ -4979,7 +5062,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "2504b353449f",
@@ -5006,7 +5089,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "f5dc38a26511",
@@ -5030,7 +5113,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "7a779131cfd9",
@@ -5044,17 +5127,40 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-04",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
    ],
    "areas": [
     "ingenieria",
-    "ambiental",
-    "gestion"
+    "ambiental"
    ],
    "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "1a37543a047c",
+   "titulo": "Cómo obtener puntos adicionales para ganar una beca de posgrado en el extranjero",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1470448-como-obtener-puntos-adicionales-para-ganar-una-beca-de-posgrado-en-el-extranjero",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-02",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
@@ -5108,353 +5214,6 @@
    "publicado": null,
    "primeraVez": "2026-11-08",
    "vistoUltimo": "2026-12-02"
-  },
-  {
-   "id": "4db96c9594ed",
-   "titulo": "Convocatoria en el banco de becas",
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=54&status=4&subjectGrps=&daad=&q=heilbronn&page=1&detail=57883183#voraussetzungen",
-   "resumen": "DAAD Heilbronn AI Estancias de investigación doctorales o posdoctorales en Alemania dirigidas a investigadores que trabajan en Inteligencia Artificial; ya sea como campo de investigación o como herramienta aplicada a otras disciplinas. En universidades e instituciones de investig",
-   "fuente": "daad-doctorado",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "doctorado",
-    "posdoc",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "3b5016ced3d7",
-   "titulo": "Guía para postularse a la convocatoria EPOS 2026/2027",
-   "url": "https://www.daad.co/files/2025/06/Guia_EPOS_2026_stand_13_junio2025.pdf",
-   "resumen": "EPOS: Development-Related Postgraduate Courses Becas para Estudios de Posgrado en Alemania en el ámbito del Desarrollo: Este programa financia una selección específica de 35 Maestrías y 4 programas de Doctorados. Dirigido a egresados ​​de Pregrado o Maestría con al menos 2 años d",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "77418871aea5",
-   "titulo": "Lista de Maestrías financiadas por el Programa EPOS 2026",
-   "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_programmbroschuere_epos_2026-27.pdf",
-   "resumen": "EPOS: Development-Related Postgraduate Courses Becas para Estudios de Posgrado en Alemania en el ámbito del Desarrollo: Este programa financia una selección específica de 35 Maestrías y 4 programas de Doctorados. Dirigido a egresados ​​de Pregrado o Maestría con al menos 2 años d",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "d51f18b203cc",
-   "titulo": "Guía para postularse a la convocatoria PPGG 2026",
-   "url": "https://www.daad.co/files/2025/06/Guia_Helmut_Schmidt_2025_stand_27_junio.pdf",
-   "resumen": "Helmut-Schmidt–Programme (Master’s Scholarships for Public Policy and Good Governance – PPGG) Becas para Maestrías en Política Pública y Buen Gobierno (PPGG) Se financia una selección específica de 7 maestrías completas. Duración de la Maestría: 1-2 años. – Apoyo para manutención",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "0b6e33a74b2a",
-   "titulo": "Maestrías financiadas por el Programa Helmut-Schmidt",
-   "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_helmut-schmidt-programme_information_about_the_master_s_courses.pdf",
-   "resumen": "Helmut-Schmidt–Programme (Master’s Scholarships for Public Policy and Good Governance – PPGG) Becas para Maestrías en Política Pública y Buen Gobierno (PPGG) Se financia una selección específica de 7 maestrías completas. Duración de la Maestría: 1-2 años. – Apoyo para manutención",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "64c1caf011b9",
-   "titulo": "Guía para postularse a las becas STEM 2026",
-   "url": "https://www.daad.co/files/2025/07/Guia_STEM_2025_stand_3_julio_2025.pdf",
-   "resumen": "Becas para Maestrías en áreas STEM (Science, Technology, Engineering, Mathematics) A través de este programa de becas, el DAAD ofrece financiación completa para realizar estudios presenciales de Maestría en Universiades de Alemania en áreas como Ciencias, Ingeniería, Informática ",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "6f999ce2b5cb",
-   "titulo": "Guía para postularse a la convocatoria 2026",
-   "url": "https://www.daad.co/files/2026/02/DAAD_COLFUTURO_Convocatoria-2026-1.pdf",
-   "resumen": "DAAD – COLFUTURO Programa Crédito-Beca (Maestría o Doctorado) en todas las áreas Apoya estudios de posgrado (maestría o doctorado) en Alemania en todas las áreas del conocimiento en alemán o en inglés para colombianos. Otorgamiento de becas por parte del DAAD a los beneficiarios ",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-26",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "doctorado",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": "parcial",
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "64139aeaec1c",
-   "titulo": "Information about your preferred master programmes",
-   "url": "https://static.daad.de/media/daad_de/word-excel-nicht-barrierefrei/in-deutschland-studieren-forschen-lehren/a206_studiengangsinfo-information_about_the_study_programme.docx",
-   "resumen": "DAAD – COLFUTURO Programa Crédito-Beca (Maestría o Doctorado) en todas las áreas Apoya estudios de posgrado (maestría o doctorado) en Alemania en todas las áreas del conocimiento en alemán o en inglés para colombianos. Otorgamiento de becas por parte del DAAD a los beneficiarios ",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-26",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "doctorado",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": "parcial",
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "5faf7896bfa2",
-   "titulo": "Guia para postularse a la Convocatoria de becas 2026",
-   "url": "https://imp.daad.com/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/call_third_country_programme_latin_america_master.pdf",
-   "resumen": "„In-Region Scholarship Programme“ Latin America Beca del DAAD: Maestría en Ingeniería Eléctrica en la Universidad Nacional de San Juan, Argentina. La convocatoria “In-Region Scholarship Programme – Latin America”, permite realizar estudios de Maestría en la Universidad Nacional d",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-26",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "bca599a069fc",
-   "titulo": "Convocatoria en el banco de becas",
-   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/de/21148-stipendiendatenbank/?status=&origin=&subjectGrps=&daad=&intention=&q=sommer&page=1&detail=50035295",
-   "resumen": "University Summer Courses offered in Germany for Foreign Students and Graduates Becas para cursos de verano en universidades alemanas: Cursos intensivos para perfeccionar conocimientos de alemán en diferentes instituciones en Alemania. Dirigidos a estudiantes de pregrado de unive",
-   "fuente": "daad-maestria",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-26",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "1ce860e401f1",
-   "titulo": "Guía para postularse a la convocatoria 2026/27",
-   "url": "https://www.daad.co/files/2026/07/GUIA_RESEARCH-STAYS_2026.pdf",
-   "resumen": "Research Grants in Germany Becas para estancias de investigación doctoral o posdoctoral en todas las áreas del conocimiento: Este programa financia una estancia de investigación en una universidad o centro de investigación en Alemania en cualquier área del conocimiento Duración: ",
-   "fuente": "daad-doctorado",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "a2b8b9460213",
-   "titulo": "Guía a postularse en español_convocatoria 2026",
-   "url": "https://www.daad.co/files/2026/04/GUIA_GROW-2026_stand-9-de-abril-2.pdf",
-   "resumen": "GROW - Global Research Opportunities for the South Becas para estancias a nivel doctoral, posdoctoral o de docentes universitarios en Alemania en áreas relacionadas a los Objetivos de Desarrollo Sostenible (ODS): Este programa financia viajes para el establecimiento de contactos ",
-   "fuente": "daad-doctorado",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "doctorado",
-    "posdoc",
-    "investigacion"
-   ],
-   "areas": [
-    "ambiental"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
-  },
-  {
-   "id": "ec301f8798ff",
-   "titulo": "Convocatoria en el banco de becas",
-   "url": "http://www.daad.de/prime/en",
-   "resumen": "Postdoctoral Researchers International Mobility Experience (P.R.I.M.E.) Programa dirigido a posdoctorandos que desean combinar un puesto laboral con una estancia de investigación. Duración: Posición laboral temporal de 18 meses. Prestaciones: Remuneración acorde a la posición pos",
-   "fuente": "daad-doctorado",
-   "fuenteNombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
-   "pais": "Alemania",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-25",
-   "estado": "por-confirmar",
-   "niveles": [
-    "doctorado",
-    "posdoc",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-01"
   },
   {
    "id": "e51304633dcb",
@@ -5770,61 +5529,6 @@
    "vistoUltimo": "2026-11-16"
   },
   {
-   "id": "a4db949d0cc6",
-   "titulo": "Conoce los requisitos para postular a una de las 6000 vacantes de Beca 18",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1455850-conoce-los-requisitos-para-postular-a-una-de-las-6000-vacantes-de-beca-18",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-08",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
-   "id": "bbf45fc6ad41",
-   "titulo": "Top 10+ Scholarships in the Netherlands for International Students",
-   "url": "https://www.scholars4dev.com/scholarships-in-netherlandsfor-international-students/",
-   "resumen": "©iStock.com/cofkocof Along with the UK and Germany, the Netherlands is one of the top study destinations in Europe, with hundreds of English-taught programmes and internationally recognised degrees. Unlike the tuition-free countries in Europe, Dutch universities charge students f",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-08",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "91f2672e45ea",
    "titulo": "New Scholarships at Oxford, NTU, Stockholm and Geneva",
    "url": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
@@ -5849,7 +5553,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-03"
+   "vistoUltimo": "2026-12-04"
   },
   {
    "id": "6834de311475",
@@ -5934,30 +5638,6 @@
    "vistoUltimo": "2026-11-15"
   },
   {
-   "id": "98e25c7eadf4",
-   "titulo": "Conoce los requisitos para obtener una beca de posgrado en el extranjero",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1468461-conoce-los-requisitos-para-obtener-una-beca-de-posgrado-en-el-extranjero",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": "2026-11-03",
-   "fechaAprox": false,
-   "verificado": "2026-12-02",
-   "estado": "cerrada",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
-  },
-  {
    "id": "3e2700bbb6ab",
    "titulo": "Concytec y Prociencia abren convocatoria para financiar proyectos de investigación aplicada con hasta S/ 500 mil",
    "url": "https://www.gob.pe/institucion/prociencia/noticias/1438704-concytec-y-prociencia-abren-convocatoria-para-financiar-proyectos-de-investigacion-aplicada-con-hasta-s-500-mil",
@@ -5973,6 +5653,84 @@
    "estado": "cerrada",
    "niveles": [
     "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "5faf7896bfa2",
+   "titulo": "Guia para postularse a la Convocatoria de becas 2026",
+   "url": "https://imp.daad.com/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/call_third_country_programme_latin_america_master.pdf",
+   "resumen": "„In-Region Scholarship Programme“ Latin America Beca del DAAD: Maestría en Ingeniería Eléctrica en la Universidad Nacional de San Juan, Argentina. La convocatoria “In-Region Scholarship Programme – Latin America”, permite realizar estudios de Maestría en la Universidad Nacional d",
+   "fuente": "daad-maestria",
+   "fuenteNombre": "DAAD (oficina regional para Perú) – Maestría",
+   "pais": "Alemania",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": "2026-03-03",
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "cerrada",
+   "niveles": [
+    "maestria",
+    "investigacion"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": "completa",
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "ef80cdc067da",
+   "titulo": "Becas Chevening – Maestría de 1 año en Reino Unido",
+   "url": "https://www.chevening.org/scholarships/application-timeline/",
+   "resumen": "",
+   "fuente": "chevening",
+   "fuenteNombre": "Chevening (Reino Unido)",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": "2026-10-31",
+   "fechaAprox": true,
+   "verificado": "2026-12-04",
+   "estado": "cerrada",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "ingenieria",
+    "gestion"
+   ],
+   "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-04"
+  },
+  {
+   "id": "98e25c7eadf4",
+   "titulo": "Conoce los requisitos para obtener una beca de posgrado en el extranjero",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1468461-conoce-los-requisitos-para-obtener-una-beca-de-posgrado-en-el-extranjero",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": "2026-11-03",
+   "fechaAprox": false,
+   "verificado": "2026-12-02",
+   "estado": "cerrada",
+   "niveles": [
+    "maestria"
    ],
    "areas": [],
    "cobertura": null,
@@ -6004,64 +5762,6 @@
    "publicado": null,
    "primeraVez": "2026-11-08",
    "vistoUltimo": "2026-12-03"
-  },
-  {
-   "id": "ef80cdc067da",
-   "titulo": "Becas Chevening – Maestría de 1 año en Reino Unido",
-   "url": "https://www.chevening.org/scholarships/application-timeline/",
-   "resumen": "",
-   "fuente": "chevening",
-   "fuenteNombre": "Chevening (Reino Unido)",
-   "pais": "Reino Unido",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": "2026-10-31",
-   "fechaAprox": true,
-   "verificado": "2026-12-03",
-   "estado": "cerrada",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-03"
-  },
-  {
-   "id": "d704bd7e77f8",
-   "titulo": "Top 10+ Distance Learning Scholarships & Tuition-Free Online Degrees/Courses",
-   "url": "https://www.scholars4dev.com/distance-learning-scholarships-for-developing-country-students/",
-   "resumen": "©iStock.com/Warchi If you want to study anywhere or in your own country and still get an international education, distance learning is for you. It costs far less than studying abroad because everything is done online. scholars4dev.com lists the best online degree scholarships, tu",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-19",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-13",
-   "estado": "vencida",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": false,
-   "publicado": "2026-11-13",
-   "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-11-13"
   },
   {
    "id": "124eabdabcea",
@@ -6110,30 +5810,6 @@
    "publicado": "2026-11-12",
    "primeraVez": "2026-11-12",
    "vistoUltimo": "2026-11-13"
-  },
-  {
-   "id": "78d68c264911",
-   "titulo": "Africa Dyslexia Teacher Fellowship Program 2027",
-   "url": "https://opportunitydesk.org/2026/11/11/africa-dyslexia-teacher-fellowship-program-2027/",
-   "resumen": "Deadline: November 20, 2026 Africa Dyslexia Organisation (ADO), in partnership with REED Charitable Foundation, invites passionate and committed teachers across Africa to apply for the Africa Dyslexia Teacher Fellowship Programme 2027. The fellowship is designed to equip teachers",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-20",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "vencida",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-12"
   },
   {
    "id": "73e9558d0396",
@@ -6278,39 +5954,6 @@
    "vistoUltimo": "2026-11-16"
   },
   {
-   "id": "08547f8656f4",
-   "titulo": "Top 10+ Scholarships in Australia for International Students",
-   "url": "https://www.scholars4dev.com/australia-scholarships/",
-   "resumen": "©iStock.com/scibak The Australian Government and Australian universities offer many scholarships for international students who want to study in Australia, from government awards for developing countries to research scholarships with a living stipend and university scholarships t",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-28",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "vencida",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": true,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "e24160d5dbbd",
    "titulo": "Public Policy New Voices Fellowship Program 2026-2027",
    "url": "https://opportunitydesk.org/2026/11/23/public-policy-new-voices-fellowship-program-2026-2027/",
@@ -6333,36 +5976,6 @@
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
    "vistoUltimo": "2026-11-23"
-  },
-  {
-   "id": "47aef2894b30",
-   "titulo": "Top 15+ Scholarships in Europe for Non-EU International Students",
-   "url": "https://www.scholars4dev.com/scholarships-in-europe-non-eu-students/",
-   "resumen": "©iStock.com/scibak In most European countries, students from outside the EU/EEA pay much higher tuition fees than European students, often €10,000 to €20,000 a year or more for a Master’s. To attract talented students from the rest of the world, European governments and universit",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-29",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "vencida",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": false,
-   "publicado": "2026-11-12",
-   "primeraVez": "2026-11-12",
-   "vistoUltimo": "2026-11-12"
   },
   {
    "id": "56689f8752f4",
@@ -6527,31 +6140,6 @@
    "vistoUltimo": "2026-11-13"
   },
   {
-   "id": "6c2dc7710943",
-   "titulo": "Harvard Kennedy School (HKS) American Service Fellowship 2027 (up to $100,000)",
-   "url": "https://opportunitydesk.org/2026/11/11/harvard-kennedy-school-american-service-fellowship-2027/",
-   "resumen": "Deadline: December 1, 2026 Applications are invited for the Harvard Kennedy School (HKS) American Service Fellowship 2027. The American Service Fellowship offers a full scholarship and a partial living stipend for U.S. public servants to enroll in the one-year, on-campus Mid-Care",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-01",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-12",
-   "estado": "vencida",
-   "niveles": [
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": "completa",
-   "paraPeru": false,
-   "publicado": "2026-11-11",
-   "primeraVez": "2026-11-11",
-   "vistoUltimo": "2026-11-12"
-  },
-  {
    "id": "39072891d081",
    "titulo": "Council of Europe Grants for Civil Society Organisations 2026 (up to €20,000)",
    "url": "https://opportunitydesk.org/2026/11/14/council-of-europe-grants-for-civil-society-organisations-2026/",
@@ -6607,6 +6195,28 @@
    "publicado": "2026-11-13",
    "primeraVez": "2026-11-13",
    "vistoUltimo": "2026-11-13"
+  },
+  {
+   "id": "91f7d0e9d9e4",
+   "titulo": "Open Call: Travel Stipends for Digital Democracy Edinburgh 2027",
+   "url": "https://opportunitydesk.org/2026/11/18/digital-democracy-edinburgh-2027/",
+   "resumen": "Deadline: December 3, 2026 Applications for stipends to attend the Digital Democracy Edinburgh 2027 are open. The Evens Foundation is offering ten travel stipends of up to €300 each in direct expenses so that young people (age 29 or under by 11 March 2027) can attend Digital Demo",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-03",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-18",
+   "estado": "vencida",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-18",
+   "primeraVez": "2026-11-18",
+   "vistoUltimo": "2026-11-18"
   }
  ],
  "salud": [
@@ -6618,7 +6228,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "prociencia",
@@ -6626,29 +6236,29 @@
    "url": "https://www.gob.pe/institucion/prociencia/noticias",
    "via": null,
    "ok": true,
-   "items": 6,
+   "items": 5,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "daad-maestria",
    "nombre": "DAAD (oficina regional para Perú) – Maestría",
    "url": "https://www.daad.co/es/becas/becas-de-posgrado/maestria",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.daad.co/es/becas/becas-de-posgrado/maestria: HTTP 403 | https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/: HTTP 403",
-   "ultimaOk": "2026-12-01"
+   "ok": true,
+   "items": 25,
+   "error": null,
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "daad-doctorado",
    "nombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
    "url": "https://www.daad.co/es/becas/becas-de-estancias-de-investigacion-y-docencia/",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.daad.co/es/becas/becas-de-estancias-de-investigacion-y-docencia/: HTTP 403",
-   "ultimaOk": "2026-12-01"
+   "ok": true,
+   "items": 11,
+   "error": null,
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "oea",
@@ -6658,7 +6268,7 @@
    "ok": true,
    "items": 12,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "chevening",
@@ -6668,7 +6278,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "fulbright-peru",
@@ -6678,7 +6288,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "erasmus-mundus",
@@ -6688,7 +6298,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "fundacion-carolina",
@@ -6698,7 +6308,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "scholars4dev",
@@ -6708,16 +6318,16 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-03"
+   "ultimaOk": "2026-12-04"
   },
   {
    "id": "opportunitydesk",
    "nombre": "Opportunity Desk (becas, cursos y eventos)",
    "url": "https://opportunitydesk.org/feed/",
    "via": null,
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "https://opportunitydesk.org/feed/: This operation was aborted",
    "ultimaOk": "2026-12-03"
   }
  ]
