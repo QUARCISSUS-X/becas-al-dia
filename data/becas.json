@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generado": "2026-12-05T19:15:53.026Z",
- "hoy": "2026-12-05",
- "total": 246,
- "abiertas": 126,
+ "generado": "2026-12-06T19:17:23.817Z",
+ "hoy": "2026-12-06",
+ "total": 238,
+ "abiertas": 123,
  "items": [
   {
    "id": "7d460d7c1a89",
@@ -259,7 +259,7 @@
    "fechaLimite": "2026-12-11",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
@@ -267,7 +267,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "b1d2071dd79d",
@@ -399,7 +399,7 @@
    "fechaLimite": "2026-12-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -409,7 +409,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "ef8cae7b6dc9",
@@ -841,7 +841,7 @@
    "fechaLimite": "2026-12-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "pregrado"
@@ -851,7 +851,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "6f728785e8ff",
@@ -1100,17 +1100,21 @@
    "fechaLimite": "2027-01-02",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-28",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
+    "pregrado",
     "maestria"
    ],
-   "areas": [],
+   "areas": [
+    "ingenieria",
+    "gestion"
+   ],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-28",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "e03dee5b40e0",
@@ -1351,7 +1355,7 @@
    "fechaLimite": "2027-01-11",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "pregrado"
@@ -1361,7 +1365,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "42d00e56404d",
@@ -1431,7 +1435,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1449,7 +1453,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "bf03feb53ed9",
@@ -1463,7 +1467,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "doctorado",
@@ -1475,7 +1479,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "d239d594c03a",
@@ -1610,7 +1614,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1627,7 +1631,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "82b393e0ffe1",
@@ -1802,7 +1806,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "d3ae1f79cbc3",
@@ -1816,7 +1820,7 @@
    "fechaLimite": "2027-01-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1830,7 +1834,7 @@
    "paraPeru": true,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "b035b6a3773b",
@@ -1844,7 +1848,7 @@
    "fechaLimite": "2027-01-18",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1859,7 +1863,7 @@
    "paraPeru": false,
    "publicado": "2026-12-02",
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "8e4face79734",
@@ -1899,7 +1903,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-30",
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1914,7 +1918,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "82ccd6b59013",
@@ -1987,7 +1991,7 @@
    "fechaLimite": "2027-01-24",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [],
    "areas": [
@@ -1997,7 +2001,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "1d53e95e7304",
@@ -2011,7 +2015,7 @@
    "fechaLimite": "2027-01-25",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [],
    "areas": [
@@ -2021,7 +2025,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "5c5c39b8db5b",
@@ -2057,7 +2061,7 @@
    "fechaLimite": "2027-01-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
@@ -2065,7 +2069,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "c56d15fcea58",
@@ -2089,7 +2093,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "496312b89fdf",
@@ -2300,7 +2304,7 @@
    "fechaLimite": "2027-02-01",
    "ultimaPasada": "2026-03-30",
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2311,7 +2315,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "979af1d3ec99",
@@ -2596,7 +2600,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "a19b712b3db6",
@@ -2618,7 +2622,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "0d264facd123",
@@ -2705,7 +2709,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2720,7 +2724,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "3fde5d87502e",
@@ -2814,7 +2818,7 @@
    "fechaLimite": "2027-03-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2828,39 +2832,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-05"
-  },
-  {
-   "id": "e5e57397ba11",
-   "titulo": "Top 10+ International Scholarships for Women",
-   "url": "https://www.scholars4dev.com/international-scholarships-for-women/",
-   "resumen": "©iStock.com/3dfoto Scholarships and fellowships help women pursue higher education and research in fields such as science, engineering, business, finance, health, peace and international development. scholars4dev.com presents a list of the top 10+ international scholarships for w",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-03-03",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "abierta",
-   "niveles": [
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-11-14"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "d17a9bbfd344",
@@ -2979,7 +2951,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2994,38 +2966,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-05"
-  },
-  {
-   "id": "e0458e7f6782",
-   "titulo": "Bartlett Promise Sub-Saharan Africa Master’s Scholarship at UCL",
-   "url": "https://www.scholars4dev.com/the-barlett-masters-scholarship-scheme-at-the-university-of-london/",
-   "resumen": "University College London Masters Degree Deadline: 31 Mar 2027 Study in: UK Course starts September 2027 Brief description: The Bartlett Promise is the scholarship programme of the Bartlett, UCL’s Faculty of the Built Environment, for students from backgrounds that are underrepre",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-03-31",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ambiental",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-13",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "a3e790baf9a0",
@@ -3076,31 +3017,6 @@
    "publicado": "2026-11-15",
    "primeraVez": "2026-11-15",
    "vistoUltimo": "2026-11-22"
-  },
-  {
-   "id": "f4208905cfee",
-   "titulo": "Loughborough-Ferguson Trust African Scholarship at Loughborough University",
-   "url": "https://www.scholars4dev.com/loughborough-university-graduate-school-development-trust-africa-scholarships/",
-   "resumen": "Loughborough University Masters Degree Deadline: 3 May 2027 Study in: UK Course starts September 2027 Brief description: Loughborough University offers the Loughborough-Ferguson Trust African Scholarship to exceptional students living in Africa who want to take a postgraduate tau",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-05-03",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "abierta",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": "completa",
-   "paraPeru": false,
-   "publicado": "2026-11-13",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
   },
   {
    "id": "9a57c63f44cd",
@@ -3163,15 +3079,14 @@
    "verificado": "2026-12-05",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "2c14a16e1ae9",
@@ -3194,10 +3109,10 @@
     "ingenieria"
    ],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "35090b59222b",
@@ -3219,7 +3134,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "4d6aaa074d2d",
@@ -3245,7 +3160,7 @@
    "paraPeru": false,
    "publicado": "2026-12-04",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "9868621e9d69",
@@ -3271,7 +3186,7 @@
    "paraPeru": false,
    "publicado": "2026-12-03",
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f085f4ebf803",
@@ -3293,7 +3208,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "7025444f413f",
@@ -3315,7 +3230,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f5f99850b1ab",
@@ -3339,7 +3254,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "1ee183fa9142",
@@ -3361,7 +3276,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f09770d04d02",
@@ -3407,7 +3322,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "3ab9d27e1193",
@@ -3431,7 +3346,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f03ae75b16db",
@@ -3455,7 +3370,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f6e4970811bc",
@@ -3543,16 +3458,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-05",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "curso"
-   ],
+   "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "d9d3cf6c0f7a",
@@ -3629,7 +3541,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "9f3e32ee9163",
@@ -3747,7 +3659,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "3260c1ebd66f",
@@ -3793,7 +3705,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "a2d99419b5f1",
@@ -3839,7 +3751,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-21",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "81ede3329dad",
@@ -3853,17 +3765,20 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-28",
+   "verificado": "2026-12-06",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado"
+    "pregrado",
+    "curso"
    ],
-   "areas": [],
+   "areas": [
+    "ingenieria"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-20",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f59d635c283d",
@@ -3906,15 +3821,14 @@
    "verificado": "2026-12-05",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
-   "cobertura": "parcial",
+   "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "17cfd86fec09",
@@ -4028,7 +3942,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "841c69885e5d",
@@ -4155,7 +4069,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "6bb1a19baf36",
@@ -4182,102 +4096,6 @@
    "vistoUltimo": "2026-11-16"
   },
   {
-   "id": "323c99694ad1",
-   "titulo": "Top 8 International Fellowships for Students, Researchers and Professionals",
-   "url": "https://www.scholars4dev.com/top-10-academic-research-professional-fellowships-for-international-students/",
-   "resumen": "©iStock.com/Rawpixel Fellowships give students, researchers and professionals funding for study, research or professional development abroad. Some pay for a degree, others for a research stay or a short programme with a host organisation, and many are aimed at people from develop",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
-  },
-  {
-   "id": "edb4429b1a11",
-   "titulo": "Top 5+ Training Scholarships for International Students",
-   "url": "https://www.scholars4dev.com/short-courses-training-scholarships-for-international-students/",
-   "resumen": "©iStock.com/VLADGRIN Training scholarships let you build your skills and qualifications without leaving work for a full degree. They pay for short courses, professional development programmes or a period of non-degree study abroad, usually lasting from a few months to a year, and",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
-  },
-  {
-   "id": "bf88fb0d3525",
-   "titulo": "Top 10+ International Scholarships offered by Global Organizations, Institutions, and Foundations",
-   "url": "https://www.scholars4dev.com/scholarships-by-global-institutions-organizations-foundations/",
-   "resumen": "©iStock.com/Rawpixel Intergovernmental organizations, development banks and international foundations offer some of the best-known scholarships for international students. Many are fully funded, and many are aimed at students from developing countries who want to study abroad or ",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
-  },
-  {
    "id": "19a7c6d97dfc",
    "titulo": "Este viernes 13 culmina plazo para postular a becas de posgrado en el extranjero",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1473206-este-viernes-13-culmina-plazo-para-postular-a-becas-de-posgrado-en-el-extranjero",
@@ -4299,7 +4117,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "969ecac2175d",
@@ -4400,7 +4218,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4424,7 +4242,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "bbf097c9af59",
@@ -4446,7 +4264,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4468,7 +4286,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "cee663f2951b",
@@ -4490,7 +4308,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "d72f4b000fee",
@@ -4514,7 +4332,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "709e052cbcd4",
@@ -4536,7 +4354,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "6224ea37b475",
@@ -4558,7 +4376,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "5d9c66951d6c",
@@ -4582,7 +4400,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "cce000f3b4a2",
@@ -4604,7 +4422,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "45d2a74fd85c",
@@ -4626,7 +4444,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "56265b2ee48a",
@@ -4648,7 +4466,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "07b4b7c403ba",
@@ -4674,7 +4492,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "fb3b472d817b",
@@ -4700,7 +4518,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "b53249a26e4f",
@@ -4726,7 +4544,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "3fe6afc92bbb",
@@ -4751,7 +4569,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "2504b353449f",
@@ -4778,7 +4596,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "f5dc38a26511",
@@ -4802,7 +4620,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "7a779131cfd9",
@@ -4816,7 +4634,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -4829,7 +4647,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "4db96c9594ed",
@@ -5542,6 +5360,33 @@
    "vistoUltimo": "2026-11-16"
   },
   {
+   "id": "cd04226db786",
+   "titulo": "Escuela española de negocios ofrece 50 becas parciales para estudios de maestría",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1485073-escuela-espanola-de-negocios-ofrece-50-becas-parciales-para-estudios-de-maestria",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": "2026-06-04",
+   "fechaAprox": false,
+   "verificado": "2026-12-06",
+   "estado": "cerrada",
+   "niveles": [
+    "pregrado",
+    "maestria"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": "parcial",
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-06",
+   "vistoUltimo": "2026-12-06"
+  },
+  {
    "id": "91f2672e45ea",
    "titulo": "New Scholarships at Oxford, NTU, Stockholm and Geneva",
    "url": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
@@ -5566,7 +5411,7 @@
    "paraPeru": false,
    "publicado": "2026-11-23",
    "primeraVez": "2026-11-23",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "6834de311475",
@@ -5662,7 +5507,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-06",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -5675,7 +5520,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-05"
+   "vistoUltimo": "2026-12-06"
   },
   {
    "id": "3e2700bbb6ab",
@@ -5775,28 +5620,6 @@
    "publicado": null,
    "primeraVez": "2026-11-08",
    "vistoUltimo": "2026-12-03"
-  },
-  {
-   "id": "73e9558d0396",
-   "titulo": "European Union Youth Sounding Board Cameroon (YSB) 2026-2028",
-   "url": "https://opportunitydesk.org/2026/11/13/european-union-youth-sounding-board-cameroon-2026-2028/",
-   "resumen": "Deadline: November 21, 2026 Applications for the European Union Youth Sounding Board Cameroon (YSB) 2026-2028 are now open. The Youth Sounding Board Cameroon (YSB) is a youth advisory structure composed of a group of 25 young people selected to engage in dialogue on youth-related",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-21",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-15",
-   "estado": "vencida",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-13",
-   "primeraVez": "2026-11-13",
-   "vistoUltimo": "2026-11-15"
   },
   {
    "id": "225d6fa708e3",
@@ -5989,38 +5812,6 @@
    "vistoUltimo": "2026-11-16"
   },
   {
-   "id": "ef216da2bbb5",
-   "titulo": "5+ Chancellor’s/Vice Chancellor’s Scholarships for International Students",
-   "url": "https://www.scholars4dev.com/vice-chancellors-scholarships-for-international-students/",
-   "resumen": "©iStock.com/shironosov Chancellor’s and Vice-Chancellor’s scholarships are among the most prestigious awards a university gives to international students. Named after the university’s Chancellor or Vice-Chancellor, they usually reward outstanding academic results, and they can ta",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-11-30",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "vencida",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
-  },
-  {
    "id": "eb74fcfdee20",
    "titulo": "EJN Story Grants to Report on Mining, Environment and Human Rights in Africa 2027 (up to $2,000)",
    "url": "https://opportunitydesk.org/2026/11/17/ejn-story-grants-to-report-on-mining-environment-and-human-rights-in-africa-2027/",
@@ -6044,41 +5835,6 @@
    "publicado": "2026-11-17",
    "primeraVez": "2026-11-17",
    "vistoUltimo": "2026-11-17"
-  },
-  {
-   "id": "24a5ccb11f57",
-   "titulo": "Top 10+ Science, Engineering and Technology Scholarships for International Students",
-   "url": "https://www.scholars4dev.com/science-engineering-technology-scholarships-for-international-students/",
-   "resumen": "©iStock.com/VLADGRIN Science, engineering and technology are among the best-funded fields for international students. Science faculties and technical universities offer their own scholarships to attract the strongest students, and governments and foundations fund PhD and research",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-01",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-14",
-   "estado": "vencida",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil",
-    "mineria",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": true,
-   "publicado": "2026-11-14",
-   "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-11-14"
   },
   {
    "id": "39072891d081",
@@ -6136,7 +5892,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "prociencia",
@@ -6146,7 +5902,7 @@
    "ok": true,
    "items": 5,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "daad-maestria",
@@ -6176,7 +5932,7 @@
    "ok": true,
    "items": 12,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "chevening",
@@ -6186,7 +5942,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "fulbright-peru",
@@ -6196,7 +5952,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "erasmus-mundus",
@@ -6206,7 +5962,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "fundacion-carolina",
@@ -6216,7 +5972,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "scholars4dev",
@@ -6226,7 +5982,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   },
   {
    "id": "opportunitydesk",
@@ -6236,7 +5992,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-05"
+   "ultimaOk": "2026-12-06"
   }
  ]
 }
