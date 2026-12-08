@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generado": "2026-12-08T00:32:07.767Z",
+ "generado": "2026-12-08T22:25:04.098Z",
  "hoy": "2026-12-08",
- "total": 229,
- "abiertas": 116,
+ "total": 240,
+ "abiertas": 124,
  "items": [
   {
    "id": "d7fcd949f9ea",
@@ -549,6 +549,28 @@
    "vistoUltimo": "2026-11-18"
   },
   {
+   "id": "0bde6b5abef1",
+   "titulo": "UNICEF Canada Youth Advocacy Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/08/unicef-canada-youth-advocacy-program-2027/",
+   "resumen": "Deadline: December 17, 2026 Applications are open for the UNICEF Canada Youth Advocacy Program 2027. UNICEF Canada’s Youth Advocacy Program is looking for young people between the ages of 13-24. This is your chance to build knowledge, strengthen your skills, and learn how to beco",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-17",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
    "id": "8a4d5668dfa9",
    "titulo": "WIPO Young Experts Program (YEP) 2027 (Funded)",
    "url": "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/",
@@ -755,6 +777,31 @@
    "cobertura": null,
    "paraPeru": false,
    "publicado": "2026-12-07",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
+   "id": "24bc449d8aaf",
+   "titulo": "UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit",
+   "url": "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/",
+   "resumen": "Deadline: December 31, 2026 Applications are open for the UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit. USPC offers a small group of outstanding final-year undergraduate, graduate students, and recent graduates the opportunity to acquire direct e",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-08"
   },
@@ -1116,15 +1163,10 @@
    "fechaAprox": false,
    "verificado": "2026-12-08",
    "estado": "abierta",
-   "niveles": [
-    "pregrado"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-08"
@@ -1178,6 +1220,28 @@
    "vistoUltimo": "2026-11-24"
   },
   {
+   "id": "70541bab5098",
+   "titulo": "Wisden Cricket Photograph of the Year Competition 2026 (£1,000 prize)",
+   "url": "https://opportunitydesk.org/2026/12/08/wisden-cricket-photograph-of-the-year-competition-2026/",
+   "resumen": "Deadline: January 10, 2027 Applications are open for the Wisden Cricket Photograph of the Year Competition 2026. Launched in 2010, the Wisden Cricket Photograph of the Year Competition invites both amateur and professional photographers from across the globe to submit one or more",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-10",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
    "id": "991844fa50b6",
    "titulo": "IIASA Young Scientists Summer Program 2027",
    "url": "https://opportunitydesk.org/2026/11/30/iiasa-young-scientists-summer-program-2027/",
@@ -1203,6 +1267,32 @@
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
    "vistoUltimo": "2026-12-01"
+  },
+  {
+   "id": "8a267e9c18fd",
+   "titulo": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+   "url": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+   "resumen": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winning journalist, author, educator, and mento",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-11",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [
+    "mineria"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
   },
   {
    "id": "c23ad822fb6c",
@@ -1365,6 +1455,30 @@
    "publicado": "2026-11-27",
    "primeraVez": "2026-11-27",
    "vistoUltimo": "2026-11-29"
+  },
+  {
+   "id": "da8f4cfcb1ee",
+   "titulo": "United States Senate Sergeant at Arms Summer Internship 2027 (Paid)",
+   "url": "https://opportunitydesk.org/2026/12/08/us-senate-sergeant-at-arms-summer-internship-2027/",
+   "resumen": "Deadline: January 15, 2027 Applications are open for the United States Senate Sergeant at Arms Summer Internship 2027. The U.S. Senate Sergeant at Arms (SAA) Summer Internship Program, a ten-week paid opportunity for college and technical/trade school students to gain first-hand ",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
   },
   {
    "id": "e166191e4b3d",
@@ -1703,6 +1817,30 @@
    "vistoUltimo": "2026-12-08"
   },
   {
+   "id": "ae55133546ba",
+   "titulo": "LSE Kuwait Programme Policy Research Workshop 2027",
+   "url": "https://opportunitydesk.org/2026/12/08/lse-kuwait-programme-policy-research-workshop-2027/",
+   "resumen": "Deadline: January 20, 2027 Applications for the LSE Kuwait Programme Policy Research Workshop 2027 are now open. The LSE-Kuwait Programme is pleased to accept applications for a policy training workshop, titled The Impact of Generative-AI on Social Communication, to be held in Ku",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-20",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
    "id": "358497ebbb65",
    "titulo": "New Scholarships in the UK, Flanders, France and the Netherlands",
    "url": "https://www.scholars4dev.com/new-scholarships-30-november-2026/",
@@ -1997,9 +2135,7 @@
    "verificado": "2026-12-08",
    "estado": "abierta",
    "niveles": [
-    "maestria",
-    "curso",
-    "investigacion"
+    "maestria"
    ],
    "areas": [
     "gestion"
@@ -2561,6 +2697,30 @@
    "vistoUltimo": "2026-12-08"
   },
   {
+   "id": "c70b3c77057a",
+   "titulo": "Center for Financial Inclusion AI Research Fellows Program 2027 (up to $50,000)",
+   "url": "https://opportunitydesk.org/2026/12/08/cfi-ai-research-fellows-program-2027/",
+   "resumen": "Deadline: March 1, 2027 Applications are open for the Center for Financial Inclusion AI Research Fellows Program 2027. The AI Research Fellows Program at CFI supports rigorous, policy-oriented research that advances contributions to global debates on AI and inclusive finance. Art",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-03-01",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
    "id": "3fde5d87502e",
    "titulo": "Stanley Park Climate Finance Scholarships 2027",
    "url": "https://opportunitydesk.org/2026/11/18/stanley-park-climate-finance-scholarships-2027/",
@@ -2823,6 +2983,30 @@
    "vistoUltimo": "2026-12-08"
   },
   {
+   "id": "5bb858bb1d9d",
+   "titulo": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+   "url": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+   "resumen": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for students from African, South Asian, and other",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-04-14",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "abierta",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
    "id": "2d0ee86174ff",
    "titulo": "NL Scholarship (formerly Holland Scholarship) at Erasmus University Rotterdam",
    "url": "https://www.scholars4dev.com/erasmus-university-holland-scholarship/",
@@ -2895,6 +3079,31 @@
    "vistoUltimo": "2026-11-29"
   },
   {
+   "id": "662c0cf9fd3a",
+   "titulo": "Pronabec ofrece a postulantes de Beca 18 recursos virtuales y gratuitos de preparación para los exámenes de admisión",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1485628-pronabec-ofrece-a-postulantes-de-beca-18-recursos-virtuales-y-gratuitos-de-preparacion-para-los-examenes-de-admision",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
    "id": "7a94e56785b6",
    "titulo": "El 70 % de becarios de Lambayeque tiene 20 años o menos",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1485567-el-70-de-becarios-de-lambayeque-tiene-20-anos-o-menos",
@@ -2909,17 +3118,13 @@
    "verificado": "2026-12-08",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
+    "maestria"
    ],
    "areas": [
-    "ingenieria",
-    "civil",
     "gestion"
    ],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-08"
@@ -2938,18 +3143,73 @@
    "fechaAprox": false,
    "verificado": "2026-12-08",
    "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
+   "id": "116e3b4a7df3",
+   "titulo": "Africa Scholarship Programme at Wageningen University",
+   "url": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university/",
+   "resumen": "Wageningen University & Research Masters Degree Deadline: 1 Dec 2026 (annual) Study in: Netherlands Course starts September 2027 Brief description: The Africa Scholarship Programme (ASP) gives talented and motivated students from Africa full scholarships to take a Master’s degree",
+   "fuente": "scholars4dev",
+   "fuenteNombre": "Scholars4Dev (agregador internacional)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "por-confirmar",
    "niveles": [
     "pregrado",
-    "maestria"
+    "maestria",
+    "curso",
+    "investigacion"
    ],
    "areas": [
     "ingenieria",
-    "civil",
+    "ambiental"
+   ],
+   "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-08"
+  },
+  {
+   "id": "c925643c1a45",
+   "titulo": "Anne van den Ban Fund Scholarships at Wageningen University",
+   "url": "https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university/",
+   "resumen": "Wageningen University & Research Masters Degree Deadline: 1 Dec 2026 (annual) Study in: Netherlands Course starts September 2027 Brief description: The Anne van den Ban Fund (ABF) of the University Fund Wageningen gives scholarships to talented students from low- and lower-middle",
+   "fuente": "scholars4dev",
+   "fuenteNombre": "Scholars4Dev (agregador internacional)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-08",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [
+    "ambiental",
     "gestion"
    ],
-   "cobertura": null,
-   "paraPeru": true,
-   "publicado": null,
+   "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-08"
   },
@@ -3633,12 +3893,11 @@
    "verificado": "2026-12-08",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-21",
    "vistoUltimo": "2026-12-08"
@@ -4432,7 +4691,6 @@
    "estado": "por-confirmar",
    "niveles": [
     "pregrado",
-    "maestria",
     "curso"
    ],
    "areas": [],
