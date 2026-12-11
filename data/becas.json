@@ -1,34 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-10T01:31:10.281Z",
- "hoy": "2026-12-10",
- "total": 231,
- "abiertas": 122,
+ "generado": "2026-12-11T04:25:39.961Z",
+ "hoy": "2026-12-11",
+ "total": 234,
+ "abiertas": 120,
  "items": [
-  {
-   "id": "9b559e69134b",
-   "titulo": "IAFFE Feminist Economics School 2027 (Funded)",
-   "url": "https://opportunitydesk.org/2026/11/25/iaffe-feminist-economics-school-2027/",
-   "resumen": "Deadline: December 10, 2026 Applications are open for the IAFFE Feminist Economics School 2027. The IAFFE Feminist Economics School is designed to bring together approximately 30 early-career scholars, practitioners, activists, and policymakers engaged in research and action on i",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-10",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-26",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-25",
-   "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-11-26"
-  },
   {
    "id": "0fc9fa635a1a",
    "titulo": "Hot Job: Africa Disrupt CSW71-Facilitator",
@@ -179,7 +155,7 @@
    "fechaLimite": "2026-12-14",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -198,7 +174,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "fb7d6552906e",
@@ -341,57 +317,6 @@
    "publicado": "2026-11-19",
    "primeraVez": "2026-11-20",
    "vistoUltimo": "2026-11-20"
-  },
-  {
-   "id": "ee339122888f",
-   "titulo": "World Agriculture Forum (WAF) Global Internship Program 2027",
-   "url": "https://opportunitydesk.org/2026/11/19/waf-global-internship-program-2027/",
-   "resumen": "Deadline: December 15, 2026 Are you passionate about global agriculture, research, policy, trade, technology, innovation, and agribusinesses? The World Agriculture Forum is inviting applications for its global internship program. The internship program is for a period of three mo",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-15",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-19",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
-  },
-  {
-   "id": "df69528c6bde",
-   "titulo": "NextGen Service Summer Policy Academy (SPA) 2027 (Fully-funded)",
-   "url": "https://opportunitydesk.org/2026/11/18/nextgen-service-summer-policy-academy-2027/",
-   "resumen": "Deadline: December 15, 2026 Applications are open for the NextGen Service Summer Policy Academy (SPA) 2027. The NextGen Service Summer Policy Academy (SPA) is a fully funded three-week professional development experience designed to empower undergraduate juniors to explore meanin",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-15",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-19",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado"
-   ],
-   "areas": [],
-   "cobertura": "completa",
-   "paraPeru": false,
-   "publicado": "2026-11-18",
-   "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-11-19"
   },
   {
    "id": "9f255e3ffae2",
@@ -715,6 +640,54 @@
    "vistoUltimo": "2026-12-08"
   },
   {
+   "id": "ae31202d6ddb",
+   "titulo": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+   "url": "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
+   "resumen": "Deadline: December 31, 2026 Applications are open for the United Nations OHCHR Third Youth Human Rights Challenge 2026. In commemoration of the 2026 World Day for the Prevention of and Healing from Child Sexual Exploitation, Abuse and Violence, the Special Rapporteur on the sale,",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-11",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "dc85ca227b91",
+   "titulo": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
+   "resumen": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the Faculty of Law at the University of Pretor",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "abierta",
+   "niveles": [
+    "doctorado",
+    "posdoc",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-11",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
    "id": "24bc449d8aaf",
    "titulo": "UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit",
    "url": "https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/",
@@ -883,30 +856,6 @@
    "vistoUltimo": "2026-11-23"
   },
   {
-   "id": "a036015c3fc9",
-   "titulo": "Morris B. Abram Fellowship 2027-2028",
-   "url": "https://opportunitydesk.org/2026/11/19/morris-b-abram-fellowship-2027-2028/",
-   "resumen": "Deadline: December 31, 2026 Applications are open for the Morris B. Abram Fellowship 2027-2028. The fellowship is designed to train recent college graduates. Previous UN Watch Fellows have gone on to distinguished careers in law, government, diplomacy, human rights, and journalis",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-31",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-19",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
-  },
-  {
    "id": "f42167fea787",
    "titulo": "Universidad de Macao ofrece a peruanos becas de maestría en China",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1482233-universidad-de-macao-ofrece-a-peruanos-becas-de-maestria-en-china",
@@ -928,7 +877,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-28",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "f8dafcede18a",
@@ -1057,6 +1006,43 @@
    "vistoUltimo": "2026-12-02"
   },
   {
+   "id": "296c21b4721b",
+   "titulo": "Top 15+ UK Scholarships for International Students",
+   "url": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
+   "resumen": "©iStock.com/cofkocof The UK is home to some of the world’s oldest universities, and its one-year Master’s degrees are popular with international students, but fees for international students are high. The British Government and UK universities offer a good number of fully funded ",
+   "fuente": "scholars4dev",
+   "fuenteNombre": "Scholars4Dev (agregador internacional)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-06",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "curso",
+    "investigacion"
+   ],
+   "areas": [
+    "ingenieria",
+    "ambiental",
+    "gestion"
+   ],
+   "cobertura": "completa",
+   "paraPeru": true,
+   "publicado": "2026-11-30",
+   "primeraVez": "2026-12-01",
+   "vistoUltimo": "2026-12-11",
+   "cambioFecha": {
+    "antes": "2027-01-13",
+    "ahora": "2027-01-06",
+    "el": "2026-12-11"
+   }
+  },
+  {
    "id": "78ed3bd1242d",
    "titulo": "Mastercard Foundation AfOx Graduate Scholarships for the Oxford MBA",
    "url": "https://www.scholars4dev.com/mastercard-foundation-afox-graduate-scholarships-oxford-mba/",
@@ -1176,7 +1162,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "c080123905ad",
@@ -1382,38 +1368,6 @@
    "vistoUltimo": "2026-12-02"
   },
   {
-   "id": "296c21b4721b",
-   "titulo": "Top 15+ UK Scholarships for International Students",
-   "url": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
-   "resumen": "©iStock.com/cofkocof The UK is home to some of the world’s oldest universities, and its one-year Master’s degrees are popular with international students, but fees for international students are high. The British Government and UK universities offer a good number of fully funded ",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-01-13",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-10",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "gestion"
-   ],
-   "cobertura": "completa",
-   "paraPeru": true,
-   "publicado": "2026-11-30",
-   "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-10"
-  },
-  {
    "id": "bf03feb53ed9",
    "titulo": "LSE PhD Studentships for International Students",
    "url": "https://www.scholars4dev.com/lse-phd-studentships/",
@@ -1425,7 +1379,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "doctorado",
@@ -1437,7 +1391,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "d239d594c03a",
@@ -1807,17 +1761,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-10",
    "estado": "abierta",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "d3ae1f79cbc3",
@@ -1859,7 +1809,7 @@
    "fechaLimite": "2027-01-18",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1874,7 +1824,7 @@
    "paraPeru": false,
    "publicado": "2026-12-02",
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "ae55133546ba",
@@ -1901,6 +1851,30 @@
    "vistoUltimo": "2026-12-08"
   },
   {
+   "id": "ddf97c5be701",
+   "titulo": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+   "resumen": "Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027. The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities i",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-22",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-10",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
    "id": "358497ebbb65",
    "titulo": "New Scholarships in the UK, Flanders, France and the Netherlands",
    "url": "https://www.scholars4dev.com/new-scholarships-30-november-2026/",
@@ -1912,7 +1886,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-30",
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1927,7 +1901,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "82ccd6b59013",
@@ -2095,19 +2069,14 @@
    "verificado": "2026-12-10",
    "estado": "abierta",
    "niveles": [
-    "maestria",
-    "doctorado",
-    "curso",
-    "investigacion"
+    "curso"
    ],
-   "areas": [
-    "ingenieria"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "577dcf06505f",
@@ -2209,7 +2178,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "95f9561ff3fe",
@@ -2353,26 +2322,26 @@
    "vistoUltimo": "2026-12-06"
   },
   {
-   "id": "979af1d3ec99",
-   "titulo": "New America Fellows Program Class of 2028 (up to $30,000)",
-   "url": "https://opportunitydesk.org/2026/11/18/new-america-fellows-program-class-of-2028/",
-   "resumen": "Deadline: February 1, 2027 Applications are open for the New America Fellows Program Class of 2028. The New America Fellows Program supports thinkers, creators, and storytellers whose work shapes public conversation on the defining issues of our time. Each year, they select a div",
+   "id": "3ddd1ed6c739",
+   "titulo": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "url": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+   "resumen": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for emerging tech professionals from eligible ",
    "fuente": "opportunitydesk",
    "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
    "pais": "Internacional",
    "idioma": "en",
-   "fechaLimite": "2027-02-01",
+   "fechaLimite": "2027-02-02",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-11-19",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
-   "publicado": "2026-11-18",
-   "primeraVez": "2026-11-18",
-   "vistoUltimo": "2026-11-19"
+   "publicado": "2026-12-11",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "413adfe4f3a8",
@@ -2555,8 +2524,7 @@
    "verificado": "2026-12-10",
    "estado": "abierta",
    "niveles": [
-    "curso",
-    "investigacion"
+    "curso"
    ],
    "areas": [
     "ingenieria",
@@ -2566,7 +2534,32 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "5fccf188cd0d",
+   "titulo": "ANSO-CAS-TWAS/UNESCO PhD Scholarship 2026/2027",
+   "url": "https://opportunitydesk.org/2026/12/11/anso-cas-twas-unesco-phd-scholarship-2026-2027-2/",
+   "resumen": "Deadline: February 28, 2027 Applications are open for the ANSO-CAS-TWAS/UNESCO PhD Scholarship 2026/2027. The ANSO-CAS Scholarship (formerly the ANSO Scholarship for Young Talents) was launched in 2019 to nurture outstanding young scientists from across the globe. Each year, the ",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-28",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "abierta",
+   "niveles": [
+    "maestria",
+    "doctorado"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-11",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "a19b712b3db6",
@@ -2580,15 +2573,22 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "abierta",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "ingenieria",
+    "ambiental",
+    "civil"
+   ],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "0d264facd123",
@@ -2651,7 +2651,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2666,7 +2666,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "c70b3c77057a",
@@ -2760,7 +2760,7 @@
    "fechaLimite": "2027-03-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2774,32 +2774,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-10"
-  },
-  {
-   "id": "d17a9bbfd344",
-   "titulo": "John M. Belk Impact Fellowship 2027-2028 (Paid)",
-   "url": "https://opportunitydesk.org/2026/11/19/john-m-belk-impact-fellowship-2027-2028/",
-   "resumen": "Deadline: March 5, 2027 Applications are open for the John M. Belk Impact Fellowship 2027-2028. The John M. Belk Impact Fellowship is a 10-month (August-May), paid program that provides hands-on experience for students currently enrolled in community college, undergraduate, or gr",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-03-05",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-19",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "c3e335df6ac6",
@@ -2825,7 +2800,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "391b7b91281f",
@@ -2852,32 +2827,6 @@
    "vistoUltimo": "2026-12-02"
   },
   {
-   "id": "353a645650ce",
-   "titulo": "Malek Sghiri Scholarship 2027 to Study Arabic in Tunisia",
-   "url": "https://opportunitydesk.org/2026/11/19/malek-sghiri-scholarship-2027/",
-   "resumen": "Deadline: March 15, 2027 Applications are open for the Malek Sghiri Scholarship 2027 to Study Arabic in Tunisia. The scholarship supports students, professionals and career changers who want to study Modern Standard Arabic in La Marsa, Tunisia, and pursue a short internship or re",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2027-03-15",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-11-19",
-   "estado": "abierta",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [
-    "civil"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
-  },
-  {
    "id": "423b17995864",
    "titulo": "ASBS Global Impact Scholarship",
    "url": "https://www.scholars4dev.com/asbs-global-impact-scholarship/",
@@ -2889,7 +2838,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2904,7 +2853,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "a3e790baf9a0",
@@ -2918,7 +2867,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": "2026-09-30",
    "fechaAprox": true,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -2928,7 +2877,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "5bb858bb1d9d",
@@ -3049,6 +2998,186 @@
    "vistoUltimo": "2026-12-10"
   },
   {
+   "id": "7269493a0e02",
+   "titulo": "Diseñadora Adriana Puclla estudió con Beca 18 y ahora conquista la moda urbana con la herencia textil andina",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1486372-disenadora-adriana-puclla-estudio-con-beca-18-y-ahora-conquista-la-moda-urbana-con-la-herencia-textil-andina",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado"
+   ],
+   "areas": [
+    "civil"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "c84de2179e33",
+   "titulo": "Más de 9000 ayacuchanos han ganado una beca del Pronabec para seguir estudios profesionales",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1485936-mas-de-9000-ayacuchanos-han-ganado-una-beca-del-pronabec-para-seguir-estudios-profesionales",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "ingenieria",
+    "civil",
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "b73bd059bf64",
+   "titulo": "Pronabec brinda atención inclusiva e intercultural para acercar las becas y créditos a todos los peruanos",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1485967-pronabec-brinda-atencion-inclusiva-e-intercultural-para-acercar-las-becas-y-creditos-a-todos-los-peruanos",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-11",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado"
+   ],
+   "areas": [
+    "ingenieria",
+    "civil"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "311f2bd1ac82",
+   "titulo": "20 Job Opportunities Currently Open – December 10, 2026",
+   "url": "https://opportunitydesk.org/2026/12/10/20-job-opportunities-currently-open-december-10-2026/",
+   "resumen": "1. National Project Management Consultant – World Health Organization (WHO), Kyiv, Ukraine The World Health Organization is recruiting a National Project Management Consultant to support healthcare infrastructure projects in Ukraine. The consultant will coordinate implementation,",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [
+    "civil",
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-10",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "85c8bc74dbfd",
+   "titulo": "10 Scholarship Opportunities Currently Open – December 10, 2026",
+   "url": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
+   "resumen": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degre",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-10",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "e7e9c8439882",
+   "titulo": "Making Finance Work for Small Businesses: Unlocking Capital, Building Resilience and Driving Growth",
+   "url": "https://opportunitydesk.org/2026/12/10/making-finance-work-for-small-businesses-unlocking-capital-building-resilience-and-driving-growth/",
+   "resumen": "Small businesses are powerful engines of economic growth, job creation, innovation and social mobility. They sustain households, strengthen local economies and create pathways out of poverty. Yet, for many small business owners, particularly those in developing economies, access ",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-10",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "e7166a5a7010",
+   "titulo": "Beyond Survival: Building Organisations That Grow, Thrive and Stand the Test of Time",
+   "url": "https://opportunitydesk.org/2026/12/10/beyond-survival-building-organisations-that-grow-thrive-and-stand-the-test-of-time/",
+   "resumen": "Organisational growth is not simply about increasing revenue, expanding operations, recruiting more employees or reaching new markets. It is about building an institution with the capacity to evolve, respond to changing circumstances, create sustainable value and remain relevant ",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-10",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
    "id": "b7f1f4494e78",
    "titulo": "Programa de Becas Académicas de la OEA",
    "url": "http://www.oas.org/en/scholarships/regularprogram/2026/2026%20Academic%20Program_Candidatos%20Seleccionados.pdf",
@@ -3073,7 +3202,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-10",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "662c0cf9fd3a",
@@ -3098,7 +3227,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "7a94e56785b6",
@@ -3124,7 +3253,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "6c12dc4d1e77",
@@ -3148,7 +3277,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "116e3b4a7df3",
@@ -3177,7 +3306,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "c925643c1a45",
@@ -3207,7 +3336,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "91e0e3151be8",
@@ -3231,7 +3360,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "2c14a16e1ae9",
@@ -3257,7 +3386,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "35090b59222b",
@@ -3353,7 +3482,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "7025444f413f",
@@ -3375,7 +3504,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "f5f99850b1ab",
@@ -3399,7 +3528,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "1ee183fa9142",
@@ -3413,15 +3542,18 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
-   "niveles": [],
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "f09770d04d02",
@@ -3460,15 +3592,14 @@
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "3ab9d27e1193",
@@ -3485,18 +3616,14 @@
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
+    "maestria"
    ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": true,
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "f03ae75b16db",
@@ -3513,15 +3640,14 @@
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "f6e4970811bc",
@@ -3615,7 +3741,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "d9d3cf6c0f7a",
@@ -3692,7 +3818,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-26",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "9f3e32ee9163",
@@ -3803,18 +3929,14 @@
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
    "niveles": [
-    "curso",
-    "investigacion"
+    "curso"
    ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "3260c1ebd66f",
@@ -4008,74 +4130,6 @@
    "vistoUltimo": "2026-11-20"
   },
   {
-   "id": "987f03cc90c9",
-   "titulo": "20 Scholarships, Grants, Fellowships and Other Opportunities Currently Open – November 19, 2026",
-   "url": "https://opportunitydesk.org/2026/11/19/20-scholarships-grants-fellowships-and-other-opportunities-currently-open-november-19-2026/",
-   "resumen": "1. Morris B. Abram Fellowship 2027-2028The Morris B. Abram Fellowship is designed to train recent college graduates through hands-on work with UN Watch. The fellow works closely with the Executive Director on research, writing, monitoring United Nations sessions, communications, ",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
-  },
-  {
-   "id": "725f581b3959",
-   "titulo": "How to Write a Winning Cover Letter: 10 Practical Tips to Stand Out and Get Hired",
-   "url": "https://opportunitydesk.org/2026/11/19/how-to-write-a-winning-cover-letter-10-practical-tips-to-stand-out-and-get-hired/",
-   "resumen": "In today’s competitive job market, having an impressive CV is important, but it is not always enough to secure your next opportunity. While your CV highlights your qualifications, professional experience, and achievements, your cover letter gives you the opportunity to explain wh",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
-  },
-  {
-   "id": "065088674e51",
-   "titulo": "How to Make Your CV Hire-Ready: 10 Practical Tips to Stand Out and Get Hired",
-   "url": "https://opportunitydesk.org/2026/11/19/how-to-make-your-cv-hire-ready-10-practical-tips-to-stand-out-and-get-hired/",
-   "resumen": "In today’s competitive job market, having the right qualifications, skills, and experience is not always enough to secure your dream job. How you present these qualifications to potential employers can make a significant difference in whether you receive an invitation for an inte",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-11-19",
-   "primeraVez": "2026-11-19",
-   "vistoUltimo": "2026-11-19"
-  },
-  {
    "id": "85433c8e1894",
    "titulo": "Becaria de Áncash ayuda a otros jóvenes de su región",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1474774-becaria-de-ancash-ayuda-a-otros-jovenes-de-su-region",
@@ -4266,45 +4320,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
-   "niveles": [
-    "curso"
-   ],
-   "areas": [
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
-  },
-  {
-   "id": "bbf097c9af59",
-   "titulo": "Becas de otros países",
-   "url": "https://www.gob.pe/institucion/pronabec/colecciones/5918-becas-de-otros-paises",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-10",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": "parcial",
-   "paraPeru": true,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4321,15 +4343,36 @@
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "bbf097c9af59",
+   "titulo": "Becas de otros países",
+   "url": "https://www.gob.pe/institucion/pronabec/colecciones/5918-becas-de-otros-paises",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-10",
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4345,17 +4388,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
-   "niveles": [
-    "curso"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "cee663f2951b",
@@ -4371,16 +4410,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
+   "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "d72f4b000fee",
@@ -4397,18 +4433,14 @@
    "verificado": "2026-12-10",
    "estado": "por-confirmar",
    "niveles": [
-    "curso",
-    "investigacion"
+    "curso"
    ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "4db96c9594ed",
@@ -4434,7 +4466,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "3b5016ced3d7",
@@ -4462,7 +4494,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "77418871aea5",
@@ -4490,7 +4522,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "d51f18b203cc",
@@ -4516,7 +4548,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "0b6e33a74b2a",
@@ -4542,7 +4574,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "64c1caf011b9",
@@ -4570,7 +4602,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "6f999ce2b5cb",
@@ -4596,7 +4628,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "64139aeaec1c",
@@ -4622,7 +4654,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "5faf7896bfa2",
@@ -4649,7 +4681,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "bca599a069fc",
@@ -4674,7 +4706,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "1ce860e401f1",
@@ -4701,7 +4733,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "a2b8b9460213",
@@ -4729,7 +4761,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "ec301f8798ff",
@@ -4755,7 +4787,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "709e052cbcd4",
@@ -4777,7 +4809,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "6224ea37b475",
@@ -4799,7 +4831,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "5d9c66951d6c",
@@ -4823,7 +4855,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "cce000f3b4a2",
@@ -4845,7 +4877,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "45d2a74fd85c",
@@ -4867,7 +4899,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "56265b2ee48a",
@@ -4881,7 +4913,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
    "niveles": [],
    "areas": [],
@@ -4889,7 +4921,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "07b4b7c403ba",
@@ -4903,7 +4935,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
    "niveles": [
     "pregrado",
@@ -4915,7 +4947,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "fb3b472d817b",
@@ -4929,7 +4961,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
    "niveles": [
     "pregrado",
@@ -4941,7 +4973,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "b53249a26e4f",
@@ -4955,7 +4987,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
    "niveles": [
     "pregrado",
@@ -4967,7 +4999,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "3fe6afc92bbb",
@@ -4981,7 +5013,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
    "niveles": [
     "maestria",
@@ -4992,34 +5024,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
-  },
-  {
-   "id": "2504b353449f",
-   "titulo": "Programa de Becas Académicas de la OEA",
-   "url": "http://www.oas.org/en/scholarships/regularprogram/2026/2026%20Academic%20Program%20-%20Candidatos%20Seleccionados1.pdf",
-   "resumen": "Programa de Becas Académicas de la OEA (Convocatoria de Becas para Estudios e Investigación de Postgrado 2026) Españo/Inglés Consulte a la ONE en su pais Resultados Presencial, a distancia (en línea) o una combinación de ambas Consorcio de Universidades de la OEA. Programa de Bec",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-03",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [
-    "gestion"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "f5dc38a26511",
@@ -5043,7 +5048,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "7a779131cfd9",
@@ -5057,7 +5062,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -5067,6 +5072,33 @@
     "ambiental"
    ],
    "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-11"
+  },
+  {
+   "id": "2504b353449f",
+   "titulo": "Programa de Becas Académicas de la OEA",
+   "url": "http://www.oas.org/en/scholarships/regularprogram/2026/2026%20Academic%20Program%20-%20Candidatos%20Seleccionados1.pdf",
+   "resumen": "Programa de Becas Académicas de la OEA (Convocatoria de Becas para Estudios e Investigación de Postgrado 2026) Españo/Inglés Consulte a la ONE en su pais Resultados Presencial, a distancia (en línea) o una combinación de ambas Consorcio de Universidades de la OEA. Programa de Bec",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-03",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "investigacion"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
@@ -5338,28 +5370,26 @@
    "vistoUltimo": "2026-11-20"
   },
   {
-   "id": "48afbfda0a7f",
-   "titulo": "Postulantes a modalidad Comunidades Nativas Amazónicas de Beca 18 podrán presentar constancia de convocatoria pasada",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1457881-postulantes-a-modalidad-comunidades-nativas-amazonicas-de-beca-18-podran-presentar-constancia-de-convocatoria-pasada",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
+   "id": "01e3b1543e1c",
+   "titulo": "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
+   "url": "https://opportunitydesk.org/2026/12/10/just-a-few-hours-left-to-apply-for-the-od-impact-challenge-2026-for-young-changemakers/",
+   "resumen": "Deadline: December 10, 2026 The countdown is on! Applications for the Opportunity Desk Impact Challenge (ODIC) 2026 are closing in just a few hours. If you have been planning to apply, this is your final opportunity to submit your application! Apply NOW before the deadline! Are y",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
    "fechaLimite": null,
-   "ultimaPasada": null,
+   "ultimaPasada": "2026-12-10",
    "fechaAprox": false,
-   "verificado": "2026-11-17",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado"
-   ],
+   "verificado": null,
+   "estado": "cerrada",
+   "niveles": [],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-11-19"
+   "publicado": "2026-12-10",
+   "primeraVez": "2026-12-11",
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "cd34409a0f61",
@@ -5386,7 +5416,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "cd04226db786",
@@ -5410,7 +5440,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-06",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "91f2672e45ea",
@@ -5451,7 +5481,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-11",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -5464,7 +5494,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-10"
+   "vistoUltimo": "2026-12-11"
   },
   {
    "id": "3e2700bbb6ab",
@@ -5755,6 +5785,30 @@
    "publicado": "2026-12-01",
    "primeraVez": "2026-12-02",
    "vistoUltimo": "2026-12-02"
+  },
+  {
+   "id": "9b559e69134b",
+   "titulo": "IAFFE Feminist Economics School 2027 (Funded)",
+   "url": "https://opportunitydesk.org/2026/11/25/iaffe-feminist-economics-school-2027/",
+   "resumen": "Deadline: December 10, 2026 Applications are open for the IAFFE Feminist Economics School 2027. The IAFFE Feminist Economics School is designed to bring together approximately 30 early-career scholars, practitioners, activists, and policymakers engaged in research and action on i",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-10",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-11-26",
+   "estado": "vencida",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-11-25",
+   "primeraVez": "2026-11-26",
+   "vistoUltimo": "2026-11-26"
   }
  ],
  "salud": [
@@ -5766,7 +5820,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "prociencia",
@@ -5776,7 +5830,7 @@
    "ok": true,
    "items": 5,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "daad-maestria",
@@ -5786,7 +5840,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "daad-doctorado",
@@ -5796,7 +5850,7 @@
    "ok": true,
    "items": 11,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "oea",
@@ -5804,9 +5858,9 @@
    "url": "https://www.oas.org/es/becas/",
    "via": null,
    "ok": true,
-   "items": 13,
+   "items": 12,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "chevening",
@@ -5816,7 +5870,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "fulbright-peru",
@@ -5826,7 +5880,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "erasmus-mundus",
@@ -5836,7 +5890,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "fundacion-carolina",
@@ -5846,7 +5900,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "scholars4dev",
@@ -5856,7 +5910,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   },
   {
    "id": "opportunitydesk",
@@ -5866,7 +5920,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-10"
+   "ultimaOk": "2026-12-11"
   }
  ]
 }
