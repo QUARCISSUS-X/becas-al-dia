@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generado": "2026-12-12T04:12:38.112Z",
- "hoy": "2026-12-12",
- "total": 230,
- "abiertas": 114,
+ "generado": "2026-12-13T02:55:27.773Z",
+ "hoy": "2026-12-13",
+ "total": 236,
+ "abiertas": 120,
  "items": [
   {
    "id": "48c2eb7a2394",
@@ -39,7 +39,7 @@
    "fechaLimite": "2026-12-14",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -58,7 +58,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "fb7d6552906e",
@@ -476,6 +476,50 @@
    "vistoUltimo": "2026-12-08"
   },
   {
+   "id": "5fb35e5bac4b",
+   "titulo": "L’Oréal Paris Women for Worth Awards 2027",
+   "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+   "resumen": "Deadline: December 31, 2026 Applications are open for the L’Oréal Paris Women for Worth Awards 2027. The awards bring L’Oréal Paris commitment to women’s self-worth to life by recognising and supporting women and men who lead non-profit organisations or initiatives that empower w",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-13",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-12",
+   "primeraVez": "2026-12-13",
+   "vistoUltimo": "2026-12-13"
+  },
+  {
+   "id": "90f9fe98f4a9",
+   "titulo": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000)",
+   "url": "https://opportunitydesk.org/2026/12/12/stanford-ai-governance-lab-policy-fellows-program-2027/",
+   "resumen": "Deadline: December 31, 2026 Applications are open for the Stanford AI Governance Lab Policy Fellows Program 2027. The Policy Fellows will be early members of the team that bridges Stanford Law School and Stanford HAI. The AI Governance Lab focuses on creating the institutional fr",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-13",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-12",
+   "primeraVez": "2026-12-13",
+   "vistoUltimo": "2026-12-13"
+  },
+  {
    "id": "ae31202d6ddb",
    "titulo": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
    "url": "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
@@ -487,7 +531,7 @@
    "fechaLimite": "2026-12-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
@@ -495,7 +539,7 @@
    "paraPeru": false,
    "publicado": "2026-12-11",
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "dc85ca227b91",
@@ -509,7 +553,7 @@
    "fechaLimite": "2026-12-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "doctorado",
@@ -521,7 +565,7 @@
    "paraPeru": false,
    "publicado": "2026-12-11",
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "24bc449d8aaf",
@@ -713,7 +757,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-28",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "f8dafcede18a",
@@ -853,7 +897,7 @@
    "fechaLimite": "2027-01-06",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -871,7 +915,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-12",
+   "vistoUltimo": "2026-12-13",
    "cambioFecha": {
     "antes": "2027-01-13",
     "ahora": "2027-01-06",
@@ -998,7 +1042,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "c080123905ad",
@@ -1096,6 +1140,30 @@
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
    "vistoUltimo": "2026-12-01"
+  },
+  {
+   "id": "39729027d411",
+   "titulo": "Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/12/talents-for-future-program-2027/",
+   "resumen": "Deadline: January 11, 2027 Applications are open for the Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027. The Talents for Future Program exists because they believe the most promising young scientists aren’t always the ones who’v",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-11",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-13",
+   "estado": "abierta",
+   "niveles": [
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-12",
+   "primeraVez": "2026-12-13",
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "8a267e9c18fd",
@@ -1215,7 +1283,7 @@
    "fechaLimite": "2027-01-13",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "doctorado",
@@ -1227,7 +1295,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "d239d594c03a",
@@ -1252,6 +1320,33 @@
    "publicado": "2026-11-27",
    "primeraVez": "2026-11-27",
    "vistoUltimo": "2026-11-29"
+  },
+  {
+   "id": "b53d923dc47a",
+   "titulo": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
+   "url": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+   "resumen": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make land use more sustainable in your community? The United Nations Convention to Co",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-13",
+   "estado": "abierta",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "ambiental",
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-12",
+   "primeraVez": "2026-12-13",
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "17add19a56a4",
@@ -1603,7 +1698,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "d3ae1f79cbc3",
@@ -1634,6 +1729,32 @@
    "vistoUltimo": "2026-12-06"
   },
   {
+   "id": "2444ec640a43",
+   "titulo": "FCDO Senior Research Fellowships 2027",
+   "url": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027/",
+   "resumen": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology Development (GRTD) Research Commissioning Centre (RCC) invites applicants to subm",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-18",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-13",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-12",
+   "primeraVez": "2026-12-13",
+   "vistoUltimo": "2026-12-13"
+  },
+  {
    "id": "b035b6a3773b",
    "titulo": "Bocconi University PhD Fellowships for International Students",
    "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
@@ -1645,7 +1766,7 @@
    "fechaLimite": "2027-01-18",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1660,7 +1781,7 @@
    "paraPeru": false,
    "publicado": "2026-12-02",
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "ae55133546ba",
@@ -1722,7 +1843,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-30",
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1737,7 +1858,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "82ccd6b59013",
@@ -1912,7 +2033,34 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
+  },
+  {
+   "id": "dfff1f138436",
+   "titulo": "CREATE Regional Journalist Resilience Training 2027",
+   "url": "https://opportunitydesk.org/2026/12/12/create-regional-journalist-resilience-training-2027/",
+   "resumen": "Deadline: January 31, 2027 Are you a journalist committed to public interest reporting, human rights, accountability and democracy in Southern Africa? Applications are open for the CREATE Regional Journalist Resilience Training 2027. The CREATE (Capacitating Resilience, Enhancing",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-31",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-13",
+   "estado": "abierta",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "ambiental",
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-12",
+   "primeraVez": "2026-12-13",
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "577dcf06505f",
@@ -2014,7 +2162,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "95f9561ff3fe",
@@ -2169,7 +2317,7 @@
    "fechaLimite": "2027-02-02",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
@@ -2177,7 +2325,7 @@
    "paraPeru": false,
    "publicado": "2026-12-11",
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "413adfe4f3a8",
@@ -2370,7 +2518,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "5fccf188cd0d",
@@ -2417,7 +2565,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "0d264facd123",
@@ -2480,7 +2628,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2495,7 +2643,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "86f44e27ffdd",
@@ -2509,7 +2657,7 @@
    "fechaLimite": "2027-03-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -2519,7 +2667,7 @@
    "paraPeru": false,
    "publicado": "2026-12-11",
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "c70b3c77057a",
@@ -2613,7 +2761,7 @@
    "fechaLimite": "2027-03-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2627,7 +2775,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-11-14",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "c3e335df6ac6",
@@ -2644,20 +2792,16 @@
    "verificado": "2026-12-12",
    "estado": "abierta",
    "niveles": [
-    "maestria",
-    "doctorado",
-    "posdoc",
-    "investigacion"
+    "maestria"
    ],
    "areas": [
-    "ingenieria",
     "gestion"
    ],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "391b7b91281f",
@@ -2695,7 +2839,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -2710,7 +2854,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "a3e790baf9a0",
@@ -2724,7 +2868,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": "2026-09-30",
    "fechaAprox": true,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -2734,7 +2878,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "5bb858bb1d9d",
@@ -2868,19 +3012,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-12",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "ea4dbe6d780b",
@@ -2930,7 +3068,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "c84de2179e33",
@@ -2952,7 +3090,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "b73bd059bf64",
@@ -2974,7 +3112,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "311f2bd1ac82",
@@ -3123,7 +3261,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "7a94e56785b6",
@@ -3149,7 +3287,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "6c12dc4d1e77",
@@ -3173,7 +3311,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "116e3b4a7df3",
@@ -3202,7 +3340,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "c925643c1a45",
@@ -3232,7 +3370,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "91e0e3151be8",
@@ -3246,17 +3384,18 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-13",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado"
+    "pregrado",
+    "curso"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "2c14a16e1ae9",
@@ -3270,7 +3409,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-13",
    "estado": "por-confirmar",
    "niveles": [
     "investigacion"
@@ -3279,10 +3418,10 @@
     "ingenieria"
    ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "35090b59222b",
@@ -3372,19 +3511,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-12",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "7025444f413f",
@@ -3400,18 +3533,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-12",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "curso"
-   ],
-   "areas": [
-    "ingenieria"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "f5f99850b1ab",
@@ -3428,17 +3556,14 @@
    "verificado": "2026-12-12",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
-   "areas": [
-    "ambiental"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "1ee183fa9142",
@@ -3460,7 +3585,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "f09770d04d02",
@@ -3506,7 +3631,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "3ab9d27e1193",
@@ -3530,7 +3655,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "f03ae75b16db",
@@ -3554,7 +3679,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "f6e4970811bc",
@@ -3640,15 +3765,18 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-05",
+   "verificado": "2026-12-13",
    "estado": "por-confirmar",
-   "niveles": [],
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "d9d3cf6c0f7a",
@@ -3843,7 +3971,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "3260c1ebd66f",
@@ -4183,7 +4311,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4207,7 +4335,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "bbf097c9af59",
@@ -4229,7 +4357,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4251,7 +4379,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "cee663f2951b",
@@ -4273,7 +4401,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "d72f4b000fee",
@@ -4297,7 +4425,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "4db96c9594ed",
@@ -4318,16 +4446,12 @@
     "posdoc",
     "investigacion"
    ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "3b5016ced3d7",
@@ -4355,7 +4479,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "77418871aea5",
@@ -4383,7 +4507,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "d51f18b203cc",
@@ -4409,7 +4533,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "0b6e33a74b2a",
@@ -4435,7 +4559,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "64c1caf011b9",
@@ -4463,7 +4587,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "6f999ce2b5cb",
@@ -4489,7 +4613,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "64139aeaec1c",
@@ -4515,7 +4639,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "5faf7896bfa2",
@@ -4542,7 +4666,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "bca599a069fc",
@@ -4567,7 +4691,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "1ce860e401f1",
@@ -4594,7 +4718,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "a2b8b9460213",
@@ -4622,7 +4746,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "ec301f8798ff",
@@ -4648,7 +4772,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "7a779131cfd9",
@@ -4662,7 +4786,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -4675,7 +4799,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "709e052cbcd4",
@@ -5220,18 +5344,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-12",
    "estado": "cerrada",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "01e3b1543e1c",
@@ -5280,7 +5399,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "cd04226db786",
@@ -5304,7 +5423,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-06",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "91f2672e45ea",
@@ -5345,7 +5464,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-13",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -5358,7 +5477,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-12"
+   "vistoUltimo": "2026-12-13"
   },
   {
    "id": "3e2700bbb6ab",
@@ -5728,7 +5847,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "prociencia",
@@ -5738,7 +5857,7 @@
    "ok": true,
    "items": 5,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "daad-maestria",
@@ -5748,7 +5867,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "daad-doctorado",
@@ -5758,7 +5877,7 @@
    "ok": true,
    "items": 11,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "oea",
@@ -5778,7 +5897,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "fulbright-peru",
@@ -5788,7 +5907,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "erasmus-mundus",
@@ -5798,7 +5917,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "fundacion-carolina",
@@ -5808,7 +5927,7 @@
    "ok": true,
    "items": 2,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "scholars4dev",
@@ -5818,7 +5937,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   },
   {
    "id": "opportunitydesk",
@@ -5828,7 +5947,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-12"
+   "ultimaOk": "2026-12-13"
   }
  ]
 }
