@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generado": "2026-12-16T05:03:37.024Z",
+ "generado": "2026-12-16T20:18:23.121Z",
  "hoy": "2026-12-16",
- "total": 237,
- "abiertas": 113,
+ "total": 238,
+ "abiertas": 114,
  "items": [
   {
    "id": "0bde6b5abef1",
@@ -892,15 +892,10 @@
    "fechaAprox": false,
    "verificado": "2026-12-16",
    "estado": "abierta",
-   "niveles": [
-    "pregrado"
-   ],
-   "areas": [
-    "ingenieria",
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-16"
@@ -1483,6 +1478,30 @@
    "vistoUltimo": "2026-12-16"
   },
   {
+   "id": "dc719198afd1",
+   "titulo": "Little Big Fellowship 2027 for Nonprofit and Social Enterprise Leaders",
+   "url": "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027/",
+   "resumen": "Deadline: January 17, 2027 Are you leading a social impact organization in its early stages? Applications are open for the Little Big Fellowship 2027. Join this 8-month fellowship, February to September 2027, for funder readiness training and mentorship. As part if the fellowship",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-17",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-16",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-16",
+   "primeraVez": "2026-12-16",
+   "vistoUltimo": "2026-12-16"
+  },
+  {
    "id": "09254ef18232",
    "titulo": "ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)",
    "url": "https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/",
@@ -2028,10 +2047,12 @@
    "fechaLimite": "2027-01-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-08",
+   "verificado": "2026-12-16",
    "estado": "abierta",
    "niveles": [
-    "maestria"
+    "maestria",
+    "curso",
+    "investigacion"
    ],
    "areas": [
     "gestion"
@@ -2040,7 +2061,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-27",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "ff07b13ce579",
@@ -2650,7 +2671,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "391b7b91281f",
@@ -2743,7 +2764,7 @@
    "fechaLimite": "2027-03-31",
    "ultimaPasada": "2026-09-30",
    "fechaAprox": true,
-   "verificado": "2026-12-15",
+   "verificado": "2026-12-16",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -2753,7 +2774,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "5bb858bb1d9d",
@@ -3248,7 +3269,7 @@
    ],
    "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-16"
@@ -3268,17 +3289,13 @@
    "verificado": "2026-12-16",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
+    "maestria"
    ],
    "areas": [
-    "ingenieria",
-    "civil",
     "gestion"
    ],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-16"
@@ -3297,17 +3314,12 @@
    "fechaAprox": false,
    "verificado": "2026-12-16",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria"
-   ],
+   "niveles": [],
    "areas": [
-    "ingenieria",
-    "civil",
-    "gestion"
+    "ingenieria"
    ],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-16"
@@ -3333,7 +3345,6 @@
     "investigacion"
    ],
    "areas": [
-    "ingenieria",
     "ambiental"
    ],
    "cobertura": "completa",
@@ -4350,33 +4361,6 @@
    "vistoUltimo": "2026-12-16"
   },
   {
-   "id": "7a779131cfd9",
-   "titulo": "Erasmus Mundus – Maestrías conjuntas en Europa",
-   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-   "resumen": "",
-   "fuente": "erasmus-mundus",
-   "fuenteNombre": "Erasmus Mundus (UE)",
-   "pais": "Unión Europea",
-   "idioma": "en",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-16",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental"
-   ],
-   "cobertura": "completa",
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-16"
-  },
-  {
    "id": "4db96c9594ed",
    "titulo": "Convocatoria en el banco de becas",
    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=54&status=4&subjectGrps=&daad=&q=heilbronn&page=1&detail=57883183#voraussetzungen",
@@ -4400,7 +4384,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "3b5016ced3d7",
@@ -4428,7 +4412,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "77418871aea5",
@@ -4456,7 +4440,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "d51f18b203cc",
@@ -4482,7 +4466,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "0b6e33a74b2a",
@@ -4508,7 +4492,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "64c1caf011b9",
@@ -4536,7 +4520,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "6f999ce2b5cb",
@@ -4550,7 +4534,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-08",
+   "verificado": "2026-12-16",
    "estado": "por-confirmar",
    "niveles": [
     "maestria",
@@ -4562,7 +4546,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "64139aeaec1c",
@@ -4576,7 +4560,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-08",
+   "verificado": "2026-12-16",
    "estado": "por-confirmar",
    "niveles": [
     "maestria",
@@ -4588,7 +4572,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "5faf7896bfa2",
@@ -4602,7 +4586,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-08",
+   "verificado": "2026-12-16",
    "estado": "por-confirmar",
    "niveles": [
     "maestria",
@@ -4615,7 +4599,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "bca599a069fc",
@@ -4629,10 +4613,11 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-08",
+   "verificado": "2026-12-16",
    "estado": "por-confirmar",
    "niveles": [
     "pregrado",
+    "maestria",
     "curso"
    ],
    "areas": [],
@@ -4640,7 +4625,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "1ce860e401f1",
@@ -4667,7 +4652,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "a2b8b9460213",
@@ -4695,7 +4680,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "ec301f8798ff",
@@ -4721,7 +4706,34 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-15"
+   "vistoUltimo": "2026-12-16"
+  },
+  {
+   "id": "7a779131cfd9",
+   "titulo": "Erasmus Mundus – Maestrías conjuntas en Europa",
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "resumen": "",
+   "fuente": "erasmus-mundus",
+   "fuenteNombre": "Erasmus Mundus (UE)",
+   "pais": "Unión Europea",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-16",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "ingenieria",
+    "ambiental"
+   ],
+   "cobertura": "completa",
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-16"
   },
   {
    "id": "709e052cbcd4",
@@ -5206,7 +5218,7 @@
   },
   {
    "id": "b1f02971e346",
-   "titulo": "Protegido: Hablamos con Romina Casile, artista y exbecaria de Fundación Carolina, autora de nuestra felicitación navideña de 2026",
+   "titulo": "Hablamos con Romina Casile, artista y exbecaria de Fundación Carolina, autora de nuestra felicitación navideña de 2026",
    "url": "https://www.fundacioncarolina.es/hablamos-con-romina-casile-artista-y-exbecaria-de-fundacion-carolina-autora-de-nuestra-felicitacion-navidena-de-2026/",
    "resumen": "",
    "fuente": "fundacion-carolina",
@@ -5888,20 +5900,20 @@
    "nombre": "DAAD (oficina regional para Perú) – Maestría",
    "url": "https://www.daad.co/es/becas/becas-de-posgrado/maestria",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.daad.co/es/becas/becas-de-posgrado/maestria: fetch failed | https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/: fetch failed",
-   "ultimaOk": "2026-12-15"
+   "ok": true,
+   "items": 25,
+   "error": null,
+   "ultimaOk": "2026-12-16"
   },
   {
    "id": "daad-doctorado",
    "nombre": "DAAD (oficina regional para Perú) – Doctorado e investigación",
    "url": "https://www.daad.co/es/becas/becas-de-estancias-de-investigacion-y-docencia/",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.daad.co/es/becas/becas-de-estancias-de-investigacion-y-docencia/: fetch failed",
-   "ultimaOk": "2026-12-15"
+   "ok": true,
+   "items": 11,
+   "error": null,
+   "ultimaOk": "2026-12-16"
   },
   {
    "id": "oea",
