@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generado": "2026-12-19T15:55:37.215Z",
- "hoy": "2026-12-19",
- "total": 235,
+ "generado": "2026-12-20T16:09:56.518Z",
+ "hoy": "2026-12-20",
+ "total": 239,
  "abiertas": 116,
  "items": [
   {
@@ -111,7 +111,7 @@
    "fechaLimite": "2026-12-31",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -121,7 +121,7 @@
    "paraPeru": false,
    "publicado": "2026-12-18",
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "1f8df8485dff",
@@ -417,7 +417,7 @@
    "fechaLimite": "2027-01-02",
    "ultimaPasada": "2026-12-18",
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -436,7 +436,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19",
+   "vistoUltimo": "2026-12-20",
    "cambioFecha": {
     "antes": "2026-12-18",
     "ahora": "2027-01-02",
@@ -703,7 +703,7 @@
    "fechaLimite": "2027-01-06",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -721,7 +721,7 @@
    "paraPeru": true,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-19",
+   "vistoUltimo": "2026-12-20",
    "cambioFecha": {
     "antes": "2027-01-13",
     "ahora": "2027-01-06",
@@ -874,7 +874,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "c080123905ad",
@@ -963,7 +963,7 @@
    "fechaLimite": "2027-01-11",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "investigacion"
@@ -973,7 +973,7 @@
    "paraPeru": false,
    "publicado": "2026-12-18",
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "a75b4b9daa3e",
@@ -1170,7 +1170,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "2f3119fd887e",
@@ -1257,7 +1257,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": "2026-12-01",
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1274,7 +1274,7 @@
    "paraPeru": true,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "b53d923dc47a",
@@ -1548,7 +1548,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "dc719198afd1",
@@ -1664,7 +1664,7 @@
    "fechaLimite": "2027-01-18",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "maestria",
@@ -1679,7 +1679,7 @@
    "paraPeru": false,
    "publicado": "2026-12-02",
    "primeraVez": "2026-12-02",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "ae55133546ba",
@@ -1717,7 +1717,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [],
    "areas": [
@@ -1728,7 +1728,7 @@
    "paraPeru": false,
    "publicado": "2026-12-18",
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "ddf97c5be701",
@@ -1766,7 +1766,7 @@
    "fechaLimite": "2027-01-22",
    "ultimaPasada": "2026-11-30",
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1781,7 +1781,7 @@
    "paraPeru": false,
    "publicado": "2026-11-30",
    "primeraVez": "2026-12-01",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "6c515d51f0e3",
@@ -1910,7 +1910,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "5b3a59bf4ad2",
@@ -2127,7 +2127,7 @@
    "fechaLimite": "2027-02-01",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2138,7 +2138,7 @@
    "paraPeru": false,
    "publicado": "2026-12-17",
    "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "86335e0e5e4b",
@@ -2247,7 +2247,7 @@
    "fechaLimite": "2027-02-02",
    "ultimaPasada": "2026-12-14",
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2262,7 +2262,7 @@
    "paraPeru": false,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "3ddd1ed6c739",
@@ -2442,7 +2442,7 @@
    "fechaLimite": "2027-02-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2453,7 +2453,7 @@
    "paraPeru": false,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "62f86a886618",
@@ -2502,7 +2502,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "63a488379c5f",
@@ -2516,7 +2516,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [],
    "areas": [],
@@ -2524,7 +2524,7 @@
    "paraPeru": false,
    "publicado": "2026-12-18",
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "48c7e1c8909d",
@@ -2587,20 +2587,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-19",
    "estado": "abierta",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "ingenieria",
-    "ambiental",
-    "civil"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-03",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "5c91bb907312",
@@ -2614,7 +2607,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2629,7 +2622,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "86f44e27ffdd",
@@ -2907,6 +2900,105 @@
    "vistoUltimo": "2026-12-10"
   },
   {
+   "id": "fb8c51f4de63",
+   "titulo": "Pronabec y MTPE impulsan inserción laboral de becarios con más de 1100 oportunidades de empleo",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1490349-pronabec-y-mtpe-impulsan-insercion-laboral-de-becarios-con-mas-de-1100-oportunidades-de-empleo",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-20",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-20",
+   "vistoUltimo": "2026-12-20"
+  },
+  {
+   "id": "a810445577d5",
+   "titulo": "60 Master’s, PhD Scholarships and Fellowship Opportunities",
+   "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+   "resumen": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degre",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "doctorado",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-20",
+   "primeraVez": "2026-12-20",
+   "vistoUltimo": "2026-12-20"
+  },
+  {
+   "id": "4ab81f6d4a14",
+   "titulo": "Planning a New Year: Five Ways to Live More Intentionally",
+   "url": "https://opportunitydesk.org/2026/12/20/planning-a-new-year-five-ways-to-live-more-intentionally/",
+   "resumen": "There is something beautiful about the beginning of a new year. It offers us a renewed sense of possibility, an opportunity to reimagine our lives, revisit our aspirations and make room for the things we have always wanted to experience. However, much of what we experience in a n",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-20",
+   "primeraVez": "2026-12-20",
+   "vistoUltimo": "2026-12-20"
+  },
+  {
+   "id": "5b5dceb47b25",
+   "titulo": "What a Master’s Year Really Gives You",
+   "url": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+   "resumen": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had spoken about for so long was one I had finally lived. Looking",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-20",
+   "primeraVez": "2026-12-20",
+   "vistoUltimo": "2026-12-20"
+  },
+  {
    "id": "078000baf41c",
    "titulo": "Pronabec comparte avances de Beca 18 y proyección de nuevas oportunidades para el 2027",
    "url": "https://www.gob.pe/institucion/pronabec/noticias/1489877-pronabec-comparte-avances-de-beca-18-y-proyeccion-de-nuevas-oportunidades-para-el-2027",
@@ -2928,7 +3020,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "f307e1dcb6b6",
@@ -2954,7 +3046,7 @@
    "paraPeru": false,
    "publicado": "2026-12-18",
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "1f6c23b68ba1",
@@ -2976,7 +3068,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "170ad61fb2f8",
@@ -3048,7 +3140,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "c420d5b55fc5",
@@ -3070,7 +3162,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "9e66e65b67a4",
@@ -3092,7 +3184,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "7da77c2f3d27",
@@ -3177,15 +3269,21 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-20",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "pregrado",
+    "maestria"
+   ],
+   "areas": [
+    "ingenieria",
+    "gestion"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "ea4dbe6d780b",
@@ -3230,14 +3328,12 @@
    "niveles": [
     "pregrado"
    ],
-   "areas": [
-    "civil"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "c84de2179e33",
@@ -3253,21 +3349,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-19",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [
-    "ingenieria",
-    "civil",
-    "gestion"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "b73bd059bf64",
@@ -3283,18 +3371,13 @@
    "fechaAprox": false,
    "verificado": "2026-12-19",
    "estado": "por-confirmar",
-   "niveles": [
-    "pregrado"
-   ],
-   "areas": [
-    "ingenieria",
-    "civil"
-   ],
+   "niveles": [],
+   "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "311f2bd1ac82",
@@ -3443,7 +3526,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "7a94e56785b6",
@@ -3469,7 +3552,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "6c12dc4d1e77",
@@ -3493,7 +3576,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "116e3b4a7df3",
@@ -3522,7 +3605,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "c925643c1a45",
@@ -3552,7 +3635,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "91e0e3151be8",
@@ -3576,7 +3659,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "2c14a16e1ae9",
@@ -3602,7 +3685,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "35090b59222b",
@@ -3690,15 +3773,21 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-20",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "gestion"
+   ],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "7025444f413f",
@@ -3712,15 +3801,20 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-20",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "pregrado",
+    "curso"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "f5f99850b1ab",
@@ -3734,17 +3828,20 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-20",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado"
+    "pregrado",
+    "curso"
    ],
-   "areas": [],
+   "areas": [
+    "ambiental"
+   ],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "1ee183fa9142",
@@ -4058,7 +4155,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "3ef427d62d95",
@@ -4324,7 +4421,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "bbf097c9af59",
@@ -4346,7 +4443,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4370,7 +4467,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4392,7 +4489,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "d72f4b000fee",
@@ -4416,7 +4513,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "7a779131cfd9",
@@ -4430,7 +4527,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-19",
+   "verificado": "2026-12-20",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -4443,7 +4540,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "cee663f2951b",
@@ -5244,7 +5341,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "fdbf23750617",
@@ -5258,15 +5355,18 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-12-11",
    "fechaAprox": false,
-   "verificado": "2026-12-12",
+   "verificado": "2026-12-20",
    "estado": "cerrada",
-   "niveles": [],
+   "niveles": [
+    "maestria",
+    "curso"
+   ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "01e3b1543e1c",
@@ -5315,7 +5415,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "cd04226db786",
@@ -5339,7 +5439,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-06",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "91f2672e45ea",
@@ -5380,7 +5480,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-18",
+   "verificado": "2026-12-20",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -5393,7 +5493,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-18"
+   "vistoUltimo": "2026-12-20"
   },
   {
    "id": "3e2700bbb6ab",
@@ -5827,7 +5927,7 @@
    "paraPeru": false,
    "publicado": "2026-12-17",
    "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-19"
+   "vistoUltimo": "2026-12-20"
   }
  ],
  "salud": [
@@ -5839,7 +5939,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "prociencia",
@@ -5849,7 +5949,7 @@
    "ok": true,
    "items": 5,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "daad-maestria",
@@ -5886,10 +5986,10 @@
    "nombre": "Chevening (Reino Unido)",
    "url": "https://www.chevening.org/scholarships/application-timeline/",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.chevening.org/scholarships/application-timeline/: This operation was aborted",
-   "ultimaOk": "2026-12-18"
+   "ok": true,
+   "items": 1,
+   "error": null,
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "fulbright-peru",
@@ -5899,7 +5999,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "erasmus-mundus",
@@ -5909,7 +6009,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "fundacion-carolina",
@@ -5919,7 +6019,7 @@
    "ok": true,
    "items": 3,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "scholars4dev",
@@ -5929,7 +6029,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   },
   {
    "id": "opportunitydesk",
@@ -5939,7 +6039,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-19"
+   "ultimaOk": "2026-12-20"
   }
  ]
 }
