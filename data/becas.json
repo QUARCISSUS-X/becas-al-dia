@@ -1,61 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-21T20:15:17.089Z",
- "hoy": "2026-12-21",
- "total": 236,
- "abiertas": 121,
+ "generado": "2026-12-22T17:59:58.144Z",
+ "hoy": "2026-12-22",
+ "total": 238,
+ "abiertas": 122,
  "items": [
-  {
-   "id": "f4fa881005b3",
-   "titulo": "New Scholarships in the USA, Denmark, Taiwan and Japan",
-   "url": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
-   "resumen": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK UniversitiesUNICAFDo you want to pursue a UK Master’s degree online? More than $100 million worth of Unicaf scholarships have ",
-   "fuente": "scholars4dev",
-   "fuenteNombre": "Scholars4Dev (agregador internacional)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-21",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-21",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado",
-    "curso"
-   ],
-   "areas": [
-    "ambiental"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-12-21",
-   "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-21"
-  },
-  {
-   "id": "f441de55bccb",
-   "titulo": "Hot Job: Global Resilience Partnership Programme Officer",
-   "url": "https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer/",
-   "resumen": "Deadline: December 21, 2026 Applications are open for the Global Resilience Partnership Programme Officer position. GRP is recruiting a Programme Officer to join the Secretariat and support their Innovation work. This is a full-time, remote position on a nine-month independent co",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-21",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-17",
-   "estado": "abierta",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-12-17",
-   "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-17"
-  },
   {
    "id": "0d6316f5a841",
    "titulo": "Digital Opportunity Trust (DOT) Rwanda Youth Leadership Program 2027-2028",
@@ -419,7 +368,7 @@
    "fechaLimite": "2027-01-02",
    "ultimaPasada": "2026-12-18",
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -438,7 +387,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21",
+   "vistoUltimo": "2026-12-22",
    "cambioFecha": {
     "antes": "2026-12-18",
     "ahora": "2027-01-02",
@@ -897,7 +846,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "c080123905ad",
@@ -986,7 +935,7 @@
    "fechaLimite": "2027-01-11",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1002,7 +951,7 @@
    "paraPeru": false,
    "publicado": "2026-12-21",
    "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "483d174f4c55",
@@ -1222,6 +1171,67 @@
    "vistoUltimo": "2026-12-14"
   },
   {
+   "id": "11b0de2afeed",
+   "titulo": "Concytec-Prociencia: Siete concursos abiertos para financiar la investigación, el desarrollo tecnológico y la innovación",
+   "url": "https://www.gob.pe/institucion/prociencia/noticias/1491116-concytec-prociencia-siete-concursos-abiertos-para-financiar-la-investigacion-el-desarrollo-tecnologico-y-la-innovacion",
+   "resumen": "",
+   "fuente": "prociencia",
+   "fuenteNombre": "ProCiencia – Concytec (noticias oficiales en gob.pe)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "abierta",
+   "niveles": [
+    "curso",
+    "investigacion"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-22",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "f4fa881005b3",
+   "titulo": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+   "url": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
+   "resumen": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK UniversitiesUNICAFDo you want to pursue a UK Master’s degree online? More than $100 million worth of Unicaf scholarships have ",
+   "fuente": "scholars4dev",
+   "fuenteNombre": "Scholars4Dev (agregador internacional)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": "2026-12-21",
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "curso"
+   ],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-21",
+   "primeraVez": "2026-12-21",
+   "vistoUltimo": "2026-12-22",
+   "cambioFecha": {
+    "antes": "2026-12-21",
+    "ahora": "2027-01-15",
+    "el": "2026-12-22"
+   }
+  },
+  {
    "id": "b5a3cac0ac89",
    "titulo": "Top 10 Scholarships in Denmark for International Students",
    "url": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students/",
@@ -1233,7 +1243,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1250,7 +1260,7 @@
    "paraPeru": false,
    "publicado": "2026-12-21",
    "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "acee13947709",
@@ -1322,7 +1332,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "2f3119fd887e",
@@ -1409,7 +1419,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": "2026-12-01",
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1426,7 +1436,7 @@
    "paraPeru": true,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "b53d923dc47a",
@@ -1676,7 +1686,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "dc719198afd1",
@@ -1960,6 +1970,34 @@
    "vistoUltimo": "2026-12-06"
   },
   {
+   "id": "15ca94c08fff",
+   "titulo": "China ofrece becas de posgrado a peruanos",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1491239-china-ofrece-becas-de-posgrado-a-peruanos",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": "2027-01-28",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "abierta",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "doctorado"
+   ],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-22",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
    "id": "4ef7432dae80",
    "titulo": "Istanbul Photo Awards 2027 ($6,000 prize)",
    "url": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/",
@@ -2003,7 +2041,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "5b3a59bf4ad2",
@@ -2340,7 +2378,7 @@
    "fechaLimite": "2027-02-02",
    "ultimaPasada": "2026-12-14",
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2355,7 +2393,7 @@
    "paraPeru": false,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "3ddd1ed6c739",
@@ -2559,7 +2597,7 @@
    "fechaLimite": "2027-02-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2570,7 +2608,7 @@
    "paraPeru": false,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "62f86a886618",
@@ -2619,7 +2657,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "63a488379c5f",
@@ -2724,7 +2762,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2739,7 +2777,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "2c008c472f60",
@@ -3028,7 +3066,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -3040,7 +3078,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "fb8c51f4de63",
@@ -3062,7 +3100,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-20",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "a810445577d5",
@@ -3158,7 +3196,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "f307e1dcb6b6",
@@ -3278,7 +3316,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "c420d5b55fc5",
@@ -3300,7 +3338,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "9e66e65b67a4",
@@ -3322,7 +3360,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "7da77c2f3d27",
@@ -3415,7 +3453,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "ea4dbe6d780b",
@@ -3465,7 +3503,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "c84de2179e33",
@@ -3487,7 +3525,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "b73bd059bf64",
@@ -3509,7 +3547,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "311f2bd1ac82",
@@ -3620,7 +3658,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-10",
+   "verificado": "2026-12-22",
    "estado": "por-confirmar",
    "niveles": [
     "maestria",
@@ -3633,7 +3671,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-10",
-   "vistoUltimo": "2026-12-11"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "662c0cf9fd3a",
@@ -3658,7 +3696,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "7a94e56785b6",
@@ -3684,7 +3722,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "6c12dc4d1e77",
@@ -3708,7 +3746,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "116e3b4a7df3",
@@ -3737,7 +3775,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "c925643c1a45",
@@ -3767,7 +3805,7 @@
    "paraPeru": false,
    "publicado": "2026-12-08",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "91e0e3151be8",
@@ -3784,15 +3822,14 @@
    "verificado": "2026-12-21",
    "estado": "por-confirmar",
    "niveles": [
-    "pregrado",
-    "curso"
+    "pregrado"
    ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "2c14a16e1ae9",
@@ -3815,10 +3852,10 @@
     "ingenieria"
    ],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "35090b59222b",
@@ -3914,7 +3951,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "7025444f413f",
@@ -3936,7 +3973,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "f5f99850b1ab",
@@ -3960,7 +3997,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-04",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "1ee183fa9142",
@@ -4223,7 +4260,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "3ef427d62d95",
@@ -4489,7 +4526,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "bbf097c9af59",
@@ -4511,7 +4548,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4535,7 +4572,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4557,7 +4594,32 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "cee663f2951b",
+   "titulo": "Noticias sobre Beca Hijos de Docentes",
+   "url": "https://www.gob.pe/institucion/pronabec/colecciones/6322-noticias-sobre-beca-hijos-de-docentes",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "d72f4b000fee",
@@ -4581,7 +4643,268 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "709e052cbcd4",
+   "titulo": "Programas / Proyectos",
+   "url": "https://www.oas.org/oocpp/default.aspx?lang=es",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "6224ea37b475",
+   "titulo": "Becas para estudios académicos",
+   "url": "https://www.oas.org/es/becas/default.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "5d9c66951d6c",
+   "titulo": "Programa de Becas Académicas de la OEA(Postgrado)",
+   "url": "https://www.oas.org/es/becas/Programa_Becas_Academicas_OEA_2026.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "cce000f3b4a2",
+   "titulo": "Programa de Becas Académicas de la OEA (Grado)",
+   "url": "http://www.oas.org/en/scholarships/specaf_2026.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "45d2a74fd85c",
+   "titulo": "Becas Brasil",
+   "url": "https://www.oas.org/en/scholarships/brazil_2024.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "56265b2ee48a",
+   "titulo": "Becas México",
+   "url": "https://www.oas.org/es/becas/Mexico/Convocatoria_Secihti_OEA2026.pdf",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "07b4b7c403ba",
+   "titulo": "El Programa de Becas Académicas (ASP)",
+   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/ASP%20ESP.pdf",
+   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "fb3b472d817b",
+   "titulo": "Manual de Procedimientos de Becas OEA",
+   "url": "http://www.oas.org/es/becas/ManualdeProcedimientos.pdf",
+   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "b53249a26e4f",
+   "titulo": "El Programa de Alianzas para la Educación y la Capacitación (PAEC)",
+   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/PAEC%20ESP.pdf",
+   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "3fe6afc92bbb",
+   "titulo": "Becas Brasil PAEC OEA y GCUB Mob",
+   "url": "https://www.oas.org/en/scholarships/PAEC/2026/[EN%7D%20Call%20for%20Applications%20GCUB-Mob%20N.%20001_2026%20.pdf",
+   "resumen": "Becas Brasil PAEC OEA y GCUB Mob Programas de Maestría y Doctorado presenciales en Brasil Portugués 6 de julio de 2026 Presencial (Brasil) Grupo de Cooperación Internacional de Universidades Brasileñas (GCUB) PAEC",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-22",
+   "estado": "por-confirmar",
+   "niveles": [
+    "maestria",
+    "doctorado"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
+  },
+  {
+   "id": "f5dc38a26511",
+   "titulo": "Empleos y Pasantías",
+   "url": "http://www.oas.org/dhrs/dhr/employment_opportunities.asp",
+   "resumen": "",
+   "fuente": "oea",
+   "fuenteNombre": "OEA – Programa de Becas",
+   "pais": "Américas",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "7a779131cfd9",
@@ -4595,7 +4918,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -4608,29 +4931,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
-  },
-  {
-   "id": "cee663f2951b",
-   "titulo": "Noticias sobre Beca Hijos de Docentes",
-   "url": "https://www.gob.pe/institucion/pronabec/colecciones/6322-noticias-sobre-beca-hijos-de-docentes",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-10",
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-16"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "4db96c9594ed",
@@ -4981,267 +5282,6 @@
    "vistoUltimo": "2026-12-16"
   },
   {
-   "id": "709e052cbcd4",
-   "titulo": "Programas / Proyectos",
-   "url": "https://www.oas.org/oocpp/default.aspx?lang=es",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "6224ea37b475",
-   "titulo": "Becas para estudios académicos",
-   "url": "https://www.oas.org/es/becas/default.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "5d9c66951d6c",
-   "titulo": "Programa de Becas Académicas de la OEA(Postgrado)",
-   "url": "https://www.oas.org/es/becas/Programa_Becas_Academicas_OEA_2026.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "cce000f3b4a2",
-   "titulo": "Programa de Becas Académicas de la OEA (Grado)",
-   "url": "http://www.oas.org/en/scholarships/specaf_2026.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "45d2a74fd85c",
-   "titulo": "Becas Brasil",
-   "url": "https://www.oas.org/en/scholarships/brazil_2024.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "56265b2ee48a",
-   "titulo": "Becas México",
-   "url": "https://www.oas.org/es/becas/Mexico/Convocatoria_Secihti_OEA2026.pdf",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-11",
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "07b4b7c403ba",
-   "titulo": "El Programa de Becas Académicas (ASP)",
-   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/ASP%20ESP.pdf",
-   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-11",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "fb3b472d817b",
-   "titulo": "Manual de Procedimientos de Becas OEA",
-   "url": "http://www.oas.org/es/becas/ManualdeProcedimientos.pdf",
-   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-11",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "b53249a26e4f",
-   "titulo": "El Programa de Alianzas para la Educación y la Capacitación (PAEC)",
-   "url": "https://www.oas.org/es/sedi/dhdee/DOCs/2023/PAEC%20ESP.pdf",
-   "resumen": "Programa de Becas y Capacitación de la OEA El Programa de Becas y Capacitación de la OEA, en el Departamento de Desarrollo Humano, Educación y Empleo de la Secretaría Ejecutiva para el Desarrollo Integral, ofrece becas para estudios de pregrado y posgrado, así como cursos de capa",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-11",
-   "estado": "por-confirmar",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "3fe6afc92bbb",
-   "titulo": "Becas Brasil PAEC OEA y GCUB Mob",
-   "url": "https://www.oas.org/en/scholarships/PAEC/2026/[EN%7D%20Call%20for%20Applications%20GCUB-Mob%20N.%20001_2026%20.pdf",
-   "resumen": "Becas Brasil PAEC OEA y GCUB Mob Programas de Maestría y Doctorado presenciales en Brasil Portugués 6 de julio de 2026 Presencial (Brasil) Grupo de Cooperación Internacional de Universidades Brasileñas (GCUB) PAEC",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-11",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "doctorado"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
-   "id": "f5dc38a26511",
-   "titulo": "Empleos y Pasantías",
-   "url": "http://www.oas.org/dhrs/dhr/employment_opportunities.asp",
-   "resumen": "",
-   "fuente": "oea",
-   "fuenteNombre": "OEA – Programa de Becas",
-   "pais": "Américas",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": null,
-   "estado": "por-confirmar",
-   "niveles": [
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-11"
-  },
-  {
    "id": "2504b353449f",
    "titulo": "Programa de Becas Académicas de la OEA",
    "url": "http://www.oas.org/en/scholarships/regularprogram/2026/2026%20Academic%20Program%20-%20Candidatos%20Seleccionados1.pdf",
@@ -5361,7 +5401,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "fdbf23750617",
@@ -5383,7 +5423,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "01e3b1543e1c",
@@ -5432,7 +5472,7 @@
    "paraPeru": true,
    "publicado": "2026-12-07",
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "cd04226db786",
@@ -5446,17 +5486,20 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-06-04",
    "fechaAprox": false,
-   "verificado": "2026-12-14",
+   "verificado": "2026-12-22",
    "estado": "cerrada",
    "niveles": [
+    "pregrado",
     "maestria"
    ],
-   "areas": [],
+   "areas": [
+    "gestion"
+   ],
    "cobertura": "parcial",
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-06",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "91f2672e45ea",
@@ -5497,7 +5540,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-21",
+   "verificado": "2026-12-22",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -5510,7 +5553,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-21"
+   "vistoUltimo": "2026-12-22"
   },
   {
    "id": "3e2700bbb6ab",
@@ -5817,6 +5860,28 @@
    "publicado": "2026-12-17",
    "primeraVez": "2026-12-17",
    "vistoUltimo": "2026-12-20"
+  },
+  {
+   "id": "f441de55bccb",
+   "titulo": "Hot Job: Global Resilience Partnership Programme Officer",
+   "url": "https://opportunitydesk.org/2026/12/17/global-resilience-partnership-programme-officer/",
+   "resumen": "Deadline: December 21, 2026 Applications are open for the Global Resilience Partnership Programme Officer position. GRP is recruiting a Programme Officer to join the Secretariat and support their Innovation work. This is a full-time, remote position on a nine-month independent co",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-21",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-17",
+   "estado": "vencida",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-17",
+   "primeraVez": "2026-12-17",
+   "vistoUltimo": "2026-12-17"
   }
  ],
  "salud": [
@@ -5828,7 +5893,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "prociencia",
@@ -5836,9 +5901,9 @@
    "url": "https://www.gob.pe/institucion/prociencia/noticias",
    "via": null,
    "ok": true,
-   "items": 5,
+   "items": 6,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "daad-maestria",
@@ -5848,7 +5913,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "daad-doctorado",
@@ -5858,17 +5923,17 @@
    "ok": true,
    "items": 0,
    "error": "La página cargó pero no se encontró ninguna oportunidad (¿cambió su diseño?)",
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "oea",
    "nombre": "OEA – Programa de Becas",
    "url": "https://www.oas.org/es/becas/",
    "via": null,
-   "ok": false,
-   "items": 0,
-   "error": "https://www.oas.org/es/becas/: HTTP 403",
-   "ultimaOk": "2026-12-11"
+   "ok": true,
+   "items": 12,
+   "error": null,
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "chevening",
@@ -5878,7 +5943,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "fulbright-peru",
@@ -5888,7 +5953,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "erasmus-mundus",
@@ -5898,7 +5963,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "fundacion-carolina",
@@ -5908,7 +5973,7 @@
    "ok": true,
    "items": 3,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "scholars4dev",
@@ -5918,16 +5983,16 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-21"
+   "ultimaOk": "2026-12-22"
   },
   {
    "id": "opportunitydesk",
    "nombre": "Opportunity Desk (becas, cursos y eventos)",
    "url": "https://opportunitydesk.org/feed/",
    "via": null,
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "https://opportunitydesk.org/feed/: This operation was aborted",
    "ultimaOk": "2026-12-21"
   }
  ]
