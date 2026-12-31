@@ -1,36 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-30T23:22:44.042Z",
- "hoy": "2026-12-30",
- "total": 219,
- "abiertas": 126,
+ "generado": "2026-12-31T18:47:10.605Z",
+ "hoy": "2026-12-31",
+ "total": 230,
+ "abiertas": 133,
  "items": [
-  {
-   "id": "af83a2919ee4",
-   "titulo": "International Monetary Fund Research Analyst Program (RAP) 2027",
-   "url": "https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/",
-   "resumen": "Deadline: December 30, 2026 Applications for the International Monetary Fund Research Analyst Program (RAP) 2027 are now open. The International Monetary Fund’s Research Analyst Program (RAP) is a two-year opportunity for recent bachelor’s or master’s graduates to gain real-world",
-   "fuente": "opportunitydesk",
-   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
-   "pais": "Internacional",
-   "idioma": "en",
-   "fechaLimite": "2026-12-30",
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-10",
-   "estado": "abierta",
-   "niveles": [
-    "pregrado",
-    "maestria",
-    "investigacion"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": "2026-12-09",
-   "primeraVez": "2026-12-10",
-   "vistoUltimo": "2026-12-10"
-  },
   {
    "id": "368203a97779",
    "titulo": "National Academy of Sciences Mentorship for Early-Career Women Working in Vaccinology 2027",
@@ -727,7 +701,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-29",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "7fd09b126290",
@@ -891,7 +865,33 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "3d4df10d4d97",
+   "titulo": "EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India",
+   "url": "https://opportunitydesk.org/2026/12/31/ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-india/",
+   "resumen": "Deadline: January 10, 2027 Applications are open for the EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India. The Earth Journalism Network (EJN) invites communicators and content creators to join a workshop on renewable energy in Mumbai from Feb",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-10",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [
+    "maestria"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "faf039698585",
@@ -949,7 +949,7 @@
    "fechaLimite": "2027-01-11",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -965,7 +965,7 @@
    "paraPeru": false,
    "publicado": "2026-12-21",
    "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "483d174f4c55",
@@ -1136,6 +1136,28 @@
    "vistoUltimo": "2026-12-14"
   },
   {
+   "id": "cdd9b0f59702",
+   "titulo": "EJN Virtual Media Workshop on Methane Reporting 2027",
+   "url": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
+   "resumen": "Deadline: January 15, 2027 Applications are open for the EJN Virtual Media Workshop on Methane Reporting 2027. Control of methane emissions needs public discussion, support from industry and enabling policies, all of which can be catalyzed through media coverage. To spark such co",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-15",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
    "id": "622a107f927e",
    "titulo": "CJID/DUBAWA Practical AI for Ghanaian Media Professionals Program 2027",
    "url": "https://opportunitydesk.org/2026/12/30/cjid-dubawa-practical-ai-for-ghanaian-media-professionals-program-2027/",
@@ -1179,14 +1201,12 @@
     "curso",
     "investigacion"
    ],
-   "areas": [
-    "ingenieria"
-   ],
+   "areas": [],
    "cobertura": null,
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-22",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "f4fa881005b3",
@@ -1200,7 +1220,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": "2026-12-21",
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1215,7 +1235,7 @@
    "paraPeru": false,
    "publicado": "2026-12-21",
    "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-30",
+   "vistoUltimo": "2026-12-31",
    "cambioFecha": {
     "antes": "2026-12-21",
     "ahora": "2027-01-15",
@@ -1234,7 +1254,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1251,7 +1271,7 @@
    "paraPeru": false,
    "publicado": "2026-12-21",
    "primeraVez": "2026-12-21",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "acee13947709",
@@ -1323,7 +1343,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-17",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "2f3119fd887e",
@@ -1410,7 +1430,7 @@
    "fechaLimite": "2027-01-15",
    "ultimaPasada": "2026-12-01",
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -1427,7 +1447,7 @@
    "paraPeru": true,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "b53d923dc47a",
@@ -1549,7 +1569,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "fa1fe13df7b5",
@@ -1647,6 +1667,30 @@
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
    "vistoUltimo": "2026-12-15"
+  },
+  {
+   "id": "9bb0db01b5ae",
+   "titulo": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
+   "url": "https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027/",
+   "resumen": "Deadline: January 18, 2027 Applications are open for the Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027. The Fellowship is a paid research fellowship for 10 early-career African researchers who are already working on natural language processing (NLP) fo",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-01-18",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "604123ab402d",
@@ -1985,18 +2029,14 @@
    "verificado": "2026-12-30",
    "estado": "abierta",
    "niveles": [
-    "pregrado",
-    "maestria",
-    "doctorado"
+    "maestria"
    ],
-   "areas": [
-    "ingenieria"
-   ],
+   "areas": [],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-22",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "c56d15fcea58",
@@ -2020,7 +2060,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "eeaa94636dc1",
@@ -2378,7 +2418,7 @@
    "fechaLimite": "2027-02-02",
    "ultimaPasada": "2026-12-14",
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2393,7 +2433,7 @@
    "paraPeru": false,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "3ddd1ed6c739",
@@ -2466,6 +2506,32 @@
    "vistoUltimo": "2026-12-30"
   },
   {
+   "id": "268e48d4867c",
+   "titulo": "SRCD U.S. Policy Fellowship Program 2027-2028",
+   "url": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
+   "resumen": "Deadline: February 8, 2027 Applications are open for the SRCD U.S. Policy Fellowship Program 2027. The SRCD Policy Fellowship immerses postdoctoral child development experts over one to two years in a U.S state agency or Congress where they work full time on child and family poli",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-08",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [
+    "doctorado",
+    "posdoc",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
    "id": "21209882b522",
    "titulo": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
    "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
@@ -2514,6 +2580,30 @@
    "vistoUltimo": "2026-12-23"
   },
   {
+   "id": "180d7cdeccd4",
+   "titulo": "Halcyon Climate Innovation Program in Mexico 2027",
+   "url": "https://opportunitydesk.org/2026/12/31/halcyon-climate-innovation-program-in-mexico-2027/",
+   "resumen": "Deadline: February 16, 2027 Applications are open for the Halcyon Climate Innovation Program in Mexico 2027. The Halcyon 2027 Climate Innovation program in Mexico is aimed at founders across the country who develop solutions to address urgent challenges related to climate change ",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-16",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [
+    "ambiental"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
    "id": "cb7e20895d07",
    "titulo": "ASEAN Undergraduate Scholarships at National University of Singapore",
    "url": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
@@ -2525,7 +2615,7 @@
    "fechaLimite": "2027-02-17",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2536,7 +2626,31 @@
    "paraPeru": false,
    "publicado": "2026-12-14",
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "ef0931bde6b9",
+   "titulo": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
+   "resumen": "Deadline: February 19, 2027 Applications are open for the FutureHouse Millennium Fellowship Program 2027. The FutureHouse Fellowship program supports exceptional scientists charting their own paths using AI to make rigorous scientific discoveries. The face of science today is cha",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-19",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "73384e55cb89",
@@ -2587,6 +2701,30 @@
    "vistoUltimo": "2026-12-30"
   },
   {
+   "id": "64d351d2843d",
+   "titulo": "Docusign Customer Awards 2027",
+   "url": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
+   "resumen": "Deadline: February 23, 2027 Are you transforming how your organization moves business forward? Nominations are officially open for the Docusign Customer Awards 2027! They are celebrating the innovators, builders, and leaders turning agreement workflows into a competitive advantag",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-23",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
    "id": "6c3665469376",
    "titulo": "Concytec impulsa la colaboración entre investigadores de Perú y Paraguay con nuevo concurso de biotecnología",
    "url": "https://www.gob.pe/institucion/prociencia/noticias/1467340-concytec-impulsa-la-colaboracion-entre-investigadores-de-peru-y-paraguay-con-nuevo-concurso-de-biotecnologia",
@@ -2611,7 +2749,29 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "9f5f9b8bcfe7",
+   "titulo": "SEARCA Travel Grant Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
+   "resumen": "Deadline: February 28, 2027 Applications are open for the SEARCA Travel Grant Program 2027. As Southeast Asia’s champion of excellence in agricultural and rural development, SEARCA offers Travel Grants to professionals, social scientists, and graduate students in the region. Thes",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2027-02-28",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "abierta",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "f2504bd56dd4",
@@ -2625,7 +2785,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": "2026-10-31",
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2644,7 +2804,7 @@
    "paraPeru": true,
    "publicado": "2026-12-28",
    "primeraVez": "2026-12-28",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "63a488379c5f",
@@ -2749,7 +2909,7 @@
    "fechaLimite": "2027-02-28",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "maestria"
@@ -2764,7 +2924,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "8b86af8e6e7d",
@@ -2928,7 +3088,7 @@
    "fechaLimite": "2027-03-15",
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -2939,7 +3099,7 @@
    "paraPeru": false,
    "publicado": "2026-12-28",
    "primeraVez": "2026-12-28",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "bebd22cd4611",
@@ -3078,7 +3238,7 @@
    "fechaLimite": "2027-05-01",
    "ultimaPasada": "2026-12-28",
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "abierta",
    "niveles": [
     "pregrado",
@@ -3093,7 +3253,7 @@
    "paraPeru": true,
    "publicado": "2026-12-28",
    "primeraVez": "2026-12-28",
-   "vistoUltimo": "2026-12-30",
+   "vistoUltimo": "2026-12-31",
    "cambioFecha": {
     "antes": "2026-12-28",
     "ahora": "2027-05-01",
@@ -3145,6 +3305,77 @@
    "publicado": "2026-12-09",
    "primeraVez": "2026-12-10",
    "vistoUltimo": "2026-12-10"
+  },
+  {
+   "id": "3b83e23096ae",
+   "titulo": "Becaria de Ferreñafe elabora tejidos a crochet con algodón nativo de su región",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1486722-becaria-de-ferrenafe-elabora-tejidos-a-crochet-con-algodon-nativo-de-su-region",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-31",
+   "estado": "por-confirmar",
+   "niveles": [
+    "pregrado",
+    "maestria"
+   ],
+   "areas": [
+    "gestion"
+   ],
+   "cobertura": null,
+   "paraPeru": true,
+   "publicado": null,
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "737219498da1",
+   "titulo": "How to Plan for a New Year: Making 2027 a Year of Intentional Growth",
+   "url": "https://opportunitydesk.org/2026/12/31/how-to-plan-for-a-new-year-making-2027-a-year-of-intentional-growth/",
+   "resumen": "The beginning of a new year presents an opportunity to reflect, reset and redefine the direction of our lives. However, a change in the calendar does not automatically translate into a change in circumstances. What makes the difference is how intentionally we approach the opportu",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "a1aa8d37882e",
+   "titulo": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
+   "url": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
+   "resumen": "Deadline: Varies Applications for the GREAT Scholarships 2027-2028 are now open. The GREAT Scholarships, launched by the British Council’s Study UK campaign together with a number of other UK universities, supports students from 18 countries to access world-class UK higher educat",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": null,
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-31",
+   "primeraVez": "2026-12-31",
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "048ac162c17c",
@@ -3236,7 +3467,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-28",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "16f7f494cff0",
@@ -3260,7 +3491,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-24",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "e716b0788039",
@@ -3332,7 +3563,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-20",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "a810445577d5",
@@ -3428,7 +3659,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-18",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "f307e1dcb6b6",
@@ -3538,17 +3769,24 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-23",
+   "verificado": "2026-12-31",
    "estado": "por-confirmar",
    "niveles": [
-    "maestria"
+    "maestria",
+    "doctorado",
+    "curso",
+    "investigacion"
    ],
-   "areas": [],
+   "areas": [
+    "ingenieria",
+    "ambiental",
+    "gestion"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "c420d5b55fc5",
@@ -3562,15 +3800,21 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-23",
+   "verificado": "2026-12-31",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "gestion"
+   ],
    "cobertura": null,
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "9e66e65b67a4",
@@ -3584,15 +3828,21 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-23",
+   "verificado": "2026-12-31",
    "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [],
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "curso"
+   ],
+   "areas": [
+    "gestion"
+   ],
    "cobertura": null,
-   "paraPeru": false,
+   "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "7da77c2f3d27",
@@ -3685,7 +3935,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "ea4dbe6d780b",
@@ -3735,7 +3985,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "c84de2179e33",
@@ -3757,7 +4007,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "b73bd059bf64",
@@ -3779,7 +4029,7 @@
    "paraPeru": true,
    "publicado": null,
    "primeraVez": "2026-12-11",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "311f2bd1ac82",
@@ -3928,7 +4178,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "7a94e56785b6",
@@ -3954,31 +4204,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-30"
-  },
-  {
-   "id": "6c12dc4d1e77",
-   "titulo": "Pronabec recibe iniciativas para fortalecer el sistema de becas y créditos",
-   "url": "https://www.gob.pe/institucion/pronabec/noticias/1485420-pronabec-recibe-iniciativas-para-fortalecer-el-sistema-de-becas-y-creditos",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-24",
-   "estado": "por-confirmar",
-   "niveles": [],
-   "areas": [
-    "ingenieria"
-   ],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-12-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "116e3b4a7df3",
@@ -4006,6 +4232,30 @@
    "cobertura": "completa",
    "paraPeru": false,
    "publicado": "2026-12-08",
+   "primeraVez": "2026-12-08",
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "6c12dc4d1e77",
+   "titulo": "Pronabec recibe iniciativas para fortalecer el sistema de becas y créditos",
+   "url": "https://www.gob.pe/institucion/pronabec/noticias/1485420-pronabec-recibe-iniciativas-para-fortalecer-el-sistema-de-becas-y-creditos",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-24",
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [
+    "ingenieria"
+   ],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
    "primeraVez": "2026-12-08",
    "vistoUltimo": "2026-12-30"
   },
@@ -4061,7 +4311,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "2c14a16e1ae9",
@@ -4087,7 +4337,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-05",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "f085f4ebf803",
@@ -4330,7 +4580,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-24",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "3ef427d62d95",
@@ -4425,7 +4675,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "e71e7eb76b0e",
@@ -4449,7 +4699,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "ba6455b8a3f3",
@@ -4471,7 +4721,29 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
+  },
+  {
+   "id": "cee663f2951b",
+   "titulo": "Noticias sobre Beca Hijos de Docentes",
+   "url": "https://www.gob.pe/institucion/pronabec/colecciones/6322-noticias-sobre-beca-hijos-de-docentes",
+   "resumen": "",
+   "fuente": "pronabec-noticias",
+   "fuenteNombre": "Pronabec (noticias oficiales)",
+   "pais": "Perú",
+   "idioma": "es",
+   "fechaLimite": null,
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-30",
+   "estado": "por-confirmar",
+   "niveles": [],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": null,
+   "primeraVez": "2026-11-08",
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "bbf097c9af59",
@@ -4493,32 +4765,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
-  },
-  {
-   "id": "cee663f2951b",
-   "titulo": "Noticias sobre Beca Hijos de Docentes",
-   "url": "https://www.gob.pe/institucion/pronabec/colecciones/6322-noticias-sobre-beca-hijos-de-docentes",
-   "resumen": "",
-   "fuente": "pronabec-noticias",
-   "fuenteNombre": "Pronabec (noticias oficiales)",
-   "pais": "Perú",
-   "idioma": "es",
-   "fechaLimite": null,
-   "ultimaPasada": null,
-   "fechaAprox": false,
-   "verificado": "2026-12-30",
-   "estado": "por-confirmar",
-   "niveles": [
-    "maestria",
-    "curso"
-   ],
-   "areas": [],
-   "cobertura": null,
-   "paraPeru": false,
-   "publicado": null,
-   "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "d72f4b000fee",
@@ -4542,7 +4789,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "7a779131cfd9",
@@ -4556,7 +4803,7 @@
    "fechaLimite": null,
    "ultimaPasada": null,
    "fechaAprox": false,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "por-confirmar",
    "niveles": [
     "maestria"
@@ -4569,7 +4816,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "709e052cbcd4",
@@ -5219,15 +5466,18 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-12-11",
    "fechaAprox": false,
-   "verificado": "2026-12-23",
+   "verificado": "2026-12-31",
    "estado": "cerrada",
-   "niveles": [],
+   "niveles": [
+    "maestria",
+    "investigacion"
+   ],
    "areas": [],
    "cobertura": null,
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-15",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "fdbf23750617",
@@ -5249,7 +5499,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-12",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "01e3b1543e1c",
@@ -5315,17 +5565,14 @@
    "verificado": "2026-12-30",
    "estado": "cerrada",
    "niveles": [
-    "pregrado",
     "maestria"
    ],
-   "areas": [
-    "gestion"
-   ],
+   "areas": [],
    "cobertura": "parcial",
-   "paraPeru": true,
+   "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-12-06",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "ef80cdc067da",
@@ -5339,7 +5586,7 @@
    "fechaLimite": null,
    "ultimaPasada": "2026-10-31",
    "fechaAprox": true,
-   "verificado": "2026-12-30",
+   "verificado": "2026-12-31",
    "estado": "cerrada",
    "niveles": [
     "maestria"
@@ -5352,7 +5599,7 @@
    "paraPeru": false,
    "publicado": null,
    "primeraVez": "2026-11-08",
-   "vistoUltimo": "2026-12-30"
+   "vistoUltimo": "2026-12-31"
   },
   {
    "id": "121e96b28a07",
@@ -5425,6 +5672,32 @@
    "publicado": "2026-12-16",
    "primeraVez": "2026-12-16",
    "vistoUltimo": "2026-12-16"
+  },
+  {
+   "id": "af83a2919ee4",
+   "titulo": "International Monetary Fund Research Analyst Program (RAP) 2027",
+   "url": "https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/",
+   "resumen": "Deadline: December 30, 2026 Applications for the International Monetary Fund Research Analyst Program (RAP) 2027 are now open. The International Monetary Fund’s Research Analyst Program (RAP) is a two-year opportunity for recent bachelor’s or master’s graduates to gain real-world",
+   "fuente": "opportunitydesk",
+   "fuenteNombre": "Opportunity Desk (becas, cursos y eventos)",
+   "pais": "Internacional",
+   "idioma": "en",
+   "fechaLimite": "2026-12-30",
+   "ultimaPasada": null,
+   "fechaAprox": false,
+   "verificado": "2026-12-10",
+   "estado": "vencida",
+   "niveles": [
+    "pregrado",
+    "maestria",
+    "investigacion"
+   ],
+   "areas": [],
+   "cobertura": null,
+   "paraPeru": false,
+   "publicado": "2026-12-09",
+   "primeraVez": "2026-12-10",
+   "vistoUltimo": "2026-12-10"
   }
  ],
  "salud": [
@@ -5436,7 +5709,7 @@
    "ok": true,
    "items": 25,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "prociencia",
@@ -5446,7 +5719,7 @@
    "ok": true,
    "items": 6,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "daad-maestria",
@@ -5486,7 +5759,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "fulbright-peru",
@@ -5496,7 +5769,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "erasmus-mundus",
@@ -5506,7 +5779,7 @@
    "ok": true,
    "items": 1,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "fundacion-carolina",
@@ -5516,7 +5789,7 @@
    "ok": true,
    "items": 3,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "scholars4dev",
@@ -5526,7 +5799,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   },
   {
    "id": "opportunitydesk",
@@ -5536,7 +5809,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "ultimaOk": "2026-12-30"
+   "ultimaOk": "2026-12-31"
   }
  ]
 }
